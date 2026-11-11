@@ -1,0 +1,1899 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04424966",
+   "orgStudyIdInfo": {
+    "id": "2020-08"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "20-500-092-34-38",
+     "type": "OTHER",
+     "domain": "SJHMC"
+    }
+   ],
+   "organization": {
+    "fullName": "St. Joseph's Hospital and Medical Center, Phoenix",
+    "class": "OTHER"
+   },
+   "briefTitle": "Infigratinib in Recurrent High-Grade Glioma Patients",
+   "officialTitle": "A Phase 0 Study of Infigratinib in Recurrent High-Grade Glioma Participants Scheduled for Resection to Evaluate Central Nervous System (CNS) Penetration With PK Triggered Expansion Cohort"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-09",
+   "overallStatus": "TERMINATED",
+   "whyStopped": "Study drug no longer available.",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2020-07-21",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2023-01-31",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-02-19",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2020-05-27",
+   "studyFirstSubmitQcDate": "2020-06-05",
+   "studyFirstPostDateStruct": {
+    "date": "2020-06-11",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-07-28",
+   "resultsFirstSubmitQcDate": "2025-09-29",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-10-24",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-09-29",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-10-24",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR_INVESTIGATOR",
+    "investigatorFullName": "Nader Sanai",
+    "investigatorTitle": "Deputy Director, Ivy Brain Tumor Center",
+    "investigatorAffiliation": "St. Joseph's Hospital and Medical Center, Phoenix"
+   },
+   "leadSponsor": {
+    "name": "Nader Sanai",
+    "class": "OTHER"
+   },
+   "collaborators": [
+    {
+     "name": "Ivy Brain Tumor Center",
+     "class": "OTHER"
+    },
+    {
+     "name": "Barrow Neurological Institute",
+     "class": "OTHER"
+    },
+    {
+     "name": "QED Therapeutics, a BridgeBio company",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This trial is an open-label, multicenter, Phase 0 trial that will enroll up to 20 participants with recurrent high-grade glioma with FGFR1 K656E or FGFR3 K650E mutation or FGFR3-TACC3 translocation which are scheduled for resection. In the lead-in cohort, a total of 20 participants will be enrolled into the proposed phase 0 clinical trial. Participants will be administered infigratinib prior to surgical resection of their tumor."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Glioma",
+    "Glioblastoma",
+    "GBM"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "EARLY_PHASE1"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 7,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Arm 1",
+     "type": "EXPERIMENTAL",
+     "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.",
+     "interventionNames": [
+      "Drug: Infigratinib"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Infigratinib",
+     "description": "The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery.",
+     "armGroupLabels": [
+      "Arm 1"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Total Concentration of Infigratinib in Enhancing and Non-Enhancing Tumor Tissue",
+     "description": "Phase 0: Total infigratinib concentration in Gd enhancing and Gd non-enhancing tumor tissue collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "Unbound Concentration of Infigratinib in Enhancing and Non-Enhancing Tumor Tissue",
+     "description": "Phase 0: Unbound infigratinib concentration in Gd enhancing and Gd non-enhancing tumor tissue collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "Total Concentration of Infigratinib in Plasma",
+     "description": "Phase 0: Total infigratinib concentration in blood plasma collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "Unbound Concentration of Infigratinib in Plasma",
+     "description": "Phase 0: Unbound infigratinib concentration in blood plasma collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "Total Concentration of Infigratinib in Cerebrospinal Fluid (CSF)",
+     "description": "Phase 0: Total infigratinib concentration in cerebrospinal fluid (CSF) collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "Unbound Concentration of Infigratinib in Cerebrospinal Fluid (CSF)",
+     "description": "Phase 0: Unbound infigratinib concentration in cerebrospinal fluid (CSF) collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Intraoperative"
+    },
+    {
+     "measure": "6-month Progression-Free Survival (PFS6) in Expansion Phase Participants",
+     "description": "Proportion of participants who remain alive without disease progression at 6 months",
+     "timeFrame": "From the date of Phase 0 surgery until the first documentation of disease progression or death due to any cause, assessed up to 6 months"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Mean % Change of pERK+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of pERK positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "timeFrame": "Baseline, Intraoperatively"
+    },
+    {
+     "measure": "Mean % Change of MIB-1+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of MIB-1 positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "timeFrame": "Baseline, Intraoperatively"
+    },
+    {
+     "measure": "Mean % Change of ClCas3+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of ClCase3 positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "timeFrame": "Baseline, Intraoperatively"
+    },
+    {
+     "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) Assessed by CTCAE v5.0",
+     "description": "Expansion Phase: An AE that began after the start of study medication treatment; or if the event was continuous from baseline and was serious, study medication-related, or resulted in death, discontinuation, or interruption or reduction of trial therapy.",
+     "timeFrame": "From date of first dose until 7 days after last dose, assessed over 2 years 6 months"
+    },
+    {
+     "measure": "Number of Participants With Treatment-Related Adverse Events (TRAEs) Assessed by CTCAE v5.0",
+     "description": "Expansion Phase: TRAEs are those deemed definitely, probably, and potentially related to the study drug.",
+     "timeFrame": "From date of first dose until 7 days after last dose, assessed over 2 years 6 months"
+    },
+    {
+     "measure": "Number of Participants With Serious Adverse Events",
+     "description": "Expansion Phase: AE severity as defined according to CTCAE v5.0.",
+     "timeFrame": "From date of first dose until 30 days after last dose, assessed over 2 years 6 months"
+    }
+   ],
+   "otherOutcomes": [
+    {
+     "measure": "Total Infigratinib Peak Plasma Concentration (Cmax)",
+     "description": "Phase 0: Total infigratinib peak plasma concentration (Cmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Unbound Infigratinib Peak Plasma Concentration (Cmax)",
+     "description": "Phase 0: Unbound infigratinib peak plasma concentration (Cmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Total Infigratinib Time to Peak Plasma Concentration (Tmax)",
+     "description": "Phase 0: Total infigratinib time to peak plasma concentration (Tmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Unbound Infigratinib Time to Peak Plasma Concentration (Tmax)",
+     "description": "Phase 0: Unbound infigratinib time to peak plasma concentration (Tmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Total Infigratinib Concentration Half-Life (T1/2)",
+     "description": "Phase 0: Total infigratinib concentration half-life (T1/2) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Unbound Infigratinib Concentration Half-Life (T1/2)",
+     "description": "Phase 0: Unbound infigratinib concentration half-life (T1/2) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Total Infigratinib Area Under the Plasma Concentration Versus Time Curve (AUC)",
+     "description": "Phase 0: Total infigratinib area under the plasma concentration versus time curve (AUC) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Unbound Infigratinib Area Under the Plasma Concentration Versus Time Curve (AUC)",
+     "description": "Phase 0: Unbound infigratinib area under the plasma concentration versus time curve (AUC) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose"
+    },
+    {
+     "measure": "Median Overall Survival (OS)",
+     "description": "Expansion Phase: The number of days from the date of Phase 0 surgery until the date of death due to any cause.",
+     "timeFrame": "From the date of Phase 0 surgery until the date of death due to any cause, assessed over 2 years 6 months"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n1. Prior resection of histologically diagnosed high-grade gliomas (III and IV) defined as participants who have progressed on or following standard (Stupp regimen) therapy, which included maximal surgical resection, temozolomide, and fractionated radiotherapy.\n2. Recurrence must be confirmed by diagnostic biopsy with local pathology review or contrast-enhanced MRI.\n3. Have measurable disease preoperatively, defined as at least 1 contrast-enhancing lesion, with 2 perpendicular measurements of at least 1 cm, as per RANO criteria.\n4. Sufficient archival tissue available to confirm eligibility.\n5. Archival tissue must demonstrate: FGFR1 K656E or FGFR3 K650E mutation or FGFR3-TACC3 translocation from NGS sequencing or IHC and RT-PCR.\n6. Ability to understand and the willingness to sign a written informed consent document (personally or by the legally authorized representative, if applicable).\n7. Has voluntarily agreed to participate by giving written informed consent (personally or via legally authorized representative(s), and assent if applicable). Written informed consent for the protocol must be obtained prior to any screening procedures. If consent cannot be expressed in writing, it must be formally documented and witnessed, ideally via an independent trusted witness.\n8. Willingness and ability to comply with scheduled visits, treatment plans, laboratory tests and other procedures.\n9. Age \u226518 at time of consent\n10. Have a performance status (PS) of \u22642 on the Eastern Cooperative Oncology (Group (ECOG) scale (Oken et al. 1982)\n11. Ability to swallow oral medications.\n12. Has adequate bone marrow and organ function as defined by the following laboratory values (as assessed by the local laboratory for eligibility):\n\n    1. Adequate bone marrow function:\n\n       * absolute neutrophil count \u22651,000/mcL\n       * Platelets (at time of surgery) \u2265100,000/mcL\n       * hemoglobin \u22658.0 g/dL Participants may receive erythrocyte transfusions to achieve this hemoglobin level at the discretion of the investigator.\n    2. Adequate hepatic and renal function:\n\n       * total bilirubin \u22641.5 X ULN Participants with Gilbert's syndrome with a total bilirubin \u22642.0 times ULN and direct bilirubin within normal limits are permitted.\n       * AST(SGOT) \u22643 X institutional ULN\n       * ALT(SGPT) \u22643 X institutional ULN\n       * Calculated or measured creatinine clearance \u226545 mL/min\n    3. Other Lab Values:\n\n       * Amylase or lipase \u22642 X institutional ULN\n       * calcium or phosphorus, or calcium-phosphorus product \\<55 mg2/dL2\n\n    <!-- -->\n\n    1. Inorganic phosphorus within normal limits\n    2. Total corrected serum calcium within normal limits\n13. Confirmed negative serum pregnancy test (\u03b2-hCG) before starting study treatment or participant has had a hysterectomy.\n14. For females of reproductive potential: use of highly effective contraception for at least 1 month prior to screening and agreement to use such a method during study participation and for an additional 3 months after the end of treatment administration.\n15. For males of reproductive potential: use of condoms or other methods to ensure effective contraception with partner and for an additional 1 month after the end of treatment administration. A condom is required to be used also by vasectomized men as well as during intercourse with a male partner to prevent delivery of the drug via seminal fluid.\n16. Agreement to adhere to Lifestyle Considerations throughout study duration.\n17. Participants who received chemotherapy must have recovered (Common Terminology Criteria for Adverse Events \\[CTCAE\\] Grade \u22641) from the acute effects of chemotherapy except for residual alopecia or Grade 2 peripheral neuropathy prior to Day 1. A washout period of at least 21 days is required between last chemotherapy dose and Day 1 (provided the patient did not receive radiotherapy).\n18. Participants who received radiotherapy must have completed and fully recovered from the acute effects of radiotherapy. A washout period of at least 14 days is required between end of radiotherapy and Day 1.\n\nExclusion Criteria:\n\n1. Have a history of liver transplant.\n2. Have impairment of gastrointestinal (GI) function or GI disease that may significantly alter the absorption of oral infigratinib (e.g., ulcerative diseases, uncontrolled nausea, vomiting, diarrhea, malabsorption syndrome, small bowel resection).\n3. Known active systemic bacterial infection (requiring intravenous \\[IV\\] antibiotics at time of initiating study treatment), fungal infection, or detectable viral infection (such as known human immunodeficiency virus positivity or with known active hepatitis B or C \\[for example, hepatitis B surface antigen positive\\]. Screening is not required for enrollment.\n4. Have a history and/or current evidence of extensive tissue calcification including, but not limited to, the soft tissue, kidneys, intestine, myocardium, vascular system, and lung with the exception of calcified lymph nodes, minor pulmonary parenchymal calcifications, and asymptomatic coronary calcification.\n5. Have current evidence of corneal or retinal disorder/keratopathy including, but not limited to, bullous/band keratopathy, inflammation or ulceration, keratoconjunctivitis confirmed by ophthalmic examination. Subjects with asymptomatic ophthalmic conditions assessed by the investigator to pose minimal risk for study participation may be enrolled in the study.\n6. Have current evidence of endocrine alterations of calcium/phosphate homeostasis, e.g., parathyroid disorders, history of parathyroidectomy, tumor lysis, tumoral calcinosis etc.\n7. Have had a recent (\u22643 months prior to first dose of study drug) transient ischemic attack or stroke.\n8. CTCAE (v5.0) Grade \u22652 hearing loss.\n9. CTCAE (v5.0) Grade \u22652 neuropathy.\n10. Have clinically significant cardiac disease including any of the following:\n\n    1. Known congestive heart failure requiring treatment (New York Heart Association Grade \u22652), LVEF \\<50% or local lower limit of normal as determined by MUGA scan or echocardiogram (ECHO), or uncontrolled hypertension (refer to the European Society of Cardiology and European Society of Hypertension guidelines \\[Williams et al 2018\\]).\n    2. Presence of Common Terminology Criteria for Adverse Events (CTCAE) v5.0 Grade \u22652 ventricular arrhythmias, atrial fibrillation, bradycardia, or conduction abnormality.\n    3. Unstable angina pectoris or acute myocardial infarction \u22643 months prior to first dose of study drug.\n    4. QTcF \\>470 msec (males and females). Note: If the QTcF is \\>470 msec in the first ECG, a total of 3 ECGs separated by at least 5 minutes should be performed. If the average of these 3 consecutive results for QTcF is \u2264470 msec, the participant meets eligibility in this regard.\n    5. Known history of congenital long QT syndrome.\n11. Has serious and/or uncontrolled preexisting medical condition(s) that, in the judgment of the investigator, would preclude participation in this study (for example, interstitial lung disease, severe dyspnea at rest or requiring oxygen therapy, severe renal impairment \\[e.g. estimated creatinine clearance \\<30ml/min\\], history of major surgical resection involving the stomach or small bowel, or preexisting Crohn's disease or ulcerative colitis or a preexisting chronic condition resulting in baseline Grade 2 or higher diarrhea).\n12. Prior therapy with any mitogen-activated protein kinase (MEK) or FGFR inhibitor. Prior therapy is defined as a therapeutic dosing, as determined by the Investigator.\n13. Are currently receiving or are planning to receive during participation in this study, treatment with agents that are known strong inducers or inhibitors of CYP3A4 and medications which increase serum phosphorus and/or calcium concentration. Participants are not permitted to receive enzyme-inducing anti-epileptic drugs, including carbamazepine, phenytoin, phenobarbital, and primidone.\n14. Current use of coumarin-derived anticoagulant for treatment, prophylaxis or otherwise. Therapy with heparin, low molecular weight heparin (LMWH) or fondaparinux is allowed.\n15. Have any known hypersensitivity to gemcitabine, cisplatin, calcium-lowering agents, infigratinib, or their excipients.\n16. Treatment with another investigational drug or other intervention within 30 days prior to enrollment or within 5 half-lives of the investigational product, whichever is longer.\n17. Have consumed grapefruit, grapefruit juice, grapefruit hybrids, pomegranates, star fruits, pomelos, Seville oranges or products containing juice of these fruits within 7 days prior to first dose of study drug.\n18. Have used medications known to prolong the QT interval and/or are associated with a risk of Torsades de Pointes (TdP) 7 days prior to first dose of study drug.\n19. Have used amiodarone within 90 days prior to first dose of study drug.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Chandler Regional Medical Center",
+     "city": "Chandler",
+     "state": "Arizona",
+     "zip": "85224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.30616,
+      "lon": -111.84125
+     }
+    },
+    {
+     "facility": "St. Joseph's Hospital and Medical Center",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85013",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "HonorHealth Scottsdale Osborn Medical Center",
+     "city": "Scottsdale",
+     "state": "Arizona",
+     "zip": "85251",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.50921,
+      "lon": -111.89903
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "Ivy Brain Tumor Center Website",
+     "url": "https://www.ivybraintumorcenter.org/"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Recurrent High Grade Glioma",
+     "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Phase 0",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "7"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Expansion Phase",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Recurrent High Grade Glioma",
+     "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "7"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Categorical",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "<=18 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Between 18 and 65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          }
+         ]
+        },
+        {
+         "title": ">=65 years",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEDIAN",
+     "dispersionType": "FULL_RANGE",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "63",
+           "lowerLimit": "48",
+           "upperLimit": "72"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "3"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Region of Enrollment",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "United States",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Total Concentration of Infigratinib in Enhancing and Non-Enhancing Tumor Tissue",
+     "description": "Phase 0: Total infigratinib concentration in Gd enhancing and Gd non-enhancing tumor tissue collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Total Concentration of Infigratinib in Enhancing Tissue",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "790.6",
+           "lowerLimit": "425.0",
+           "upperLimit": "1259.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Total Concentration of Infigratinib in Non-enhancing Tissue",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "628.4",
+           "lowerLimit": "86.4",
+           "upperLimit": "1524.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Unbound Concentration of Infigratinib in Enhancing and Non-Enhancing Tumor Tissue",
+     "description": "Phase 0: Unbound infigratinib concentration in Gd enhancing and Gd non-enhancing tumor tissue collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Unbound Concentration of Infigratinib in Enhancing Tissue",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.4",
+           "lowerLimit": "1.2",
+           "upperLimit": "9.1"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unbound Concentration of Infigratinib in Non-enhancing Tissue",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3.5",
+           "lowerLimit": "0.7",
+           "upperLimit": "11.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Total Concentration of Infigratinib in Plasma",
+     "description": "Phase 0: Total infigratinib concentration in blood plasma collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Total Concentration of Infigratinib in Plasma",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "146.1",
+           "lowerLimit": "56.4",
+           "upperLimit": "334.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unbound Concentration of Infigratinib in Plasma",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.4",
+           "upperLimit": "2.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Unbound Concentration of Infigratinib in Plasma",
+     "description": "Phase 0: Unbound infigratinib concentration in blood plasma collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.8",
+           "lowerLimit": "0.4",
+           "upperLimit": "2.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Total Concentration of Infigratinib in Cerebrospinal Fluid (CSF)",
+     "description": "Phase 0: Total infigratinib concentration in cerebrospinal fluid (CSF) collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Total Concentration of Infigratinib in CSF",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "7.1",
+           "lowerLimit": "1.6",
+           "upperLimit": "38.3"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unbound Concentration of Infigratinib in CSF",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "7.1",
+           "lowerLimit": "1.6",
+           "upperLimit": "38.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Unbound Concentration of Infigratinib in Cerebrospinal Fluid (CSF)",
+     "description": "Phase 0: Unbound infigratinib concentration in cerebrospinal fluid (CSF) collected intraoperatively, approximately 8 hours after study drug administration, will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "nM",
+     "timeFrame": "Intraoperative",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "7.1",
+           "lowerLimit": "1.6",
+           "upperLimit": "38.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "6-month Progression-Free Survival (PFS6) in Expansion Phase Participants",
+     "description": "Proportion of participants who remain alive without disease progression at 6 months",
+     "populationDescription": "Participants who enrolled into the expansion phase component of the study. Participants alive without progression at 6 months were censored for PFS at the date of their last tumor assessment.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Percent",
+     "timeFrame": "From the date of Phase 0 surgery until the first documentation of disease progression or death due to any cause, assessed up to 6 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent High Grade Glioma",
+       "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "3"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "66.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Mean % Change of pERK+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of pERK positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "populationDescription": "1 participant was not assessed due to insufficient tissue for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "Percentage of cells",
+     "timeFrame": "Baseline, Intraoperatively",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent High Grade Glioma",
+       "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "17.31",
+           "lowerLimit": "-27.08",
+           "upperLimit": "92.61"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Mean % Change of MIB-1+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of MIB-1 positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "populationDescription": "1 participant was not assessed due to insufficient tissue for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "Percentage of cells",
+     "timeFrame": "Baseline, Intraoperatively",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7.39",
+           "lowerLimit": "-17.28",
+           "upperLimit": "2.88"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Mean % Change of ClCas3+ Cells in Resected Post-Treatment Recurrent HGG Tissue vs Baseline Tissue",
+     "description": "Phase 0: The mean percentage change of ClCase3 positive cells in resected post-treatment recurrent high-grade glioma tumor tissue compared to baseline (archival primary high-grade glioma tumor tissue collected at screening) will be quantified using immunohistochemistry.",
+     "populationDescription": "1 participant was not assessed due to insufficient tissue for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Full Range",
+     "unitOfMeasure": "Percentage of cells",
+     "timeFrame": "Baseline, Intraoperatively",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Arm 1",
+       "description": "Phase 0: 125 mg of infigratinib administered orally for 7 days prior to surgical resection.\n\nExpansion Cohort: 125 mg of infigratinib administered orally for 21 days of a 28-day treatment cycles.\n\nInfigratinib: The Phase 0 study will include treatment of recurrent high-grade glioma participants with 125 mg of infigratinib 7 days prior to surgical resection. Participants with tumors demonstrating PK-response will continue treatment with the same dose continuously for 21 days in 28-day cycles after surgery."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.19",
+           "lowerLimit": "-27.71",
+           "upperLimit": "35.48"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) Assessed by CTCAE v5.0",
+     "description": "Expansion Phase: An AE that began after the start of study medication treatment; or if the event was continuous from baseline and was serious, study medication-related, or resulted in death, discontinuation, or interruption or reduction of trial therapy.",
+     "populationDescription": "The analysis population includes participants who took at least one dose of the study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From date of first dose until 7 days after last dose, assessed over 2 years 6 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent High Grade Glioma",
+       "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Treatment-Related Adverse Events (TRAEs) Assessed by CTCAE v5.0",
+     "description": "Expansion Phase: TRAEs are those deemed definitely, probably, and potentially related to the study drug.",
+     "populationDescription": "The analysis population includes participants who took at least one dose of the study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From date of first dose until 7 days after last dose, assessed over 2 years 6 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent High Grade Glioma",
+       "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Serious Adverse Events",
+     "description": "Expansion Phase: AE severity as defined according to CTCAE v5.0.",
+     "populationDescription": "The analysis population includes participants who took at least one dose of the study drug.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From date of first dose until 30 days after last dose, assessed over 2 years 6 months",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent High Grade Glioma",
+       "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "7"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Total Infigratinib Peak Plasma Concentration (Cmax)",
+     "description": "Phase 0: Total infigratinib peak plasma concentration (Cmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Unbound Infigratinib Peak Plasma Concentration (Cmax)",
+     "description": "Phase 0: Unbound infigratinib peak plasma concentration (Cmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Total Infigratinib Time to Peak Plasma Concentration (Tmax)",
+     "description": "Phase 0: Total infigratinib time to peak plasma concentration (Tmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Unbound Infigratinib Time to Peak Plasma Concentration (Tmax)",
+     "description": "Phase 0: Unbound infigratinib time to peak plasma concentration (Tmax) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Total Infigratinib Concentration Half-Life (T1/2)",
+     "description": "Phase 0: Total infigratinib concentration half-life (T1/2) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Unbound Infigratinib Concentration Half-Life (T1/2)",
+     "description": "Phase 0: Unbound infigratinib concentration half-life (T1/2) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Total Infigratinib Area Under the Plasma Concentration Versus Time Curve (AUC)",
+     "description": "Phase 0: Total infigratinib area under the plasma concentration versus time curve (AUC) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Unbound Infigratinib Area Under the Plasma Concentration Versus Time Curve (AUC)",
+     "description": "Phase 0: Unbound infigratinib area under the plasma concentration versus time curve (AUC) in blood plasma will be determined by a validated liquid chromatography-mass spectrometry (LC-MS) method.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "Day of surgery at pre-dose and 0.5, 1, 2, 4, 6, 8, and 24 hours post-dose",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Median Overall Survival (OS)",
+     "description": "Expansion Phase: The number of days from the date of Phase 0 surgery until the date of death due to any cause.",
+     "reportingStatus": "NOT_POSTED",
+     "timeFrame": "From the date of Phase 0 surgery until the date of death due to any cause, assessed over 2 years 6 months",
+     "denomUnitsSelected": "Participants"
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "0",
+   "timeFrame": "From the day of first enrollment until 7 days after the final participant's final visit, approximately 2 years 6 months",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Recurrent High Grade Glioma",
+     "description": "Participants with recurrent high grade glioma with FGFR1 K656E mutation, or FGFR3 K650E mutation, or FGFR3-TACC3 translocation who are scheduled for surgical resection.\n\n125 mg of infigratinib will be administered orally for 7 days prior to surgical resection during the Phase 0 component. Participants with tumors demonstrating positive PK response will continue treatment in the expansion phase component.\n\n125 mg of infigratinib will be administered orally for 21 consecutive days during 28-day treatment cycles during the expansion phase component.",
+     "deathsNumAffected": 6,
+     "deathsNumAtRisk": 7,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 7,
+     "otherNumAffected": 5,
+     "otherNumAtRisk": 7
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Diarrhea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Gastrooesophageal reflux disease",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Aphthous ulcer",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Dry mouth",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Hyperphosphataemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Hypokalaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Ageusia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Tremor",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Disturbance in attention",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Depression",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Insomnia",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Agitation",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Fatigue",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Asthenia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Vision blurred",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Dry eye",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Palmar-plantar erythrodysaesthesia syndrome",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Dry skin",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Bacteriuria",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Deafness",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Tendon disorder",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Deep vein thrombosis",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    },
+    {
+     "term": "Weight decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA (27.1)",
+     "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 7
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": true
+   },
+   "pointOfContact": {
+    "title": "Dr. Nader Sanai",
+    "organization": "Ivy Brain Tumor Center",
+    "email": "research@ivybraintumorcenter.org",
+    "phone": "602-406-8605"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot_SAP",
+     "hasProtocol": true,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Study Protocol and Statistical Analysis Plan",
+     "date": "2020-09-10",
+     "uploadDate": "2025-07-25T15:41",
+     "filename": "Prot_SAP_000.pdf",
+     "size": 5405846
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-11-10"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005910",
+     "term": "Glioma"
+    },
+    {
+     "id": "D005909",
+     "term": "Glioblastoma"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D018302",
+     "term": "Neoplasms, Neuroepithelial"
+    },
+    {
+     "id": "D017599",
+     "term": "Neuroectodermal Tumors"
+    },
+    {
+     "id": "D009373",
+     "term": "Neoplasms, Germ Cell and Embryonal"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    },
+    {
+     "id": "D009375",
+     "term": "Neoplasms, Glandular and Epithelial"
+    },
+    {
+     "id": "D009380",
+     "term": "Neoplasms, Nerve Tissue"
+    },
+    {
+     "id": "D001254",
+     "term": "Astrocytoma"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C568950",
+     "term": "infigratinib"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

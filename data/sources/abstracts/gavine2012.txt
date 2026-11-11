@@ -1,0 +1,13 @@
+# gavine2012
+short_cite: Gavine 2012 Cancer Res
+pmid: 22369928
+doi: 10.1158/0008-5472.can-11-3034
+pmcid: 
+journal:  2012
+title: AZD4547: an orally bioavailable, potent, and selective inhibitor of the fibroblast growth factor receptor tyrosine kinase family.
+pub_types: Research Support, Non-U.S. Gov't;Journal Article
+notices: 
+europepmc_query: DOI:10.1158/0008-5472.CAN-11-3034
+
+## Abstract (verbatim, Europe PMC)
+The fibroblast growth factor (FGF) signaling axis is increasingly implicated in tumorigenesis and chemoresistance. Several small-molecule FGF receptor (FGFR) kinase inhibitors are currently in clinical development; however, the predominant activity of the most advanced of these agents is against the kinase insert domain receptor (KDR), which compromises the FGFR selectivity. Here, we report the pharmacologic profile of AZD4547, a novel and selective inhibitor of the FGFR1, 2, and 3 tyrosine kinases. AZD4547 inhibited recombinant FGFR kinase activity in vitro and suppressed FGFR signaling and growth in tumor cell lines with deregulated FGFR expression. In a representative FGFR-driven human tumor xenograft model, oral administration of AZD4547 was well tolerated and resulted in potent dose-dependent antitumor activity, consistent with plasma exposure and pharmacodynamic modulation of tumor FGFR. Importantly, at efficacious doses, no evidence of anti-KDR-related effects were observed, confirming the in vivo FGFR selectivity of AZD4547. Taken together, our findings show that AZD4547 is a novel selective small-molecule inhibitor of FGFR with potent antitumor activity against FGFR-deregulated tumors in preclinical models. AZD4547 is under clinical investigation for the treatment of FGFR-dependent tumors.

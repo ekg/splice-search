@@ -1,0 +1,42 @@
+{
+ "erdafitinib": {
+  "cid": 67462786,
+  "mw": "446.5",
+  "formula": "C25H30N6O2"
+ },
+ "pemigatinib": {
+  "cid": 86705695,
+  "mw": "487.5",
+  "formula": "C24H27F2N5O4"
+ },
+ "futibatinib": {
+  "cid": 71621331,
+  "mw": "418.4",
+  "formula": "C22H22N6O3"
+ },
+ "infigratinib": {
+  "cid": 53235510,
+  "mw": "560.5",
+  "formula": "C26H31Cl2N7O3"
+ },
+ "AZD4547": {
+  "cid": 51039095,
+  "mw": "463.6",
+  "formula": "C26H33N5O3"
+ },
+ "Debio 1347": {
+  "cid": 66555680,
+  "mw": "356.4",
+  "formula": "C20H16N6O"
+ },
+ "TYRA-300": {
+  "cid": 170647464,
+  "mw": "559.5",
+  "formula": "C25H24Cl2N6O3S"
+ },
+ "LOXO-435": {
+  "cid": 171074967,
+  "mw": "496.9",
+  "formula": "C23H22ClFN8O2"
+ }
+}

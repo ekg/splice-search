@@ -1,0 +1,13 @@
+# stepien2024
+short_cite: Stepien 2024 Pediatric Blood Cancer
+pmid: 38177074
+doi: 10.1002/pbc.30836
+pmcid: 
+journal:  2024
+title: Feasibility and antitumour activity of the FGFR inhibitor erdafitnib in three paediatric CNS tumour patients.
+pub_types: Research Support, Non-U.S. Gov't;Journal Article
+notices: 
+europepmc_query: DOI:10.1002/pbc.30836
+
+## Abstract (verbatim, Europe PMC)
+Alterations of the fibroblast growth factor (FGF) signalling pathway are increasingly recognized as frequent oncogenic drivers of paediatric brain tumours. We report on three patients treated with the selective FGFR1-4 inhibitor erdafitinib. Two patients were diagnosed with a posterior fossa ependymoma group A (PFA EPN) and one with a low-grade glioma (LGG), harbouring FGFR3/FGFR1 overexpression and an FGFR1 internal tandem duplication (ITD), respectively. While both EPN patients did not respond to erdafitinib treatment, the FGFR1-ITD-harbouring tumour showed a significant decrease in tumour volume and contrast enhancement throughout treatment. The tumour remained stable 6 months after treatment discontinuation.

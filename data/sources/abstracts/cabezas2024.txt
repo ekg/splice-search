@@ -1,0 +1,13 @@
+# cabezas2024
+short_cite: Cabezas-Camarero 2024 Neuro-Oncology Advances
+pmid: 39211518
+doi: 10.1093/noajnl/vdae139
+pmcid: PMC11358818
+journal:  2024
+title: Durable benefit and slowdown in tumor growth dynamics with erdafitinib in a FGFR3-TACC3 fusion-positive IDH-wild type glioblastoma.
+pub_types: article-commentary;Journal Article
+notices: 
+europepmc_query: DOI:10.1093/noajnl/vdae139
+
+## Abstract (verbatim, Europe PMC)
+FGFR3-TACC3 fusion-positive IDH-wild-type (IDH-WT) glioblastoma (GB) is a rare GB subtype occurring in approximately 3% of cases. It is clinical behavior and molecular profile is different from those of fusion-negative IDH-WT GBs. Evidence on the role of FGFR inhibitors in FGFR-altered gliomas is limited. We present the case of a patient with a FGFR3-TACC3 fusion-positive IDH-WT GB that at its second recurrence was treated with the FGFR inhibitor erdafitinib through a compassionate use program. Although no objective response was achieved, an overt deceleration in tumor growth was evidenced and the patient remained on treatment for 5.5 months.

@@ -1,0 +1,5667 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05267106",
+   "orgStudyIdInfo": {
+    "id": "INCB 54828-209"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2021-004740-24",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "Incyte Corporation",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study to Evaluate the Efficacy and Safety of Pemigatinib in Participants With Previously Treated Glioblastoma or Other Primary Central Nervous System Tumors Harboring Activating FGFR1-3 Alterations",
+   "officialTitle": "A Phase 2, Open-Label, Single-Arm, Multicenter Study to Evaluate the Efficacy and Safety of Pemigatinib in Participants With Previously Treated Glioblastoma or Other Primary Central Nervous System Tumors Harboring Activating FGFR1-3 Alterations (FIGHT-209)",
+   "acronym": "FIGHT-209"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-11",
+   "overallStatus": "TERMINATED",
+   "whyStopped": "Recruitment ceased after a pre-planned futility interim analysis indicated a low probability to confer a clinically meaningful improvement in objective response when compared to currently available therapies. There were no safety related concerns.",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2022-05-20",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-12-17",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-12-17",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-02-15",
+   "studyFirstSubmitQcDate": "2022-02-23",
+   "studyFirstPostDateStruct": {
+    "date": "2022-03-04",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-12-09",
+   "resultsFirstSubmitQcDate": "2025-12-09",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-12-30",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-12-09",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-12-30",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Incyte Corporation",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This is an open-label, monotherapy study of pemigatinib in participants with recurrent glioblastoma (GBM) or other recurrent gliomas, circumscribed astrocytic gliomas, and glioneuronal and neuronal tumors with an activating FGFR1-3 mutation or fusion/rearrangement. This study consists of 2 cohorts, Cohorts A, and B, and will enroll approximately 82 participants into each cohort. Participants will receive pemigatinib 13.5 mg QD on a 2-week on-therapy and 1-week off-therapy schedule as long as they are receiving benefit and have not met any criteria for study withdrawal."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Glioblastoma",
+    "Adult-type Diffuse Gliomas"
+   ],
+   "keywords": [
+    "glioblastoma",
+    "GBM",
+    "adult-type diffuse gliomas",
+    "gliomas",
+    "oligodendroglioma",
+    "FGFR1-3 Alteration",
+    "FGFR1-3 fusions",
+    "FGFR1-3 rearrangements",
+    "Central nervous system tumor",
+    "isocitrate dehydrogenase",
+    "IDH-mutant astocytoma",
+    "IDH-wild-type GBM",
+    "glioneuronal",
+    "neuronal",
+    "circumscribed astrocytic glioma"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "interventionModelDescription": "This study consists of 2 cohorts and participants will receive pemigatinib 13.5 mg QD on a 2-week on-therapy and 1-week off-therapy schedule.",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 83,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Cohort A: IDH-wild-type GBM",
+     "type": "EXPERIMENTAL",
+     "description": "Participants with histopathologically proven, WHO Grade 4, IDH-wild-type GBM OR molecular diagnosis of IDH-wild-type, diffuse astrocytic glioma with molecular features of Grade 4 GBM that are recurrent, harboring FGFR1-3 fusions/or other rearrangements, or with a defined FGFR1-3 mutation or in-frame deletion.",
+     "interventionNames": [
+      "Drug: Pemigatinib"
+     ]
+    },
+    {
+     "label": "Cohort B: Other gliomas other than GBM",
+     "type": "EXPERIMENTAL",
+     "description": "Participants with other histopathologically proven gliomas other than GBM, circumscribed astrocytic gliomas, and glioneuronal and neuronal tumors that are recurrent, harboring FGFR1-3 fusions/or other rearrangements or with a defined FGFR1-3 activating mutation or in-frame deletion",
+     "interventionNames": [
+      "Drug: Pemigatinib"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Pemigatinib",
+     "description": "13.5mg tablet taken every morning (unless otherwise directed) for 2 weeks and then 1 week off.",
+     "armGroupLabels": [
+      "Cohort A: IDH-wild-type GBM",
+      "Cohort B: Other gliomas other than GBM"
+     ],
+     "otherNames": [
+      "NCB054828"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Objective Response Rate (ORR) in Participants With Recurrent Glioblastoma Based on Independent Central Review",
+     "description": "ORR was defined as the percentage of participants who achieved a best overall response of complete response (CR) or partial response (PR) based on Response Assessment in Neuro-Oncology (RANO) as determined by an independent centralized radiological review committee. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "timeFrame": "up to 651 days"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "ORR in Participants With Recurrent Non-glioblastoma Central Nervous System Tumors Based on Independent Central Review",
+     "description": "ORR was defined as the percentage of participants who achieved a best overall response of CR or PR based on RANO as determined by an independent centralized radiological review committee. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "Duration of Confirmed Response Based on Independent Central Review",
+     "description": "Duration of response was defined as the time from the first assessment of confirmed CR or PR until progressive disease (PD) (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "Duration of Unconfirmed Response Based on Independent Central Review",
+     "description": "Duration of response was defined as the time from the first assessment of unconfirmed CR or PR until progressive disease (PD) (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "ORR as Determined by Investigator Assessment",
+     "description": "ORR was defined as the percentage of participants who achieved an unconfirmed best overall response of CR or PR based on RANO as determined by investigator assessment. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "Number of Participants With Any Treatment-emergent Adverse Event (TEAE)",
+     "description": "An adverse event (AE) was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. An AE could therefore have been any unfavorable or unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of study drug. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib.",
+     "timeFrame": "up to 814 days"
+    },
+    {
+     "measure": "Number of Participants With Any \u2265Grade 3 TEAE",
+     "description": "An AE was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib. The severity of AEs was assessed using Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 Grades 1 through 5. Grade 1: mild; asymptomatic or mild symptoms; clinical or diagnostic observations only; treatment not indicated. Grade 2: moderate; minimal, local, or noninvasive treatment indicated; limiting age-appropriate activities of daily living. Grade 3: severe or medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; limiting self-care activities of daily living. Grade 4: life-threatening consequences; urgent treatment indicated. Grade 5: fatal.",
+     "timeFrame": "up to 814 days"
+    },
+    {
+     "measure": "Number of Participants With TEAEs Leading to Discontinuation of Pemigatinib, Pemigatinib Dose Interruption, and Pemigatinib Dose Reduction",
+     "description": "An AE was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. An AE could therefore have been any unfavorable or unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of study drug. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib.",
+     "timeFrame": "up to 814 days"
+    },
+    {
+     "measure": "Disease Control Rate (DCR) Based on Independent Central Review",
+     "description": "DCR was defined as the percentage of participants who achieved a best overall response of CR, PR, or stable disease (SD) based on RANO as determined by an independent centralized radiological review committee. In the case of SD, measurements must have met the SD criteria after the date of the first dose at a minimum interval of 42 days. SD occurred if the participant didn't qualify for CR, PR, or PD and required the following: stable nonenhancing (T2/FLAIR) lesions on same or lower dose of corticosteroids compared with baseline scan and clinically stable status.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "Progression-free Survival (PFS) Based on Independent Central Review",
+     "description": "PFS was defined as the time from the first dose until progressive disease (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "timeFrame": "up to 784 days"
+    },
+    {
+     "measure": "Overall Survival",
+     "description": "Overall survival was defined as the time from the first dose of study drug to death due to any cause.",
+     "timeFrame": "up to 784 days"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological, cytological, or molecular confirmation of recurrent GBM or other glioma, circumscribed astrocytic glioma, or glioneuronalor neuronal tumors that has recurred.\n* Radiographically measurable disease.\n\n  . -Karnofsky performance status \u2265 60.\n* Life expectancy \u2265 12 weeks.\n* Documentation of an actionable FGFR1-3 gene mutation or fusion/rearrangement from tissue : FGFR1-3 fusions or other rearrangements (FGFR1-3 in-frame fusions, any FGFR2 rearrangement, or FGFR1/3 rearrangement with known partner) or a defined FGFR1-3 activating mutation or in-frame deletion. Only participants with FGFR fusions or rearrangements with an intact kinase domain are eligible.\n* MRI-documented objective progression after prior therapy and must have no therapy available that is likely to provide clinical benefit.\n* Most recent archival tumor specimen must be a tumor block or a minimum of 15 unstained slides from biopsy or resection of primary tumor or metastasis.\n* Willingness to avoid pregnancy or fathering children.\n\nExclusion Criteria:\n\n* Prior receipt of an FGFR inhibitor.\n* Receipt of anticancer medications or investigational drugs for any indication or reason within 28 days before first dose of study drug.\n* Participants may have had treatment for an unlimited number of prior relapses but must not have had prior bevacizumab or other VEGF/VEGFR inhibitors (exception: prior bevacizumab is allowed if it was administered for the treatment of radiation necrosis rather than progressive tumor and was stopped at least 12 weeks prior to MRI showing tumor progression).\n* Concurrent anticancer therapy\n* Candidate for potentially curative surgery.\n* Dexamethasone (or equivalent) \\> 4 mg daily at the time of study registration\n* Current evidence of clinically significant corneal or retinal disorder as confirmed by ophthalmologic examination.\n* Diffuse leptomeningeal disease.\n* Radiation therapy administered within 12 weeks before enrollment/first dose of study drug.\n* Known additional malignancy that is progressing or requires active systemic treatment.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "99 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Victoria Ebiana, MD",
+     "affiliation": "Incyte Corporation",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Valkyrie Clinical Trials",
+     "city": "Beverly Hills",
+     "state": "California",
+     "zip": "90211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.07362,
+      "lon": -118.40036
+     }
+    },
+    {
+     "facility": "City of Hope National Medical Center",
+     "city": "Duarte",
+     "state": "California",
+     "zip": "91010",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.13945,
+      "lon": -117.97729
+     }
+    },
+    {
+     "facility": "Providence Medical Foundation",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "Usc Norris Comprehensive Cancer Center",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90033",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Stanford Neuroscience Health Center",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "94304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "Sharp Memorial Hospital",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92123",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "University of California San Francisco",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94143",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Providence St Joseph Hospital Orange Center For Cancer Prevention and Treatment",
+     "city": "Santa Monica",
+     "state": "California",
+     "zip": "90404",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.01949,
+      "lon": -118.49138
+     }
+    },
+    {
+     "facility": "Yale Cancer Center",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510-3220",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Baptist Md Anderson Cancer Center",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32207",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Miami Cancer Institute",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Orlando Health Cancer Institute Downtown Orlando",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32806",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "H. Lee Moffitt Cancer Center and Research Institute Hospital",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33612",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "University of Illinois Hospital & Health Sciences System",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60612",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "University of Iowa Hospital and Clinics",
+     "city": "Iowa City",
+     "state": "Iowa",
+     "zip": "52242",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.66113,
+      "lon": -91.53017
+     }
+    },
+    {
+     "facility": "University Medical Center New Orleans",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "University of Minnesota Health Clinics and Surgery Center",
+     "city": "Minneapolis",
+     "state": "Minnesota",
+     "zip": "55455",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.97997,
+      "lon": -93.26384
+     }
+    },
+    {
+     "facility": "Northwell Health",
+     "city": "Lake Success",
+     "state": "New York",
+     "zip": "11042",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.77066,
+      "lon": -73.71763
+     }
+    },
+    {
+     "facility": "Columbia University Irving Medical Center",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Cancer Center",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10065",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "East Carolina University",
+     "city": "Greenville",
+     "state": "North Carolina",
+     "zip": "27834",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.61266,
+      "lon": -77.36635
+     }
+    },
+    {
+     "facility": "Wake Forest Baptist Health",
+     "city": "Winston-Salem",
+     "state": "North Carolina",
+     "zip": "27157",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.09986,
+      "lon": -80.24422
+     }
+    },
+    {
+     "facility": "UC Health At Cincinnati Va Medical Center",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45229",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Cleveland Clinic Foundation",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "University of Pennsylvania Hospital",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "University of Pittsburgh Medical Center Health System",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15232",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Tennessee Oncology",
+     "city": "Chattanooga",
+     "state": "Tennessee",
+     "zip": "37403",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.04563,
+      "lon": -85.30968
+     }
+    },
+    {
+     "facility": "Tennessee Oncology",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Baylor University Medical Center",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75246",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Houston Methodist Hospital",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Huntsman Cancer Institute",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Fred Hutchinson Cancer Research Center",
+     "city": "Seattle",
+     "state": "Washington",
+     "zip": "98109",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.60621,
+      "lon": -122.33207
+     }
+    },
+    {
+     "facility": "Aalborg Universitets Hospital",
+     "city": "Aalborg",
+     "zip": "09000",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 57.048,
+      "lon": 9.9187
+     }
+    },
+    {
+     "facility": "Rigshospitalet Uni of Hospital of Copenhagen",
+     "city": "Copenhagen",
+     "zip": "02100",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.67594,
+      "lon": 12.56553
+     }
+    },
+    {
+     "facility": "Odense University Hospital",
+     "city": "Odense C",
+     "zip": "05000",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.40841,
+      "lon": 10.39538
+     }
+    },
+    {
+     "facility": "Chru de Lille Hopital Claude Huriez",
+     "city": "Lille",
+     "zip": "59037",
+     "country": "France",
+     "geoPoint": {
+      "lat": 50.63391,
+      "lon": 3.05512
+     }
+    },
+    {
+     "facility": "Chu Hopital de La Timone",
+     "city": "Marseille",
+     "zip": "13005",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "Hospital Universitaire Pitie-Salpetriere",
+     "city": "Paris",
+     "zip": "75013",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "Universitaire Du Cancer de Toulouse Institut Claudius Regaud Iuct-Oncopole",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Universitatsklinikum Bonn Aoer",
+     "city": "Bonn",
+     "zip": "53127",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.73438,
+      "lon": 7.09549
+     }
+    },
+    {
+     "facility": "Klinikum Der Johann Wolfgang Goethe University",
+     "city": "Frankfurt",
+     "zip": "60528",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.68333,
+      "lon": 10.53333
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Heidelberg",
+     "city": "Heidelberg",
+     "zip": "69120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "University Hospital Tuebingen",
+     "city": "T\u00fcbingen",
+     "zip": "72076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "Ospedale Bellaria",
+     "city": "Bologna",
+     "zip": "40139",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "Istituto Di Ricovero E Cura A Carattere Scientifico (Irccs) Ospedale San Raffaele",
+     "city": "Milan",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Iov - Istituto Oncologico Veneto Irccs",
+     "city": "Padova",
+     "zip": "35128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.38225,
+      "lon": 11.14261
+     }
+    },
+    {
+     "facility": "A.S.L. Napoli 1 Centro Ospedale Del Mare",
+     "city": "Ponticelli",
+     "zip": "80147",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.8542,
+      "lon": 14.33038
+     }
+    },
+    {
+     "facility": "Irccs Istituto Clinico Humanitas",
+     "city": "Rozzano",
+     "zip": "20089",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.38193,
+      "lon": 9.1559
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero Universitaria Citta Della Salute E Della Scienza",
+     "city": "Torino",
+     "zip": "10124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.88856,
+      "lon": 11.99138
+     }
+    },
+    {
+     "facility": "University of Tokyo Hospital",
+     "city": "Bunky\u014d City",
+     "zip": "113-8655",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.5331,
+      "lon": 139.4217
+     }
+    },
+    {
+     "facility": "National Cancer Center Hospital",
+     "city": "Ch\u016b\u014dku",
+     "zip": "104-0045",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.63867,
+      "lon": 130.67068
+     }
+    },
+    {
+     "facility": "Kyushu University Hospital",
+     "city": "Fukuoka",
+     "zip": "812-8582",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "Kyoto University Hospital",
+     "city": "Kyoto",
+     "zip": "606-8507",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.02107,
+      "lon": 135.75385
+     }
+    },
+    {
+     "facility": "Nagoya University Hospital",
+     "city": "Nagoya",
+     "zip": "466-8560",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Tohoku University Hospital",
+     "city": "Sendai",
+     "zip": "980-8574",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.26667,
+      "lon": 140.86667
+     }
+    },
+    {
+     "facility": "Netherlands Cancer Institute Antoni Van Leeuwenhoek Ziekenhuis",
+     "city": "Amsterdam",
+     "zip": "1066 CX",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.37403,
+      "lon": 4.88969
+     }
+    },
+    {
+     "facility": "Erasmus Mc Cancer Institute",
+     "city": "Rotterdam",
+     "zip": "3015 GD",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 51.9225,
+      "lon": 4.47917
+     }
+    },
+    {
+     "facility": "Hospital Del Mar",
+     "city": "Barcelona",
+     "zip": "08003",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital General Universitario Vall D Hebron",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Clinic Barcelona Main",
+     "city": "Barcelona",
+     "zip": "08036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital de La Santa Creu I Sant Pau",
+     "city": "Barcelona",
+     "zip": "08041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Ico Girona Hospital Universitari de Girona Dr Josep Trueta",
+     "city": "Girona",
+     "zip": "17007",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.98311,
+      "lon": 2.82493
+     }
+    },
+    {
+     "facility": "Ico Institut Catala D Oncologia",
+     "city": "L'Hospitalet de Llobregat",
+     "zip": "08908",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.35967,
+      "lon": 2.10028
+     }
+    },
+    {
+     "facility": "Hospital General Universitario Gregorio Maranon",
+     "city": "Madrid",
+     "zip": "28007",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Ramon Y Cajal",
+     "city": "Madrid",
+     "zip": "28034",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario 12 de Octubre",
+     "city": "Madrid",
+     "zip": "28041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Hm Sanchinarro",
+     "city": "Madrid",
+     "zip": "28050",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Clinica Universidad de Navarra (Cun)",
+     "city": "Pamplona",
+     "zip": "31008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 42.81687,
+      "lon": -1.64323
+     }
+    },
+    {
+     "facility": "Hospital General de Catalunya",
+     "city": "Sant Cugat del Vall\u00e8s",
+     "zip": "08190",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.47063,
+      "lon": 2.08611
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen Del Rocio",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital General Universitario de Valencia",
+     "city": "Valencia",
+     "zip": "46014",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Addenbrooke'S Hospital",
+     "city": "Cambridge",
+     "zip": "CB2 0QQ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.2,
+      "lon": 0.11667
+     }
+    },
+    {
+     "facility": "Velindre Cancer Centre",
+     "city": "Cardiff",
+     "zip": "CF14 2TL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.48,
+      "lon": -3.18
+     }
+    },
+    {
+     "facility": "St James'S University Hospital",
+     "city": "Leeds",
+     "zip": "LS9 7TF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.79648,
+      "lon": -1.54785
+     }
+    },
+    {
+     "facility": "Guys Hospital",
+     "city": "London",
+     "zip": "SE1 9RT",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "The Royal Marsden Nhs Foundation Trust - Sutton",
+     "city": "London",
+     "zip": "SW3 6JJ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "The Royal Marsden Nhs Foundation Trust - Chelsea",
+     "city": "London",
+     "zip": "SW36JJ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "The Christie Nhs Foundation Trust Uk",
+     "city": "Manchester",
+     "zip": "M20 4BX",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48095,
+      "lon": -2.23743
+     }
+    },
+    {
+     "facility": "The Clatterbridge Cancer Centre",
+     "city": "Metropolitan Borough of Wirral",
+     "zip": "CH63 4JY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.37616,
+      "lon": -3.10501
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "Incyte shares data with qualified external researchers after a research proposal is submitted. These requests are reviewed and approved by a review panel on the basis of scientific merit. All data provided is anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations. The trial data availability is according to the criteria and process described on https://www.incyte.com/our-company/compliance-and-transparency",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP"
+   ],
+   "timeFrame": "Data will be shared after the primary publication or 2 years after the study has ended for market authorized products and indications.",
+   "accessCriteria": "Data from eligible studies will be shared with qualified researchers according to the criteria and process described in the Data Sharing section of the www.incyteclinicaltrials.com website. For approved requests, the researchers will be granted access to anonymized data under the terms of a data sharing agreement.",
+   "url": "https://www.incyte.com/our-company/compliance-and-transparency"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "This study was conducted at 31 study centers in Denmark, France, Germany, Italy, Japan, Netherlands, Spain, the United Kingdom, and the United States.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Recurrent Glioblastoma",
+     "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+    },
+    {
+     "id": "FG001",
+     "title": "Recurrent Non-glioblastoma CNS Tumors",
+     "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "74"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "9"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "74"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "9"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "50"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Study terminated by Sponsor",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "24"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "6"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Recurrent Glioblastoma",
+     "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+    },
+    {
+     "id": "BG001",
+     "title": "Recurrent Non-glioblastoma CNS Tumors",
+     "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "74"
+      },
+      {
+       "groupId": "BG001",
+       "value": "9"
+      },
+      {
+       "groupId": "BG002",
+       "value": "83"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "57.0",
+           "spread": "11.45"
+          },
+          {
+           "groupId": "BG001",
+           "value": "39.2",
+           "spread": "12.75"
+          },
+          {
+           "groupId": "BG002",
+           "value": "55.1",
+           "spread": "12.79"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "30"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "33"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "44"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "50"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "60"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "66"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "13"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "16"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "White/Caucasian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "58"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64"
+          }
+         ]
+        },
+        {
+         "title": "Black/African-American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "7"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          }
+         ]
+        },
+        {
+         "title": "Unknown",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "Captured as \"Other\" in Database",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "1"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Objective Response Rate (ORR) in Participants With Recurrent Glioblastoma Based on Independent Central Review",
+     "description": "ORR was defined as the percentage of participants who achieved a best overall response of complete response (CR) or partial response (PR) based on Response Assessment in Neuro-Oncology (RANO) as determined by an independent centralized radiological review committee. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "populationDescription": "Full Analysis Set: all enrolled participants who received at least 1 dose of pemigatinib. The 95% confidence interval (CI) was calculated based on the exact method for binomial distribution.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "up to 651 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "0"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Confirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.4",
+           "lowerLimit": "1.49",
+           "upperLimit": "13.27"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unconfirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.1",
+           "lowerLimit": "3.03",
+           "upperLimit": "16.82"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "ORR in Participants With Recurrent Non-glioblastoma Central Nervous System Tumors Based on Independent Central Review",
+     "description": "ORR was defined as the percentage of participants who achieved a best overall response of CR or PR based on RANO as determined by an independent centralized radiological review committee. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "populationDescription": "Full Analysis Set. The 95% CI was calculated based on the exact method for binomial distribution.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "0"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Confirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG001",
+           "value": "22.2",
+           "lowerLimit": "2.81",
+           "upperLimit": "60.01"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unconfirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG001",
+           "value": "22.2",
+           "lowerLimit": "2.81",
+           "upperLimit": "60.01"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Duration of Confirmed Response Based on Independent Central Review",
+     "description": "Duration of response was defined as the time from the first assessment of confirmed CR or PR until progressive disease (PD) (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "populationDescription": "Full Analysis Set. Only those participants with a confirmed CR or PR were analyzed. The 95% CIs were calculated using the Brookmeyer and Crowley method.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "The median and the lower and upper bounds of the confidence interval were not estimable because no responders had disease progression or died."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "The median and the lower and upper bounds of the confidence interval were not estimable because no responders had disease progression or died."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Duration of Unconfirmed Response Based on Independent Central Review",
+     "description": "Duration of response was defined as the time from the first assessment of unconfirmed CR or PR until progressive disease (PD) (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "populationDescription": "Full Analysis Set. Only those participants with an unconfirmed CR or PR were analyzed. The 95% CIs were calculated using the Brookmeyer and Crowley method.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "NA",
+           "lowerLimit": "1.74",
+           "upperLimit": "NA",
+           "comment": "The median and the upper bound of the confidence interval were not estimable because too few responders had disease progression or died."
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "NA",
+           "upperLimit": "NA",
+           "comment": "The median and the lower and upper bounds of the confidence interval were not estimable because no responders had disease progression or died."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "ORR as Determined by Investigator Assessment",
+     "description": "ORR was defined as the percentage of participants who achieved an unconfirmed best overall response of CR or PR based on RANO as determined by investigator assessment. CR requires all of the following: disappearance of all enhancing measurable/nonmeasurable disease sustained for \u22654 weeks; no new lesions; stable/improved nonenhancing lesions; off corticosteroids/on physiologic replacement doses only and stable/improved clinically. PR requires all of the following: \u226550% decrease, compared with baseline, in the sum of products of perpendicular diameters of all measurable enhancing lesions sustained for \u22654 weeks; no progression of nonmeasurable disease; no new lesions; stable or improved nonenhancing lesions on same/lower dose of corticosteroids compared with baseline scan; on a corticosteroid dose not greater than the dose at time of baseline scan and stable/improved clinically.",
+     "populationDescription": "Full Analysis Set. The 95% CIs were calculated based on the exact method for binomial distribution.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "8.1",
+           "lowerLimit": "3.03",
+           "upperLimit": "16.82"
+          },
+          {
+           "groupId": "OG001",
+           "value": "22.2",
+           "lowerLimit": "2.81",
+           "upperLimit": "60.01"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Any Treatment-emergent Adverse Event (TEAE)",
+     "description": "An adverse event (AE) was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. An AE could therefore have been any unfavorable or unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of study drug. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib.",
+     "populationDescription": "Safety Population: all enrolled participants who received at least 1 dose of pemigatinib",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "up to 814 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73"
+          },
+          {
+           "groupId": "OG001",
+           "value": "9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Any \u2265Grade 3 TEAE",
+     "description": "An AE was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib. The severity of AEs was assessed using Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 Grades 1 through 5. Grade 1: mild; asymptomatic or mild symptoms; clinical or diagnostic observations only; treatment not indicated. Grade 2: moderate; minimal, local, or noninvasive treatment indicated; limiting age-appropriate activities of daily living. Grade 3: severe or medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; limiting self-care activities of daily living. Grade 4: life-threatening consequences; urgent treatment indicated. Grade 5: fatal.",
+     "populationDescription": "Safety Population",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "up to 814 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "27"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With TEAEs Leading to Discontinuation of Pemigatinib, Pemigatinib Dose Interruption, and Pemigatinib Dose Reduction",
+     "description": "An AE was defined as any untoward medical occurrence associated with the use of a drug in humans, whether or not it was considered drug related. An AE could therefore have been any unfavorable or unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of study drug. A TEAE was defined as an AE reported for the first time or the worsening of a pre-existing event after the first dose of pemigatinib and within 30 days of the last dose of pemigatinib.",
+     "populationDescription": "Safety Population",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "up to 814 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "TEAEs leading to discontinuation of pemigatinib",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "TEAEs leading to pemigatinib dose interruption",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "22"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "TEAEs leading to pemigatinib dose reduction",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Disease Control Rate (DCR) Based on Independent Central Review",
+     "description": "DCR was defined as the percentage of participants who achieved a best overall response of CR, PR, or stable disease (SD) based on RANO as determined by an independent centralized radiological review committee. In the case of SD, measurements must have met the SD criteria after the date of the first dose at a minimum interval of 42 days. SD occurred if the participant didn't qualify for CR, PR, or PD and required the following: stable nonenhancing (T2/FLAIR) lesions on same or lower dose of corticosteroids compared with baseline scan and clinically stable status.",
+     "populationDescription": "Full Analysis Set. The 95% CIs were calculated based on the exact method for binomial distribution.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Confirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "36.5",
+           "lowerLimit": "25.60",
+           "upperLimit": "48.49"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7",
+           "lowerLimit": "29.93",
+           "upperLimit": "92.51"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Unconfirmed tumor responses",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "36.5",
+           "lowerLimit": "25.60",
+           "upperLimit": "48.49"
+          },
+          {
+           "groupId": "OG001",
+           "value": "66.7",
+           "lowerLimit": "29.93",
+           "upperLimit": "92.51"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Progression-free Survival (PFS) Based on Independent Central Review",
+     "description": "PFS was defined as the time from the first dose until progressive disease (according to RANO and assessed by an independent centralized radiological review committee) or death (whichever occurred first). Progression was defined by any of the following: \u226525% increase in the sum of the products of perpendicular diameters of enhancing lesions (compared with baseline if no decrease) on stable or increasing doses of corticosteroids; a significant increase in T2/FLAIR nonenhancing lesions on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not due to comorbid events; the appearance of any new lesions; clear progression of nonmeasurable lesions; or definite clinical deterioration not attributable to other causes apart from the tumor, or to decrease in corticosteroid dose.",
+     "populationDescription": "Full Analysis Set. The 95% CIs were calculated using the Brookmeyer and Crowley method.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.07",
+           "lowerLimit": "2.04",
+           "upperLimit": "2.37"
+          },
+          {
+           "groupId": "OG001",
+           "value": "NA",
+           "lowerLimit": "1.74",
+           "upperLimit": "NA",
+           "comment": "The median and the upper bound of the confidence interval were not estimable because too few participants had disease progression or died."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Overall Survival",
+     "description": "Overall survival was defined as the time from the first dose of study drug to death due to any cause.",
+     "populationDescription": "Full Analysis Set. The 95% CIs were calculated using the Brookmeyer and Crowley method.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "months",
+     "timeFrame": "up to 784 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Recurrent Glioblastoma",
+       "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      },
+      {
+       "id": "OG001",
+       "title": "Recurrent Non-glioblastoma CNS Tumors",
+       "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "74"
+        },
+        {
+         "groupId": "OG001",
+         "value": "9"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "11.37",
+           "lowerLimit": "9.23",
+           "upperLimit": "14.85"
+          },
+          {
+           "groupId": "OG001",
+           "value": "24.08",
+           "lowerLimit": "18.79",
+           "upperLimit": "NA",
+           "comment": "The upper bound of the confidence interval was not estimable because too few participants died."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "up to 814 days",
+   "description": "Adverse events have been reported for the Safety Population, comprised of all enrolled participants who received at least 1 dose of pemigatinib.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Recurrent Glioblastoma",
+     "description": "Participants with recurrent glioblastoma with defined activating fibroblast growth factor receptor (FGFR) gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions.",
+     "deathsNumAffected": 50,
+     "deathsNumAtRisk": 74,
+     "seriousNumAffected": 17,
+     "seriousNumAtRisk": 74,
+     "otherNumAffected": 71,
+     "otherNumAtRisk": 74
+    },
+    {
+     "id": "EG001",
+     "title": "Recurrent Non-glioblastoma CNS Tumors",
+     "description": "Participants with recurrent non-glioblastoma central nervous system (CNS) tumors with defined activating FGFR gene alterations received pemigatinib 13.5 milligrams (mg) once daily (QD) on a 2-week on-therapy and 1-week off-therapy schedule as long as they were receiving benefit and had not met any criteria for treatment discontinuation. Defined activating gene alterations included FGFR 1-3 fusions or rearrangements with intact FGFR kinase domain, or a defined set of FGFR 1-3 activating mutations or in-frame deletions.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 9,
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 9,
+     "otherNumAffected": 9,
+     "otherNumAtRisk": 9
+    },
+    {
+     "id": "EG002",
+     "title": "Total",
+     "description": "Total",
+     "deathsNumAffected": 52,
+     "deathsNumAtRisk": 83,
+     "seriousNumAffected": 17,
+     "seriousNumAtRisk": 83,
+     "otherNumAffected": 80,
+     "otherNumAtRisk": 83
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Acute kidney injury",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Aphasia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Asthenia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Cognitive disorder",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Confusional state",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Epilepsy",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Faecaloma",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Haemorrhage intracranial",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hemiparesis",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Herpes zoster",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Intestinal perforation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Lumbar vertebral fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Partial seizures with secondary generalisation",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Pulmonary embolism",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Stroke-like migraine attacks after radiation therapy",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Wound dehiscence",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Abdominal discomfort",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Alanine aminotransferase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 12,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 18,
+       "numAffected": 14,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Alopecia",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 16,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 25,
+       "numAffected": 23,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Amylase decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Anaemia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Anal haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Anxiety",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Aphasia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Arthralgia",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Aspartate aminotransferase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Asthenia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 10,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 20,
+       "numAffected": 12,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood alkaline phosphatase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood creatinine decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood creatinine increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood lactate dehydrogenase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood parathyroid hormone decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood phosphorus increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Blood urea decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Chalazion",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Confusional state",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Conjunctivitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 16,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 21,
+       "numAffected": 20,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Contusion",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Cortisol decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Cough",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dehydration",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Depressed mood",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Depression",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dermatitis atopic",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 57,
+       "numAffected": 33,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 12,
+       "numAffected": 8,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 69,
+       "numAffected": 41,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dry eye",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 11,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dry mouth",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dry skin",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 11,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dysgeusia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Ear infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Embolism",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Epistaxis",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Eye pruritus",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Eyelash thickening",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Fatigue",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 23,
+       "numAffected": 21,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 26,
+       "numAffected": 24,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Gamma-glutamyltransferase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Gastritis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Gastrooesophageal reflux disease",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Gonadotrophin deficiency",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Haemoglobin decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hair colour changes",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 14,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 20,
+       "numAffected": 15,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hypercalcaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hyperphosphataemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 89,
+       "numAffected": 54,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 7,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 100,
+       "numAffected": 61,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hypertension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hyperthyroidism",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hypomagnesaemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 3,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hyponatraemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hypophosphataemia",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 21,
+       "numAffected": 16,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 27,
+       "numAffected": 20,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Hypothalamo-pituitary disorder",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Influenza like illness",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Insomnia",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Keratopathy",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Lipase decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Lipase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Lymphocyte count decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Madarosis",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Muscle spasms",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Muscular weakness",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Myalgia",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nail discolouration",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nail disorder",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 15,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 16,
+       "numAffected": 16,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nail infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nasal dryness",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nasopharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 9,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Neutropenia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Neutrophil count increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Onychalgia",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Onychoclasis",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Onycholysis",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Onychomadesis",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Oral pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Pain in extremity",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Palmar-plantar erythrodysaesthesia syndrome",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Paraesthesia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Paronychia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Partial seizures",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Pharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Punctate keratitis",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Pyrexia",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Retinal exudates",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 10,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 15,
+       "numAffected": 11,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Skin infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Stomatitis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 21,
+       "numAffected": 14,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 21,
+       "numAffected": 14,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Taste disorder",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Temperature regulation disorder",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Transaminases increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Vision blurred",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Vitamin D decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Vitamin D deficiency",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "Weight decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "White blood cell count decreased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 3,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 4,
+       "numAtRisk": 83
+      }
+     ]
+    },
+    {
+     "term": "White blood cell count increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 74
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 9
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 83
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "limitationsAndCaveats": {
+    "description": "The study was terminated by the sponsor after the prespecified interim analysis did not meet the futility boundary."
+   },
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "Following the first publication, the Institution and/or Principal Investigator may publish data or results from the Study, provided, however, that the Institution and/or Principal Investigator submits the proposed publication to the Sponsor for review at least sixty (60) days prior to the date of the proposed publication. Sponsor may remove from the proposed publication any information that is considered confidential and/or proprietary other than Study data and results."
+   },
+   "pointOfContact": {
+    "title": "Study Director",
+    "organization": "Incyte Corporation",
+    "email": "medinfo@incyte.com",
+    "phone": "1-855-463-3463"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2024-07-26",
+     "uploadDate": "2025-12-09T17:45",
+     "filename": "Prot_000.pdf",
+     "size": 16076934
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2023-09-19",
+     "uploadDate": "2025-12-09T17:45",
+     "filename": "SAP_001.pdf",
+     "size": 592614
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-11-10"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005909",
+     "term": "Glioblastoma"
+    },
+    {
+     "id": "D005910",
+     "term": "Glioma"
+    },
+    {
+     "id": "D009837",
+     "term": "Oligodendroglioma"
+    },
+    {
+     "id": "D016543",
+     "term": "Central Nervous System Neoplasms"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D001254",
+     "term": "Astrocytoma"
+    },
+    {
+     "id": "D018302",
+     "term": "Neoplasms, Neuroepithelial"
+    },
+    {
+     "id": "D017599",
+     "term": "Neuroectodermal Tumors"
+    },
+    {
+     "id": "D009373",
+     "term": "Neoplasms, Germ Cell and Embryonal"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    },
+    {
+     "id": "D009375",
+     "term": "Neoplasms, Glandular and Epithelial"
+    },
+    {
+     "id": "D009380",
+     "term": "Neoplasms, Nerve Tissue"
+    },
+    {
+     "id": "D009423",
+     "term": "Nervous System Neoplasms"
+    },
+    {
+     "id": "D009371",
+     "term": "Neoplasms by Site"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000705477",
+     "term": "pemigatinib"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

@@ -1,0 +1,13 @@
+# wang2024cas13
+short_cite: Wang 2024 (CRISPR-Cas13a)
+pmid: 39717713
+doi: 10.2147/ott.s492659
+pmcid: PMC11664097
+journal:  2024
+title: CRISPR-Cas13a Targeting the FGFR3-TACC3 Fusion Gene Inhibits Proliferation of Bladder Cancer Cells in vitro and in vivo.
+pub_types: research-article;Journal Article
+notices: 
+europepmc_query: PMCID:PMC11664097
+
+## Abstract (verbatim, Europe PMC)
+<h4>Introduction</h4>The FGFR3-TACC3 fusion gene exists in a variety of malignant tumors, including bladder cancer. In our ongoing research on the CRISPR-Cas13a gene-editing system, we reported the use of CRISPR-Cas13a gene-editing system to knockout FGFR3-TACC3 and inhibit the proliferation of bladder tumor cells.<h4>Purpose</h4> This study aimed to use the CRISPR-Cas13a gene-editing system to target the FGFR3-TACC3 fusion gene in bladder cancer cells, which has the potential to be a new and effective treatment for bladder cancer.<h4>Materials and methods</h4>The efficacy of the CRISPR-Cas13a gene-editing system was analysed by qRT-PCR. The inhibitory effects of Cas13a-mediated knockdown of the FGFR3-TACC3 fusion gene on the proliferation of RT4 and RT112 cell lines were assessed utilizing CCK-8, EdU, and organoid formation assays. Subsequently, the comparative tumorigenic capability of RT4 cells with FGFR3-TACC3 knockdown achieved by Cas13a was examined in a nude mouse model.<h4>Results</h4>At the cellular level, the comparative analysis of FGFR3-TACC3 knockdown efficacy between CRISPR-Cas13a and shRNA revealed a more pronounced reduction with the former. This knockdown effectively curtailed cellular proliferation, with CRISPR-Cas13a-mediated knockdown exhibiting a superior inhibitory effect over shRNA-mediated knockdown. In organoid cultures derived from RT4 cells, a similar trend was observed, with Cas13a-mediated knockdown of FGFR3-TACC3 leading to a more substantial suppression of proliferation compared to shRNA-mediated knockdown. In vivo tumor models corroborated these findings, demonstrating a significantly diminished tumor volume in the Cas13a-treated cohort relative to both the control and shRNA-treated groups.<h4>Conclusion</h4>The CRISPR-Cas13a gene-editing system has been demonstrated to significantly suppress tumor proliferation both in vitro and in vivo, thereby presenting itself as a promising candidate for a novel and efficacious therapeutic intervention in bladder cancer treatment.

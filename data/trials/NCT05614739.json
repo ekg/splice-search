@@ -1,0 +1,1515 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05614739",
+   "orgStudyIdInfo": {
+    "id": "18594"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "J4G-OX-JZVA",
+     "type": "OTHER",
+     "domain": "Eli Lilly and Company"
+    },
+    {
+     "id": "2022-502755-59-00",
+     "type": "OTHER",
+     "domain": "EU CTR #"
+    },
+    {
+     "id": "LOXO-FG3-22001",
+     "type": "OTHER",
+     "domain": "Eli Lilly and Company"
+    }
+   ],
+   "organization": {
+    "fullName": "Eli Lilly and Company",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "FORAGER-1: A Study of Vepugratinib (LY3866288; LOXO-435) in Participants With Cancer With a Change in a Gene Called FGFR3",
+   "officialTitle": "FORAGER-1: A Phase 1, Open-Label, Multicenter Study of Vepugratinib (LY3866288; LOXO-435) in Locally Advanced or Metastatic Solid Tumors Including Urothelial Cancer and Muscle Invasive Bladder Cancer With FGFR3 Alterations",
+   "acronym": "FORAGER-1"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-11",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2023-01-12",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2027-06",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2027-06",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2022-11-07",
+   "studyFirstSubmitQcDate": "2022-11-07",
+   "studyFirstPostDateStruct": {
+    "date": "2022-11-14",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-03",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-04",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Eli Lilly and Company",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The main purpose of this study is to learn more about the safety, side effects, and effectiveness of Vepugratinib by itself or when it is combined with other medicines that treat cancer. Vepugratinib may be used to treat cancer of the cells that line the urinary system and other solid tumor cancers that have a change in a particular gene (known as the FGFR3 gene). Study participation could last up to approximately 6 years, depending on which part of the study you join.",
+   "detailedDescription": "This is an open-label, multi-center, phase 1 study in participants with FGFR3-altered advanced solid tumor malignancy including metastatic urothelial cancer (UC), muscle-invasive bladder cancer (MIBC), and low grade intermediate risk non-muscle-invasive bladder cancer (LG IR NMIBC). The study will be conducted in 2 phases. Phase 1a will assess safety, tolerability, and pharmacokinetics of Vepugratinib to determine the optimal dose for further expansion. Phase 1b will include dose expansion cohorts to evaluate the efficacy and safety of Vepugratinib as monotherapy or in combinations with other medicines that treat cancer."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Urinary Bladder Neoplasms",
+    "Neoplasm Metastasis",
+    "Ureteral Neoplasms"
+   ],
+   "keywords": [
+    "Bladder Cancer",
+    "Bladder Urothelial Carcinoma",
+    "Urinary Bladder Cancer",
+    "Urinary Tract Cancer",
+    "Renal Pelvis Cancer",
+    "Ureter Cancer",
+    "Non-Muscle Invasive Bladder Cancer",
+    "Muscle Invasive Bladder Cancer"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE1"
+   ],
+   "designInfo": {
+    "allocation": "NON_RANDOMIZED",
+    "interventionModel": "SEQUENTIAL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 677,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Phase 1a: Cohort A1 Vepugratinib Monotherapy Dose Escalation",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally",
+     "interventionNames": [
+      "Drug: Vepugratinib"
+     ]
+    },
+    {
+     "label": "Phase 1a: Cohort A2 Vepugratinib Monotherapy Dose Optimization",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally",
+     "interventionNames": [
+      "Drug: Vepugratinib"
+     ]
+    },
+    {
+     "label": "Phase 1b: Cohort B1, B2, B4, C1, and D1 Vepugratinib Monotherapy Dose Expansion",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally",
+     "interventionNames": [
+      "Drug: Vepugratinib"
+     ]
+    },
+    {
+     "label": "Phase 1b: Cohort B5 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally in combination with pembrolizumab administered IV and enfortumab vedotin administered IV",
+     "interventionNames": [
+      "Drug: Vepugratinib",
+      "Drug: Pembrolizumab",
+      "Drug: enfortumab vedotin"
+     ]
+    },
+    {
+     "label": "Phase 1b: MIBC Cohort B6 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally in combination with pembrolizumab administered IV and enfortumab vedotin administered IV",
+     "interventionNames": [
+      "Drug: Vepugratinib",
+      "Drug: Pembrolizumab",
+      "Drug: enfortumab vedotin"
+     ]
+    },
+    {
+     "label": "Experimental: Phase 1b: Cohort B7 Vepugratinib Plus Trastuzumab Deruxtecan",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally in combination with trastuzumab deruxtecan administered IV",
+     "interventionNames": [
+      "Drug: Vepugratinib",
+      "Drug: Trastuzumab Deruxtecan"
+     ]
+    },
+    {
+     "label": "Phase 1b: NMIBC Cohort B8 Vepugratinib Monotherapy Dose Expansion",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib administered orally",
+     "interventionNames": [
+      "Drug: Vepugratinib"
+     ]
+    },
+    {
+     "label": "Phase 1b: Cohort D2 (Drug to Drug Interaction)",
+     "type": "EXPERIMENTAL",
+     "description": "Vepugratinib Plus Midazolam Plus Digoxin Plus Rosuvastatin (Lead-In Only) followed by Vepugratinib Monotherapy\n\nVepugratinib administered orally\n\nMidazolam with digoxin with rosuvastatin administered orally once per cycle for 2 cycles.",
+     "interventionNames": [
+      "Drug: Vepugratinib",
+      "Drug: Midazolam",
+      "Drug: Digoxin",
+      "Drug: Rosuvastatin"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Vepugratinib",
+     "description": "Oral",
+     "armGroupLabels": [
+      "Experimental: Phase 1b: Cohort B7 Vepugratinib Plus Trastuzumab Deruxtecan",
+      "Phase 1a: Cohort A1 Vepugratinib Monotherapy Dose Escalation",
+      "Phase 1a: Cohort A2 Vepugratinib Monotherapy Dose Optimization",
+      "Phase 1b: Cohort B1, B2, B4, C1, and D1 Vepugratinib Monotherapy Dose Expansion",
+      "Phase 1b: Cohort B5 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+      "Phase 1b: Cohort D2 (Drug to Drug Interaction)",
+      "Phase 1b: MIBC Cohort B6 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+      "Phase 1b: NMIBC Cohort B8 Vepugratinib Monotherapy Dose Expansion"
+     ],
+     "otherNames": [
+      "LY3866288",
+      "LOXO-435"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Pembrolizumab",
+     "description": "IV",
+     "armGroupLabels": [
+      "Phase 1b: Cohort B5 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+      "Phase 1b: MIBC Cohort B6 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "enfortumab vedotin",
+     "description": "IV",
+     "armGroupLabels": [
+      "Phase 1b: Cohort B5 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin",
+      "Phase 1b: MIBC Cohort B6 Vepugratinib Plus Pembrolizumab Plus Enfortumab Vedotin"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Trastuzumab Deruxtecan",
+     "description": "IV",
+     "armGroupLabels": [
+      "Experimental: Phase 1b: Cohort B7 Vepugratinib Plus Trastuzumab Deruxtecan"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Midazolam",
+     "description": "Oral",
+     "armGroupLabels": [
+      "Phase 1b: Cohort D2 (Drug to Drug Interaction)"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Digoxin",
+     "description": "Oral",
+     "armGroupLabels": [
+      "Phase 1b: Cohort D2 (Drug to Drug Interaction)"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Rosuvastatin",
+     "description": "Oral",
+     "armGroupLabels": [
+      "Phase 1b: Cohort D2 (Drug to Drug Interaction)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Overall Response Rate (ORR)",
+     "timeFrame": "Up to Approximately 30 Months or 2.5 Years"
+    },
+    {
+     "measure": "Pharmacokinetics (PK) of Vepugratinib: Area Under the Concentration versus Time Curve (AUC)",
+     "timeFrame": "Up to 2 Months"
+    },
+    {
+     "measure": "PK of Midazolam, Rosuvastatin, and Digoxin Administered Alone and in the Presence of Vepugratinib: Area Under the Concentration versus Time Curve (AUC[0-inf])",
+     "timeFrame": "Up to 2 Months"
+    },
+    {
+     "measure": "Complete Response Rate (CRR) in Participants with Low-Grade Intermediate-Risk Non-Muscle Invasive Bladder Cancer (LG IR NMIBC)",
+     "timeFrame": "Up to approximately 24 months or 5 years"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change from Baseline in Bladder-Related Symptoms, Measured by Functional Assessment of Cancer Therapy - Bladder (FACT-Bl) Subscale (BlCS)",
+     "timeFrame": "Cycle 1 Day 1, Cycle 2 Day 1, and Cycle 3 Day 1 (28 Day Cycles)"
+    },
+    {
+     "measure": "Change from Baseline in Physical Function, Measured by FACT- Physical Well-Being Scale (PWB) Subscale",
+     "timeFrame": "Up to Approximately 30 Months or 2.5 Years"
+    },
+    {
+     "measure": "Event-Free Survival (EFS) in Participants with Muscle Invasive Bladder Cancer (MIBC)",
+     "timeFrame": "Up to approximately 30 months or 2.5 years"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Cohort A1, C1, D1, and D2: Locally advanced or metastatic solid tumor malignancy with a qualifying FGFR3 alteration.\n* Cohort A2, B2, B5 and B7: Urothelial cancer (UC) that is locally advanced or metastatic with a qualifying FGFR3 genetic alteration.\n* Cohorts B1 and B4: Urothelial cancer that is locally advanced or metastatic and have received prior erdafitinib.\n* Cohort B6: Muscle Invasive Bladder Cancer with a qualifying FGFR3 alteration.\n* Cohort B7: Urothelial cancer that is locally advanced or metastatic with a qualifying FGFR3 genetic alteration and expression of human epidermal growth factor receptor 2 (HER2).\n* Cohort B8: Low Grade Intermediate Risk Non-Muscle Invasive Bladder cancer and a qualifying FGFR3 genetic alteration.\n* Measurability of disease:\n\n  * Cohort A1, D1, and D2: Measurable or non-measurable disease as defined by Response Evaluation Criteria in Solid Tumors v 1.1 (RECIST v1.1).\n  * Cohorts A2, B1, B2, B4, B5, B7, and C1: Measurable disease required as defined by RECIST v1.1.\n  * Cohort B8: Baseline disease which includes at least 1 lesion.\n* Have an Eastern Cooperative Oncology Group (ECOG) performance status of:\n\n  * 0 or 1 for Cohorts A1, A2, B5, B6, B7, and B8.\n  * Less than or equal to 2 for Cohorts B1, B2, B4, C1, DI and D2.\n* Cohort B6: Must be eligible for radical cystectomy plus pelvic lymph node dissection and agree to undergo curative intent standard radical cystectomy plus pelvic lymph node dissection.\n\nExclusion Criteria:\n\n* Participants with primary central nervous system (CNS) malignancy.\n* Untreated or uncontrolled CNS metastases.\n* Current evidence of corneal keratopathy or retinal disorder. Individuals with asymptomatic ophthalmic conditions may be eligible.\n* Any serious unresolved toxicities from prior therapy.\n* Significant cardiovascular disease.\n* Prolongation of the QT interval corrected for heart rate using Fridericia's formula (QTcF).\n* Active uncontrolled systemic infection or other clinically significant medical conditions.\n* Participants who are pregnant, lactating, or plan to breastfeed during the study or within 6 months of the last dose of study treatment. Participants who have stopped breastfeeding may be enrolled.\n* Cohort D1 only:\n\n  * Have had renal transplantation.\n  * Have a known history of nephrotic syndrome.\n  * Have uncontrolled fluid overload, including clinically significant ascites, pleural effusion, or peripheral edema.\n  * Have uncontrolled hypertension.\n  * Are on hemodialysis or similar.\n* Cohort D2 only:\n\n  * Have a history of:\n  * Ventricular tachycardia or ventricular fibrillation.\n  * Hypertrophic obstructive cardiomyopathy unless managed concurrently with atrial fibrillation.\n  * Wolff-Parkinson-White syndrome.\n  * Second- or third-degree atrioventricular block unless a functioning pacemaker is in place.\n  * Heart rate less than (\\<) 50 bpm.\n  * Have any of these medical conditions:\n  * Severe respiratory insufficiency.\n  * Sleep apnea syndrome.\n  * Myasthenia gravis.\n  * Acute narrow-angle glaucoma.\n  * Active liver disease or clinically significant hepatic impairment.\n  * History of myopathy or rhabdomyolysis with any HMG-CoA reductase inhibitor.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "centralContacts": [
+    {
+     "name": "Trial questions or participation questions: 1-877-CTLILLY (1-877-285-4559) or",
+     "role": "CONTACT",
+     "phone": "1-317-615-4559",
+     "email": "LillyTrials@Lilly.com"
+    },
+    {
+     "name": "Physicians interested in becoming principal investigators please contact",
+     "role": "CONTACT",
+     "email": "clinical_inquiry_hub@lilly.com"
+    }
+   ],
+   "overallOfficials": [
+    {
+     "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 8 AM - 8 PM Eastern time (UTC/GMT - 5 hours, EST)",
+     "affiliation": "Eli Lilly and Company",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "University of Arizona - Cancer Center",
+     "status": "RECRUITING",
+     "city": "Tucson",
+     "state": "Arizona",
+     "zip": "85719",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.22174,
+      "lon": -110.92648
+     }
+    },
+    {
+     "facility": "City of Hope",
+     "status": "RECRUITING",
+     "city": "Duarte",
+     "state": "California",
+     "zip": "91010",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.13945,
+      "lon": -117.97729
+     }
+    },
+    {
+     "facility": "University of California, Los Angeles (UCLA) - Division of Hematology-Oncology",
+     "status": "RECRUITING",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90095",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "University of California - Irvine",
+     "status": "RECRUITING",
+     "city": "Orange",
+     "state": "California",
+     "zip": "92868",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.78779,
+      "lon": -117.85311
+     }
+    },
+    {
+     "facility": "University of California (UC) Davis Comprehensive Cancer Center",
+     "status": "RECRUITING",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "95817",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "Stanford Medicine Cancer Center",
+     "status": "RECRUITING",
+     "city": "Stanford",
+     "state": "California",
+     "zip": "94305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.42411,
+      "lon": -122.16608
+     }
+    },
+    {
+     "facility": "Advent Health",
+     "status": "RECRUITING",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32804",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Emory University Hospital",
+     "status": "RECRUITING",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30322",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "The University of Chicago Medical Center (UCMC)",
+     "status": "RECRUITING",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60637",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Indiana University (IU) Melvin and Bren Simon Cancer Center",
+     "status": "RECRUITING",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Mary Bird Perkins Cancer Center",
+     "status": "RECRUITING",
+     "city": "Baton Rouge",
+     "state": "Louisiana",
+     "zip": "70809",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.44332,
+      "lon": -91.18747
+     }
+    },
+    {
+     "facility": "Ochsner Clinic Foundation",
+     "status": "RECRUITING",
+     "city": "New Orleans",
+     "state": "Louisiana",
+     "zip": "70121",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.95465,
+      "lon": -90.07507
+     }
+    },
+    {
+     "facility": "Johns Hopkins Kimmel Cancer Center",
+     "status": "RECRUITING",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21231-2410",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "Massachusetts General Hospital",
+     "status": "RECRUITING",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Barbara Ann Karmanos Cancer Institute",
+     "status": "RECRUITING",
+     "city": "Detroit",
+     "state": "Michigan",
+     "zip": "48201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33143,
+      "lon": -83.04575
+     }
+    },
+    {
+     "facility": "Washington University in St. Louis",
+     "status": "RECRUITING",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63108",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "New York University (NYU)",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Weill Cornell Medicine",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10021",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Icahn School of Medicine at Mount Sinai",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Columbia University",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "David H. Koch Center for Cancer Care at Memorial Sloan Kettering Cancer Center",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10065",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "University of Rochester - Wilmot Cancer Institute",
+     "status": "RECRUITING",
+     "city": "Rochester",
+     "state": "New York",
+     "zip": "14642",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.15478,
+      "lon": -77.61556
+     }
+    },
+    {
+     "facility": "Montefiore Medical Center",
+     "status": "RECRUITING",
+     "city": "The Bronx",
+     "state": "New York",
+     "zip": "10467",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.84985,
+      "lon": -73.86641
+     }
+    },
+    {
+     "facility": "University of North Carolina (UNC) - Chapel Hill",
+     "status": "RECRUITING",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27599",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "University of Cincinnati Medical Center (UCMC)",
+     "status": "RECRUITING",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45267",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "The Ohio State University (OSU)",
+     "status": "RECRUITING",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "University of Oklahoma - Health Sciences Center",
+     "status": "RECRUITING",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "Penn Medicine Lancaster General Hospital - Ann B. Barshinger Cancer Institute",
+     "status": "RECRUITING",
+     "city": "Lancaster",
+     "state": "Pennsylvania",
+     "zip": "17601",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.03788,
+      "lon": -76.30551
+     }
+    },
+    {
+     "facility": "University of Pennsylvania",
+     "status": "RECRUITING",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Thomas Jefferson University",
+     "status": "RECRUITING",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Allegheny General Hospital",
+     "status": "RECRUITING",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "University of Pittsburgh Medical Center",
+     "status": "RECRUITING",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15213",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Carolina Urologic Research Center",
+     "status": "RECRUITING",
+     "city": "Myrtle Beach",
+     "state": "South Carolina",
+     "zip": "29572",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.68906,
+      "lon": -78.88669
+     }
+    },
+    {
+     "facility": "Sarah Cannon and HCA Research Institute",
+     "status": "RECRUITING",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Tennessee Oncology",
+     "status": "RECRUITING",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Vanderbilt University Medical Center",
+     "status": "RECRUITING",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "University of Texas Southwestern",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75244",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Texas Oncology, P.A",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75251",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "MD Anderson Cancer Center",
+     "status": "RECRUITING",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "University of Utah",
+     "status": "RECRUITING",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84132",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "University of Vermont Medical Center",
+     "status": "RECRUITING",
+     "city": "Burlington",
+     "state": "Vermont",
+     "zip": "05401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.47588,
+      "lon": -73.21207
+     }
+    },
+    {
+     "facility": "St Vincent's Hospital",
+     "status": "RECRUITING",
+     "city": "Darlinghurst",
+     "zip": "NSW 2010",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.87939,
+      "lon": 151.21925
+     }
+    },
+    {
+     "facility": "Calvary Mater Newcastle",
+     "status": "RECRUITING",
+     "city": "Hunter Region, NSW",
+     "zip": "2310",
+     "country": "Australia"
+    },
+    {
+     "facility": "GenesisCare North Shore",
+     "status": "RECRUITING",
+     "city": "St Leonards",
+     "zip": "2065",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.82344,
+      "lon": 151.19836
+     }
+    },
+    {
+     "facility": "Macquarie University",
+     "status": "RECRUITING",
+     "city": "Sydney",
+     "zip": "2109",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.86785,
+      "lon": 151.20732
+     }
+    },
+    {
+     "facility": "Princess Margaret Hospital",
+     "status": "RECRUITING",
+     "city": "Toronto",
+     "zip": "M5G 2M9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "British Columbia Cancer Agency",
+     "status": "RECRUITING",
+     "city": "Vancouver",
+     "zip": "V5Z 1J3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "Beijing Cancer hospital",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100142",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Beijing Hospital",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100730",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Sun Yat-Sen University- Cancer Center",
+     "status": "RECRUITING",
+     "city": "Guangdong",
+     "zip": "510060",
+     "country": "China",
+     "geoPoint": {
+      "lat": 42.76832,
+      "lon": 129.33635
+     }
+    },
+    {
+     "facility": "Sir Run Run Shaw Hospital, School of Medicine, Zhejiang University",
+     "status": "RECRUITING",
+     "city": "Hangzhou",
+     "zip": "310002",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.29365,
+      "lon": 120.16142
+     }
+    },
+    {
+     "facility": "Zhejiang Provincial People's Hospital",
+     "status": "RECRUITING",
+     "city": "Hangzhou",
+     "zip": "310003",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.29365,
+      "lon": 120.16142
+     }
+    },
+    {
+     "facility": "Renji Hospital, Shanghai Jiaotong University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Shanghai",
+     "zip": "200000",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "Tianjin Medical University Cancer Institute & Hospital",
+     "status": "RECRUITING",
+     "city": "Tianjin",
+     "zip": "300060",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.14222,
+      "lon": 117.17667
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital of Xi'an Jiaotong University",
+     "status": "RECRUITING",
+     "city": "Xi'an",
+     "zip": "710061",
+     "country": "China",
+     "geoPoint": {
+      "lat": 34.25833,
+      "lon": 108.92861
+     }
+    },
+    {
+     "facility": "Institut Bergonie",
+     "status": "RECRUITING",
+     "city": "Bordeaux",
+     "zip": "33076",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.84124,
+      "lon": -0.58046
+     }
+    },
+    {
+     "facility": "Centre Leon Berard",
+     "status": "RECRUITING",
+     "city": "Lyon",
+     "zip": "69373",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.74906,
+      "lon": 4.84789
+     }
+    },
+    {
+     "facility": "Institut Gustave Roussy",
+     "status": "RECRUITING",
+     "city": "Villejuif",
+     "zip": "94805",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.7939,
+      "lon": 2.35992
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Bonn",
+     "status": "NOT_YET_RECRUITING",
+     "city": "Bonn",
+     "zip": "53127",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.73438,
+      "lon": 7.09549
+     }
+    },
+    {
+     "facility": "Klinikum der Technischen Universitaet Muenchen (TUM Klinikum)",
+     "status": "RECRUITING",
+     "city": "M\u00fcnchen",
+     "zip": "81675",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen",
+     "status": "RECRUITING",
+     "city": "T\u00fcbingen",
+     "zip": "72016",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "Rabin Medical Center, Beilinson Hospital",
+     "status": "RECRUITING",
+     "city": "Petah Tikva",
+     "zip": "49100",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.0888,
+      "lon": 34.88666
+     }
+    },
+    {
+     "facility": "Sheba Medical Center",
+     "status": "RECRUITING",
+     "city": "Tel HaShomer",
+     "zip": "5265601",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.04829,
+      "lon": 34.84489
+     }
+    },
+    {
+     "facility": "IRCCS Ospedale San Raffaele",
+     "status": "RECRUITING",
+     "city": "Milan",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "UOC Fase I - Fondazione Policlinico Universitario A. Gemelli IRCCS - Universita Cattolica del Sacro Cuore",
+     "status": "RECRUITING",
+     "city": "Roma",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.99364,
+      "lon": 11.10642
+     }
+    },
+    {
+     "facility": "National Cancer Center Hospital East",
+     "status": "RECRUITING",
+     "city": "Chiba",
+     "zip": "277-8577",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6,
+      "lon": 140.11667
+     }
+    },
+    {
+     "facility": "Aichi Cancer Center Hospital",
+     "status": "RECRUITING",
+     "city": "Nagoya",
+     "zip": "464-8681",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "National Cancer Center Hospital",
+     "status": "RECRUITING",
+     "city": "Tokyo",
+     "zip": "104-0045",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Cancer Institute Hospital of JFCR",
+     "status": "RECRUITING",
+     "city": "Tokyo",
+     "zip": "135-8550",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Erasmus MC",
+     "status": "RECRUITING",
+     "city": "GE Rotterdam",
+     "zip": "3015",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Haukeland University Hospital",
+     "status": "RECRUITING",
+     "city": "Bergen",
+     "zip": "5021",
+     "country": "Norway",
+     "geoPoint": {
+      "lat": 60.39299,
+      "lon": 5.32415
+     }
+    },
+    {
+     "facility": "Oslo University Hospital",
+     "status": "RECRUITING",
+     "city": "Oslo",
+     "zip": "0450",
+     "country": "Norway",
+     "geoPoint": {
+      "lat": 59.91273,
+      "lon": 10.74609
+     }
+    },
+    {
+     "facility": "Seoul National University Hospital",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "03080",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Severance Hospital, Yonsei University Health System",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "03722",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Asan Medical Center",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "05505",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Samsung Medical Center",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "06351",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Institut Catala d'Oncologia - L'Hospitalet",
+     "status": "RECRUITING",
+     "city": "Barcelona",
+     "zip": "08908",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Fundacion MD Anderson International Espana",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28033",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario 12 de Octubre",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "South Texas Accelerated Research Therapeutics (START) Madrid - CIOCC",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28050",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Marques De Valdecilla",
+     "status": "RECRUITING",
+     "city": "Santander",
+     "zip": "39008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.46589,
+      "lon": -3.80493
+     }
+    },
+    {
+     "facility": "The Christie NHS Foundation Trust",
+     "status": "RECRUITING",
+     "city": "Manchester",
+     "zip": "M20 4BX",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48095,
+      "lon": -2.23743
+     }
+    },
+    {
+     "facility": "Sheffield Teaching Hospitals NHS Foundation Trust",
+     "status": "RECRUITING",
+     "city": "Sheffield",
+     "zip": "S10 2SB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.38297,
+      "lon": -1.4659
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "A Study of LOXO-435 in Patients With Cancer With a Change in a Gene Called FGFR3",
+     "url": "https://trials.lilly.com/en-US/trial/367675"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-11-10"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D001749",
+     "term": "Urinary Bladder Neoplasms"
+    },
+    {
+     "id": "D009362",
+     "term": "Neoplasm Metastasis"
+    },
+    {
+     "id": "D014516",
+     "term": "Ureteral Neoplasms"
+    },
+    {
+     "id": "D014571",
+     "term": "Urologic Neoplasms"
+    },
+    {
+     "id": "D000093284",
+     "term": "Non-Muscle Invasive Bladder Neoplasms"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D014565",
+     "term": "Urogenital Neoplasms"
+    },
+    {
+     "id": "D009371",
+     "term": "Neoplasms by Site"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    },
+    {
+     "id": "D052776",
+     "term": "Female Urogenital Diseases"
+    },
+    {
+     "id": "D005261",
+     "term": "Female Urogenital Diseases and Pregnancy Complications"
+    },
+    {
+     "id": "D000091642",
+     "term": "Urogenital Diseases"
+    },
+    {
+     "id": "D001745",
+     "term": "Urinary Bladder Diseases"
+    },
+    {
+     "id": "D014570",
+     "term": "Urologic Diseases"
+    },
+    {
+     "id": "D052801",
+     "term": "Male Urogenital Diseases"
+    },
+    {
+     "id": "D009385",
+     "term": "Neoplastic Processes"
+    },
+    {
+     "id": "D010335",
+     "term": "Pathologic Processes"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    },
+    {
+     "id": "D014515",
+     "term": "Ureteral Diseases"
+    },
+    {
+     "id": "D002277",
+     "term": "Carcinoma"
+    },
+    {
+     "id": "D009375",
+     "term": "Neoplasms, Glandular and Epithelial"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C582435",
+     "term": "pembrolizumab"
+    },
+    {
+     "id": "C000632577",
+     "term": "enfortumab vedotin"
+    },
+    {
+     "id": "C000614160",
+     "term": "trastuzumab deruxtecan"
+    },
+    {
+     "id": "D008874",
+     "term": "Midazolam"
+    },
+    {
+     "id": "D004077",
+     "term": "Digoxin"
+    },
+    {
+     "id": "D000068718",
+     "term": "Rosuvastatin Calcium"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D001569",
+     "term": "Benzodiazepines"
+    },
+    {
+     "id": "D001552",
+     "term": "Benzazepines"
+    },
+    {
+     "id": "D006574",
+     "term": "Heterocyclic Compounds, 2-Ring"
+    },
+    {
+     "id": "D000072471",
+     "term": "Heterocyclic Compounds, Fused-Ring"
+    },
+    {
+     "id": "D006571",
+     "term": "Heterocyclic Compounds"
+    },
+    {
+     "id": "D004071",
+     "term": "Digitalis Glycosides"
+    },
+    {
+     "id": "D002298",
+     "term": "Cardenolides"
+    },
+    {
+     "id": "D002301",
+     "term": "Cardiac Glycosides"
+    },
+    {
+     "id": "D002297",
+     "term": "Cardanolides"
+    },
+    {
+     "id": "D013256",
+     "term": "Steroids"
+    },
+    {
+     "id": "D000072473",
+     "term": "Fused-Ring Compounds"
+    },
+    {
+     "id": "D011083",
+     "term": "Polycyclic Compounds"
+    },
+    {
+     "id": "D006027",
+     "term": "Glycosides"
+    },
+    {
+     "id": "D002241",
+     "term": "Carbohydrates"
+    },
+    {
+     "id": "D013449",
+     "term": "Sulfonamides"
+    },
+    {
+     "id": "D000577",
+     "term": "Amides"
+    },
+    {
+     "id": "D009930",
+     "term": "Organic Chemicals"
+    },
+    {
+     "id": "D005464",
+     "term": "Fluorobenzenes"
+    },
+    {
+     "id": "D006845",
+     "term": "Hydrocarbons, Fluorinated"
+    },
+    {
+     "id": "D006846",
+     "term": "Hydrocarbons, Halogenated"
+    },
+    {
+     "id": "D006838",
+     "term": "Hydrocarbons"
+    },
+    {
+     "id": "D013450",
+     "term": "Sulfones"
+    },
+    {
+     "id": "D013457",
+     "term": "Sulfur Compounds"
+    },
+    {
+     "id": "D011743",
+     "term": "Pyrimidines"
+    },
+    {
+     "id": "D006573",
+     "term": "Heterocyclic Compounds, 1-Ring"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

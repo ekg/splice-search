@@ -1,0 +1,13 @@
+# wang2023
+short_cite: Wang 2023 Oncotarget
+pmid: 36780330
+doi: 10.18632/oncotarget.28359
+pmcid: PMC9924825
+journal:  2023
+title: Oncogenic driver FGFR3-TACC3 requires five coiled-coil heptads for activation and disulfide bond formation for stability.
+pub_types: Research Support, Non-U.S. Gov't;research-article;Journal Article
+notices: 
+europepmc_query: DOI:10.18632/oncotarget.28359
+
+## Abstract (verbatim, Europe PMC)
+FGFR3-TACC3 represents an oncogenic fusion protein frequently identified in glioblastoma, lung cancer, bladder cancer, oral cancer, head and neck squamous cell carcinoma, gallbladder cancer, and cervical cancer. Various exon breakpoints of FGFR3-TACC3 have been identified in cancers; these were analyzed to determine the minimum contribution of TACC3 for activation of the FGFR3-TACC3 fusion protein. While TACC3 exons 11 and 12 are dispensable for activity, our results show that FGFR3-TACC3 requires exons 13-16 for biological activity. A detailed analysis of exon 13, which consists of 8 heptads forming a coiled coil, further defined the minimal region for biological activity as consisting of 5 heptads from exon 13, in addition to exons 14-16. These conclusions were supported by transformation assays of biological activity, examination of MAPK pathway activation, analysis of disulfide-bonded FGFR3-TACC3, and by examination of the Endoglycosidase H-resistant portion of FGFR3-TACC3. These results demonstrate that clinically identified FGFR3-TACC3 fusion proteins differ in their biological activity, depending upon the specific breakpoint. This study further suggests the TACC3 dimerization domain of FGFR3-TACC3 as a novel target in treating FGFR translocation driven cancers.

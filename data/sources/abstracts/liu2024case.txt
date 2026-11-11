@@ -1,0 +1,13 @@
+# liu2024case
+short_cite: Liu 2024 Neuro-Oncology Advances
+pmid: 38845691
+doi: 10.1093/noajnl/vdae072
+pmcid: PMC11154143
+journal:  2024
+title: Recurrent fibroblast growth factor receptor3 fusion glioblastoma treated with pemigatinib: A case report and review of the literature.
+pub_types: article-commentary;Journal Article
+notices: Erratum in:38978962
+europepmc_query: DOI:10.1093/noajnl/vdae072
+
+## Abstract (verbatim, Europe PMC)
+NO ABSTRACT IN RECORD

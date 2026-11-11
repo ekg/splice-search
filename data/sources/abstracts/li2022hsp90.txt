@@ -1,0 +1,13 @@
+# li2022hsp90
+short_cite: Li 2022 Mol Therapy
+pmid: 35151844
+doi: 10.1016/j.ymthe.2022.02.009
+pmcid: PMC9077375
+journal:  2022
+title: HSP90-CDC37 functions as a chaperone for the oncogenic FGFR3-TACC3 fusion.
+pub_types: Research Support, Non-U.S. Gov't;research-article;Journal Article;Research Support, N.I.H., Extramural
+notices: 
+europepmc_query: DOI:10.1016/j.ymthe.2022.02.009
+
+## Abstract (verbatim, Europe PMC)
+The FGFR3-TACC3 (F3-T3) fusion gene was discovered as an oncogenic molecule in glioblastoma and bladder cancers, and has subsequently been found in many cancer types. Notably, F3-T3 was found to be highly expressed in both untreated and matched recurrence glioblastoma under the concurrent radiotherapy and temozolomide (TMZ) treatment, suggesting that targeting F3-T3 is a valid strategy for treatment. Here, we show that the F3-T3 protein is a client of heat shock protein 90 (HSP90), forming a ternary complex with the cell division cycle 37 (CDC37). Deprivation of HSP90 or CDC37 disrupts the formation of the ternary complex, which destabilizes glycosylated F3-T3, and thereby suppresses F3-T3 oncogenic activity. Gliomas harboring F3-T3 are resistant to TMZ chemotherapy. HSP90 inhibitors sensitized F3-T3 glioma cells to TMZ via the inhibition of F3-T3 activation and potentiated TMZ-induced DNA damage. These results demonstrate that F3-T3 oncogenic function is dependent on the HSP90 chaperone system and suggests a new clinical option for targeting this genetic aberration in cancer.

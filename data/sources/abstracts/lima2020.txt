@@ -1,0 +1,13 @@
+# lima2020
+short_cite: Lima 2020 Int J Mol Sci
+pmid: 32370101
+doi: 10.3390/ijms21093214
+pmcid: PMC7246793
+journal:  2020
+title: Targeting the Src Pathway Enhances the Efficacy of Selective FGFR Inhibitors in Urothelial Cancers with FGFR3 Alterations.
+pub_types: research-article;Journal Article
+notices: Preprint in:PPR139609
+europepmc_query: DOI:10.3390/ijms21093214
+
+## Abstract (verbatim, Europe PMC)
+Selective FGFR inhibitors such as infigratinib (BGJ398) and erdafitinib (JNJ-42756493) have been evaluated in clinical trials for cancers with FGFR3 molecular alterations, particularly in urothelial carcinoma patients. However, a substantial proportion of these patients (up to 50%) display intrinsic resistance to these drugs and receive minimal clinical benefit. There is thus an unmet need for alternative therapeutic strategies to overcome primary resistance to selective FGFR inhibitors. In this study, we demonstrate that cells expressing cancer-associated activating FGFR3 mutants and the FGFR3-TACC3 fusion showed primary resistance to infigratinib in long-term colony formation assays in both NIH-3T3 and urothelial carcinoma models. We find that expression of these FGFR3 molecular alterations resulted in elevated constitutive Src activation compared to wildtype FGFR3 and that cells co-opted this pathway as a means to achieve intrinsic resistance to infigratinib. Targeting the Src pathway with low doses of the kinase inhibitor dasatinib synergistically sensitized multiple urothelial carcinoma lines harbouring endogenous FGFR3 alterations to infigratinib. Our data provide preclinical rationale that supports the use of dasatinib in combination with selective FGFR inhibitors as a means to overcome intrinsic drug resistance in the salvage therapy setting in urothelial cancer patients with FGFR3 molecular alterations.

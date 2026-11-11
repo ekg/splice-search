@@ -1,0 +1,13 @@
+# mericbernstam2022
+short_cite: Meric-Bernstam 2022 Cancer Discov
+pmid: 34551969
+doi: 10.1158/2159-8290.cd-21-0697
+pmcid: PMC9762334
+journal:  2022
+title: Futibatinib, an Irreversible FGFR1-4 Inhibitor, in Patients with Advanced Solid Tumors Harboring <i>FGF</i>/<i>FGFR</i> Aberrations: A Phase I Dose-Expansion Study.
+pub_types: Research Support, Non-U.S. Gov't;research-article;Clinical Trial, Phase I;Journal Article
+notices: 
+europepmc_query: DOI:10.1158/2159-8290.CD-21-0697
+
+## Abstract (verbatim, Europe PMC)
+Futibatinib, a highly selective, irreversible FGFR1-4 inhibitor, was evaluated in a large multihistology phase I dose-expansion trial that enrolled 197 patients with advanced solid tumors. Futibatinib demonstrated an objective response rate (ORR) of 13.7%, with responses in a broad spectrum of tumors (cholangiocarcinoma and gastric, urothelial, central nervous system, head and neck, and breast cancer) bearing both known and previously uncharacterized <i>FGFR1-3</i> aberrations. The greatest activity was observed in <i>FGFR2</i> fusion/rearrangement-positive intrahepatic cholangiocarcinoma (ORR, 25.4%). Some patients with acquired resistance to a prior FGFR inhibitor also experienced responses with futibatinib. Futibatinib demonstrated a manageable safety profile. The most common treatment-emergent adverse events were hyperphosphatemia (81.2%), diarrhea (33.5%), and nausea (30.4%). These results formed the basis for ongoing futibatinib phase II/III trials and demonstrate the potential of genomically selected early-phase trials to help identify molecular subsets likely to benefit from targeted therapy. SIGNIFICANCE: This phase I dose-expansion trial demonstrated clinical activity and tolerability of the irreversible FGFR1-4 inhibitor futibatinib across a broad spectrum of <i>FGFR</i>-aberrant tumors. These results formed the rationale for ongoing phase II/III futibatinib trials in cholangiocarcinoma, breast cancer, gastroesophageal cancer, and a genomically selected disease-agnostic population.<i>This article is highlighted in the In This Issue feature, p. 275</i>.

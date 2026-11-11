@@ -1,0 +1,13 @@
+# picca2023
+short_cite: Picca 2023 Cancers (review)
+pmid: 38067258
+doi: 10.3390/cancers15235555
+pmcid: PMC10705668
+journal:  2023
+title: Diffuse Gliomas with FGFR3-TACC3 Fusions: Oncogenic Mechanisms, Hallmarks, and Therapeutic Perspectives.
+pub_types: review-article;Review;Journal Article
+notices: 
+europepmc_query: DOI:10.3390/cancers15235555
+
+## Abstract (verbatim, Europe PMC)
+In 2012, whole-transcriptome sequencing analysis led to the discovery of recurrent fusions involving the <i>FGFR3</i> and <i>TACC3</i> genes as the main oncological driver in a subset of human glioblastomas. Since then, <i>FGFR3-TACC3</i> fusions have been identified in several other solid cancers. Further studies dissected the oncogenic mechanisms of the fusion protein and its complex interplay with cancer cell metabolism. <i>FGFR3-TACC3</i> fusion-driven gliomas emerged as a defined subgroup with specific clinical, histological, and molecular features. Several <i>FGFR</i> inhibitors were tested in <i>FGFR3-TACC3</i> fusion-positive gliomas and proved some efficacy, although inferior to the results seen in other <i>FGFR3-TACC3</i> fusion-driven cancers. In this review, we summarize and discuss the state-of-the-art knowledge resulting from a 10-year research effort in the field, its clinical implications for glioma patients, the potential reasons for targeted therapy failures, and the perspective of emerging treatments.

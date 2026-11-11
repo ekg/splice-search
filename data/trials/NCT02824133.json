@@ -1,0 +1,231 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02824133",
+   "orgStudyIdInfo": {
+    "id": "P140402"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2014-005428-81",
+     "type": "EUDRACT_NUMBER"
+    },
+    {
+     "id": "2014",
+     "type": "NIH",
+     "link": "https://reporter.nih.gov/quickSearch/2014"
+    }
+   ],
+   "organization": {
+    "fullName": "Assistance Publique - H\u00f4pitaux de Paris",
+    "class": "OTHER"
+   },
+   "briefTitle": "Treatment With AZD4547 for Recurrent Malignant Glioma Expressing FGFR-TACC Gene Fusion\"",
+   "officialTitle": "A Phase I/II, Open-Label, Multicentre Study to Assess The Safety, Tolerability, Pharmacokinetics and Clinical Efficacy of AZD4547 in Patients With Relapsed/Refractory Glioma Positive for an FGFR Fusion",
+   "acronym": "TARGET"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2019-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2015-09",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2017-09",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2018-10",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2015-12-21",
+   "studyFirstSubmitQcDate": "2016-07-01",
+   "studyFirstPostDateStruct": {
+    "date": "2016-07-06",
+    "type": "ESTIMATED"
+   },
+   "lastUpdateSubmitDate": "2019-05-24",
+   "lastUpdatePostDateStruct": {
+    "date": "2019-05-29",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Assistance Publique - H\u00f4pitaux de Paris",
+    "class": "OTHER"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true
+  },
+  "descriptionModule": {
+   "briefSummary": "The investigators will look for the presence of the fusion gene in all patients operated on for glioma. This search will be limited to all gliomas that show no IDH1 mutation, the latter being sought in both routine and anomalies never co-existing.\n\nThe hypothesis is that the rate of progression-free survival in grade IV gliomas and III without IDH1 mutation, with the usual chemotherapy, only 15% at 6 months (ie, 85% of patients relapse before 6 months of treatment), must be with this new treatment 35% (primary endpoint).\n\nThe main objective is the evaluation of disease-free survival at 6 months.",
+   "detailedDescription": "3% of GBM and IDHwt gliomas have a highly oncogenic FGFR-TACC gene fusion that confers high sensitivity to FGFR inhibitors to tumor cells, in vitro and in vivo. Preclinical data shows that expression of FGFR-TACC fusions confers sensitivity to FGFR inhibitors (including AZD4547) to GBM models.AZD4547 (AstraZeneca) is a potent and selective inhibitor of FGFR-1, 2 and 3 receptor tyrosine kinases. Preclinical data have shown some CNS penetration. Some of the important adverse events are hyperphosphatemia, and ocular complications. The primary objective and assessment criterion is to assess the efficacy of AZD4547 by measuring the rate of Progression Free Survival at 6 months (PFS6) in recurrent malignant glioma patients with FGFR-TACC fusion.Secondary objectives and assessment criteria are: - To characterize the safety, tolerability and PK of AZD4547 in glioma patients\n\n* To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with FGFR-TACC fusion based on Overall Response Rate for patients with a measurable residue.\n* To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with FGFR-TACC fusion based on the duration of PFS\n* To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with a FGFR-TACC fusion based on Overall Survival AZD4547 Exploratory objectives - To elucidate the mechanism of response and resistance (primary and secondary) by exploratory biomarker analysis Experimental design: This is a phase II study in patients diagnosed with a FGFR3-TACC3 or FGFR1-TACC1 fusion positive glioma presenting with a recurrence of the disease after chemotherapy and radiotherapy. RNA will be systematically screened for the presence of FGFR-TACC in each of the 11 participating centers, and IHC for FGFR3 hyperexpression. The investigators also encourage a wide use of FGFR3 IHC in non participating centers in order to identify additional potential candidates who can be referred to one of the 11 centers for assessment of FGFR-TACC expression by RNA analysis..\n\nPatients will receive AZD4547 at a dose of 80mg bd on a continuous schedule, until disease progression. With the following hypothesis: P0: PFS6=15%, P1: PFS6=35%, with alpha=5% and power=80%, an initial cohort of 12 patients will be treated. If objective anti-tumor effects are observed, the cohort will be expanded to include a total number of 38 subjects. Grade II gliomas are also eligible but they will constitute an extra small cohort."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Recurrent IDHwt Gliomas With FGFR3-TACC3 Fusion",
+    "Recurrent IDHwt Gliomas With FGFR1-TACC1 Fusion"
+   ],
+   "keywords": [
+    "Glioma grade III",
+    "Glioma grade IV",
+    "Glioma recurrent",
+    "IDHwt",
+    "FGFR-TACC fusion"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 14,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "AZD4547",
+     "type": "EXPERIMENTAL",
+     "description": "AZD4547: intake of 80mg bd (160mg/day), on a continuous schedule.",
+     "interventionNames": [
+      "Drug: AZD4547"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "AZD4547",
+     "description": "80 mg bd (per os)",
+     "armGroupLabels": [
+      "AZD4547"
+     ],
+     "otherNames": [
+      "Potent and selective inhibitor of FGFR-1, 2 and 3 receptor tyrosine kinases (enzyme and cellular phosphorylation endpoints) with lower potency for inhibition of IGF1R and KDR"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Progression free survival measured according to RANO (Response Assessment in Neuro-Oncology) criteria",
+     "description": "To assess the efficacy of AZD4547 by measuring the rate of Progression Free Survival at 6 months (PFS6) in recurrent malignant glioma patients with FGFR-TACC fusion.",
+     "timeFrame": "6 months"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Overall response rate measured according to RANO criteria",
+     "description": "To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with FGFR-TACC fusion based on Overall Response Rate for patients with a measurable residue.",
+     "timeFrame": "6 months"
+    },
+    {
+     "measure": "Duration of PFS",
+     "description": "To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with FGFR-TACC fusion based on the duration of PFS",
+     "timeFrame": "12 months"
+    },
+    {
+     "measure": "Overall survival",
+     "description": "To further assess the anti-tumor activity of AZD4547 for patients with recurrent glioma with a FGFR-TACC fusion based on Overall Survival AZD4547",
+     "timeFrame": "12 months"
+    },
+    {
+     "measure": "Safety of AZD4547 (Number of patients who experienced grade III-IV (CTCAE v4.0) toxicity related to the drug)",
+     "timeFrame": "6 months"
+    },
+    {
+     "measure": "Pharmacokinetic of AZD4547: Maximum Plasma Concentration [Cmax]",
+     "timeFrame": "Dosages will be performed at the cycle 2 or 3: predose, 2, 3, 4 and 6h post-dose"
+    },
+    {
+     "measure": "Pharmacokinetic of AZD4547: Area Under the Curve [AUC]).",
+     "timeFrame": "Dosages will be performed at the cycle 2 or 3: predose, 2, 3, 4 and 6h post-dose"
+    },
+    {
+     "measure": "Pharmacokinetic of AZD4547: Residual Plasma Concentration",
+     "timeFrame": "Dosages will be performed at the cycle 2 or 3: predose, 2, 3, 4 and 6h post-dose"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion criteria:\n\n1. Recurrent glioma after standard treatment, expressing the FGFR3-TACC3 or FGFR1-TACC1 fusion gene as confirmed by RT-PCR sequencing.\n2. First recurrence occurring more than three months from the end of the radiotherapy or occurring outside the irradiated volume.\n3. World Health Organisation performance status 0-2 (KPS\\>50) with no deterioration over the previous 2 weeks and minimum life expectancy of 12 weeks.\n4. Provision of signed and dated, written informed consent prior to any study specific procedures, sampling and analyses.\n\n   If a patient declines to participate in any voluntary exploratory research component of the study, there will be no penalty or loss of benefit to the patient and he/she will not be excluded from other aspects of the study\n5. Aged at least 18 years.\n6. Patients should be using adequate contraceptive measures which should be maintained during the whole duration of AZD4547 treatment and at least 7 days after treatment suspension. Females should not be breast feeding and must have a negative pregnancy test prior to start of dosing if of child-bearing potential or must have evidence of non-child-bearing potential by fulfilling one of the following criteria at screening:\n\n   * Post-menopausal defined as aged more than 50 years and amenorrheic for at least 12 months following cessation of all exogenous hormonal treatments.\n   * Documentation of irreversible surgical sterilisation by hysterectomy, bilateral oophorectomy or bilateral salpingectomy but not tubal ligation\n\nExclusion criteria:\n\n1. Treatment with any of the following:\n\n   * Nitrosourea within 6 weeks before the first dose of study treatment\n   * Any investigational agents or study drugs from a previous clinical study within 30 days before the first dose of study treatment\n   * Any other chemotherapy, anticancer immunotherapy or anticancer agents within 4 weeks before the first dose of study treatment, except hormonal therapy.\n   * Potent inhibitors or inducers of CYP3A4 or 2D6 or substrates of CYP3A4 within the required washout period as specified in the section 7.3\n   * Prior treatment in this or another AZD4547 study, or prior randomisation in a study in which AZD4547 is/was under investigation. Prior treatment with any FGFR inhibitor.\n2. Major surgery (excluding placement of vascular access) within 14 days before the first dose of study treatment\n3. With the exception of alopecia, any unresolved toxicities from prior therapy greater than Common Terminology Criteria for Adverse Events (CTCAE) grade 1 at the time of starting study treatment\n4. As judged by the investigator, any evidence of severe or uncontrolled systemic diseases, including uncontrolled hypertension, active bleeding diatheses, or active infection including hepatitis B, hepatitis C and human immunodeficiency virus (HIV). Screening for chronic conditions is not required\n5. Any of the following cardiac criteria:\n\n   * Mean QT interval corrected for heart rate (QTc) \u2265470 ms calculated from 3 electrocardiograms (ECGs) using Fridericia's correction.Any clinically important abnormalities in rhythm, conduction or morphology of resting ECG eg, complete left bundle branch block, third degree heart block\n   * Any factors that increase the risk of QTc prolongation or risk of arrhythmic events such as heart failure, hypokalaemia, congenital long QT syndrome, family history of long QT syndrome or unexplained sudden death under 40 years of age or any concomitant medication known to prolong the QT interval\n   * History of myocardial infarction, unstable angina, stroke or transient ischemic attack within the last 6 months\n6. Inadequate bone marrow reserve or organ function as demonstrated by any of the following laboratory values:\n\n   * Absolute neutrophile count \\<1.5 x 109/L\n   * Platelet count \\<100 x 109/L\n   * Haemoglobin \\<90 g/L\n   * Alanine aminotransferase \\>2.5 times the upper limit of normal (ULN)\n   * Aspartate aminotransferase \\>2.5 times ULN Total bilirubin \\>1.5 times ULN\n   * Creatinine \\>1.5 times ULN concurrent with creatinine clearance \\<50 ml/min (measured or calculated by Cockcroft and Gault equation); confirmation of creatinine clearance is only required when creatinine is \\>1.5 times ULN\n   * Corrected calcium \\>ULN\n   * Phosphate \\>ULN\n7. Refractory nausea and vomiting, chronic gastrointestinal diseases, inability to swallow the formulated product or previous significant bowel resection that would preclude adequate absorption of AZD4547\n8. History of hypersensitivity to active or inactive excipients of AZD4547 or drugs with a similar chemical structure or class to AZD4547\n9. Judgment by the investigator that the patient should not participate in the study if the patient is unlikely to comply with study procedures, restrictions and requirements\n10. Any of the following ophthalmological criteria:\n\n    * Current evidence or previous history of retinal pigmented epithelium detachment (RPED)\n    * Previous laser treatment or intra-ocular injection for treatment of macular degeneration\n    * Current evidence or previous history of dry or wet age-related macular degeneration\n    * Current evidence or previous history of retinal vein occlusion (RVO)\n    * Current evidence or previous history of retinal degenerative diseases (eg, hereditary)\n    * Current evidence or previous history of any other clinically relevant chorioretinal defect\n11. Contraindications to MRI",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Marc Sanson, MD, PhD",
+     "affiliation": "Assistance Publique - H\u00f4pitaux de Paris",
+     "role": "PRINCIPAL_INVESTIGATOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Neuro onsology unit - Groupe Hospitalier Piti\u00e9-Salp\u00eatri\u00e8re",
+     "city": "Paris",
+     "zip": "75013",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-11-10"
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C572463",
+     "term": "AZD4547"
+    },
+    {
+     "id": "D004798",
+     "term": "Enzymes"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D045762",
+     "term": "Enzymes and Coenzymes"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

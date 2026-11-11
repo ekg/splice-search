@@ -1,0 +1,72 @@
+# FGFR3–TACC3 inhibitor prioritisation — research record
+
+Critical, source-backed analysis of candidate inhibitors for **FGFR3–TACC3** (not TAC3)
+fusion-driven cancer, focused on **glioblastoma** and **urothelial carcinoma**, with
+separate laboratory and clinical shortlists, an evidence table, resistance analysis and a
+staged validation plan.
+
+**Search date: 2026-11-11.** Regenerating the record: `make all` (or the individual
+scripts below). No network access is needed to read it.
+
+## Read this first
+
+| Want | Open |
+|---|---|
+| The report | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
+| Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
+| How the shortlist was chosen, what was rejected and why | [`notes/decision_log.md`](notes/decision_log.md) |
+| What is missing and what would change the answer | [`notes/evidence_gaps.md`](notes/evidence_gaps.md) |
+| Every source, resolved to PMID/DOI/PMCID with quality flags | [`data/sources/resolved.csv`](data/sources/resolved.csv) |
+| The arithmetic behind "unbound concentration" | [`scripts/unbound_exposure.py`](scripts/unbound_exposure.py) → [`data/derived/unbound_exposure.csv`](data/derived/unbound_exposure.csv) |
+| Trial status, including why studies stopped | [`data/trials/trials_summary.csv`](data/trials/trials_summary.csv) |
+| The 65 tool calls that produced it | [`notes/search_log.md`](notes/search_log.md) |
+
+## Headline conclusions (see report for evidence)
+
+- Shortlist: **erdafitinib, pemigatinib, futibatinib, vepugratinib, fexagratinib**;
+  alternatives: **dabogratinib**, **TACC3-directed degraders**, **FGFRi + SRC/ERBB3**.
+- F3T3-specific clinical benefit is real but small: dedicated GBM trials read out at
+  ORR 8% (pemigatinib n=74; fexagratinib n=12) and ~10% IRC (erdafitinib n=30 HGG).
+  The frequently quoted 23% CNS ORR is 3 responders in 13 patients.
+- Unbound plasma concentrations of the approved pan-FGFR inhibitors sit within roughly
+  4–10× of F3T3 cellular GI50 — a narrow margin that AAG binding variability can erase.
+- No unbound brain `Kp,uu` exists for any of these drugs. Every CNS claim in the
+  literature, including in this report, is inference from clinical outcomes.
+
+## Layout
+
+```
+reports/            the deliverable, verbatim from the session log
+data/sources/       sources.csv (hand registry) -> resolved.csv (machine-verified)
+                    abstracts/<key>.txt (one per source), gene_ids.json, url_checks.csv
+data/trials/        raw ClinicalTrials.gov v2 JSON + summary CSV
+data/labels/        openFDA label sections used for the exposure arithmetic
+data/compounds/     PubChem MW/formula for every compound in the tables
+data/derived/       unbound_exposure.csv
+data/raw/           tool-calls.jsonl (full research log), session provenance + hash
+notes/              search log, errata, decision log, evidence gaps
+scripts/            export, fetch, resolve, derive — all rerunnable
+```
+
+## Reproduce
+
+```bash
+python3 scripts/export_session_artifacts.py   # re-extract report + log from the pi session
+python3 scripts/fetch_sources.py              # Europe PMC (+ Semantic Scholar fallback)
+python3 scripts/fetch_registry_data.py        # CT.gov, openFDA, PubChem, NCBI Gene, URL checks
+python3 scripts/unbound_exposure.py           # arithmetic + anchor assertions
+python3 scripts/make_search_log.py            # render the audit trail
+```
+
+Scripts use only the Python standard library and public APIs (Europe PMC, Semantic
+Scholar, ClinicalTrials.gov v2, openFDA, PubChem, NCBI E-utilities). Re-running them
+will change timestamps and may change trial statuses — that is the point; the committed
+CSV snapshots are the record of the 2026-11-11 state.
+
+## Scope and caveats
+
+This is **research prioritisation, not treatment advice**. It is not medical guidance for
+any patient, and no statement here should be used to select therapy. Potency values are
+not comparable across assays unless stated; total concentrations are not unbound
+concentrations; CSF is not tumour; and "response" in a pretreated GBM cohort is not a
+survival benefit.

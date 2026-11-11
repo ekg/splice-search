@@ -1,0 +1,7 @@
+key,url,http_status,note
+aacrB041,https://aacrjournals.org/clincancerres/article/32/14_Supplement/B041/786785,403,publisher blocks scripted access; record still resolvable interactively
+aoo462p,https://www.annalsofoncology.org/article/S0923-7534(22)02442-5/fulltext,403,publisher blocks scripted access; record still resolvable interactively
+balversa_label,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BALVERSA%22,200,
+pemazyre_label,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PEMAZYRE%22,200,
+lytgobi_label,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LYTGOBI%22,200,
+infigratinib_withdrawal,https://www.federalregister.gov/documents/2024/05/16/2024-10714/helsinn-healthcare-sa-withdrawal-of-approval-of-new-drug-application-for-truseltiq-infigratinib,200,

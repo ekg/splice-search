@@ -1,0 +1,24 @@
+{
+  "session_file": "/home/erikg/.pi/agent/sessions/--home-erikg-fgfr3-tacc3--/2026-11-11T16-28-27-130Z_01a1cb70-7479-7460-8a11-5c16d3ce355d.jsonl",
+  "session_id": "01a1cb70-7479-7460-8a11-5c16d3ce355d",
+  "cwd": "/home/erikg/fgfr3-tacc3",
+  "session_started": "2026-11-11T16:28:27.130Z",
+  "session_sha256": "cbab15a26532f88fac0dd857c14aa9b4beb80cb41e0aa10e12638caef4f2f660",
+  "records": 133,
+  "model_changes": [
+    {
+      "ts": "2026-11-11T16:28:28.625Z",
+      "provider": "lunaroute",
+      "model": "glm-5.3"
+    },
+    {
+      "ts": "2026-11-11T16:29:06.595Z",
+      "provider": "lunaroute",
+      "model": "deepseek-4.1-flash"
+    }
+  ],
+  "report_message_index": 111,
+  "report_chars": 44015,
+  "tool_calls_exported": 65,
+  "exported_at_utc": "2026-11-11"
+}

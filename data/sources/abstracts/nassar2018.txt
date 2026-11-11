@@ -1,0 +1,13 @@
+# nassar2018
+short_cite: Nassar 2018 JCO Precision Oncology
+pmid: 33604497
+doi: 10.1200/po.18.00117
+pmcid: PMC7885951
+journal:  2018
+title: Sequential Response to <i>FGFR3</i> Inhibition With Subsequent Exceptional Response to Atezolizumab in a Patient With <i>FGFR3-TACC3</i> Fusion-Positive Metastatic Urothelial Carcinoma.
+pub_types: Journal Article;Case Reports;case-report
+notices: 
+europepmc_query: DOI:10.1200/PO.18.00117
+
+## Abstract (verbatim, Europe PMC)
+NO ABSTRACT IN RECORD

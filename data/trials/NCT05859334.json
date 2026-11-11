@@ -1,0 +1,667 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05859334",
+   "orgStudyIdInfo": {
+    "id": "NCI-2023-03776"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "NCI-2023-03776",
+     "type": "REGISTRY",
+     "domain": "CTRP (Clinical Trial Reporting Program)"
+    },
+    {
+     "id": "10559",
+     "type": "OTHER",
+     "domain": "University Health Network Princess Margaret Cancer Center LAO"
+    },
+    {
+     "id": "10559",
+     "type": "OTHER",
+     "domain": "CTEP"
+    },
+    {
+     "id": "UM1CA186644",
+     "type": "NIH",
+     "link": "https://reporter.nih.gov/quickSearch/UM1CA186644"
+    }
+   ],
+   "organization": {
+    "fullName": "National Cancer Institute (NCI)",
+    "class": "NIH"
+   },
+   "briefTitle": "Testing the Anti-cancer Drug Erdafitinib for Brain Cancers That Have Returned or Progressed Following Treatment",
+   "officialTitle": "A Phase 2 Study of Erdafitinib in Patients With Recurrent or Progressive IDH-Wild Type Glioma With an FGFR-TACC Gene Fusion"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-10",
+   "overallStatus": "ACTIVE_NOT_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2024-01-04",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2027-10-23",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2027-10-23",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2023-05-13",
+   "studyFirstSubmitQcDate": "2023-05-13",
+   "studyFirstPostDateStruct": {
+    "date": "2023-05-16",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-10-14",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-10-15",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "National Cancer Institute (NCI)",
+    "class": "NIH"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This phase II trial tests how well erdafitinib works in controlling IDH-wild type (WT), FGFR-TACC gene fusion positive gliomas that have come back after a period of improvement (recurrent) or that are growing, spreading, or getting worse (progressive). Erdafitinib is in a class of medications called kinase inhibitors. It works by blocking the action of an abnormal FGFR protein that signals tumor cells to multiply. This may help keep tumor cells from growing and may kill them. Giving erdafitinib may help to slow the growth of, or to shrink, tumor cells in patients with recurrent or progressive IDH-wild type gliomas with FGFR-TACC gene fusion.",
+   "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To assess the preliminary anti-tumor activity of erdafitinib in patients with recurrent or progressive IDH-WT glioma with FGFR-TACC gene fusion as measured by the best response at any time during treatment in terms of objective response rate (ORR).\n\nSECONDARY OBJECTIVES:\n\nI. To determine the safety and tolerability of erdafitinib in patients with recurrent or progressive IDH-WT glioma with FGFR-TACC gene fusion.\n\nII. To assess the overall survival (OS) of erdafitinib in patients with recurrent or progressive IDH-WT glioma with FGFR-TACC gene fusion.\n\nIII. To assess the progression free survival (PFS) at 6 months of patient with IDH-WT glioma with FGFR-TACC gene fusion treated with erdafitinib.\n\nOUTLINE: This is a dose-escalation study of erdafitinib followed by a dose-expansion study.\n\nPatients receive erdafitinib orally (PO) once daily (QD) on days 1-28 of each cycle. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients also undergo magnetic resonance imaging (MRI), optical coherence tomography (OCT), and collection of blood samples throughout the trial. Additionally, patients may optionally undergo collection of tissue samples on study.\n\nAfter study completion, patients are followed up every 3 months for 2 years."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Recurrent Glioma",
+    "Recurrent WHO Grade 2 Glioma",
+    "Recurrent WHO Grade 3 Glioma",
+    "Recurrent WHO Grade 4 Glioma"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 30,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Treatment (erdafitinib)",
+     "type": "EXPERIMENTAL",
+     "description": "Patients receive erdafitinib PO QD on days 1-28 of each cycle. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity. Patients also undergo MRI, OCT, and collection of blood samples throughout the trial. Additionally, patients may optionally undergo collection of tissue samples on study.",
+     "interventionNames": [
+      "Procedure: Biospecimen Collection",
+      "Drug: Erdafitinib",
+      "Procedure: Magnetic Resonance Imaging",
+      "Procedure: Optical Coherence Tomography"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "PROCEDURE",
+     "name": "Biospecimen Collection",
+     "description": "Undergo collection of blood and/or tissue samples",
+     "armGroupLabels": [
+      "Treatment (erdafitinib)"
+     ],
+     "otherNames": [
+      "Biological Sample Collection",
+      "Biospecimen Collected",
+      "Sample Collection",
+      "Specimen Collection"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Erdafitinib",
+     "description": "Given PO",
+     "armGroupLabels": [
+      "Treatment (erdafitinib)"
+     ],
+     "otherNames": [
+      "Balversa",
+      "JNJ 42756493",
+      "JNJ-42756493",
+      "JNJ42756493"
+     ]
+    },
+    {
+     "type": "PROCEDURE",
+     "name": "Magnetic Resonance Imaging",
+     "description": "Undergo MRI",
+     "armGroupLabels": [
+      "Treatment (erdafitinib)"
+     ],
+     "otherNames": [
+      "Magnetic Resonance",
+      "Magnetic Resonance Imaging (MRI)",
+      "Magnetic resonance imaging (procedure)",
+      "Magnetic Resonance Imaging Scan",
+      "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+      "MR",
+      "MR Imaging",
+      "MRI",
+      "MRI Scan",
+      "MRIs",
+      "NMR Imaging",
+      "NMRI",
+      "Nuclear Magnetic Resonance Imaging",
+      "sMRI",
+      "Structural MRI"
+     ]
+    },
+    {
+     "type": "PROCEDURE",
+     "name": "Optical Coherence Tomography",
+     "description": "Undergo OCT",
+     "armGroupLabels": [
+      "Treatment (erdafitinib)"
+     ],
+     "otherNames": [
+      "OCT",
+      "Optical Coherence Tomography (OCT)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Objective response rate",
+     "description": "Defined as the proportion of patients with either complete response or partial response as per Response Assessment in Neuro-Oncology (RANO) or RANO-low-grade glioma criteria. The response rate will be estimated along with the corresponding 95% confidence interval using the binomial exact method. Univariable and multivariable logistic regression models will be used to estimate the associations between study covariates and response status. Odds ratios and corresponding 95% confidence intervals and p-values will be reported.",
+     "timeFrame": "Up to 2 years"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Incidence of dose-limiting toxicities",
+     "description": "Analyzed based on National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version 5.0.",
+     "timeFrame": "Up to 28 days"
+    },
+    {
+     "measure": "Incidence of adverse events (AEs) and serious AEs",
+     "description": "Analyzed based on NCI CTCAE version 5.0.",
+     "timeFrame": "Up to 2 years"
+    },
+    {
+     "measure": "Progression-free survival",
+     "description": "Kaplan-Meier method will be used to estimate survival rates for pre-specified time points along with 95% confidence intervals. Hazard ratios (HRs) will be estimated using Cox proportional hazards regression model to examine the associations of study covariates with time-to-event outcomes along with corresponding 95% confidence intervals and p-values if these are estimable.",
+     "timeFrame": "Time between date of enrollment and date of progression or date of death from any cause, assessed at 6 months"
+    },
+    {
+     "measure": "Overall survival",
+     "description": "Kaplan-Meier method will be used to estimate survival rates for pre-specified time points along with 95% confidence intervals. HRs will be estimated using Cox proportional hazards regression model to examine the associations of study covariates with time-to-event outcomes along with corresponding 95% confidence intervals and p-values if these are estimable.",
+     "timeFrame": "Time between the date of enrollment and date of death from any cause, censored at the last date of follow-up, assessed up to 2 years"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient must be \\>= 18 years of age\n* Patient must have histologically confirmed IDH-WT gliomas (grade 2-4) as per World Health Organization (WHO) 2016 or 2021 classification\n* Tumor tissue should be positive for FGFR-TACC gene fusion as per any local next generation sequencing (NGS) (Clinical Laboratory Improvement Act \\[CLIA\\]-approved) assay described in background section\n* The disease should be recurrent or progressive glioma after initial anti-tumor treatment with at least 1 line of treatment including surgical resection, radiation therapy and/or chemotherapy\n* For patients with WHO grade 3 or 4 glioma and progressive disease \\< 12 weeks after completion of chemoradiotherapy, progression can be defined by the following set of criteria:\n\n  * New enhancement outside of the radiation field (beyond the high-dose region or 80% isodose line)\n  * If there is unequivocal evidence of viable tumor on histopathologic sampling (e.g., solid tumor areas. i.e., \\> 70% tumor cell nuclei in areas), high or progressive increase in Ki-67 proliferation index compared with prior biopsy, or evidence for histologic progression or increased anaplasia in tumor)\n* For patients with WHO grade 3 or 4 glioma and progressive disease \\>= 12 weeks after completion of chemoradiotherapy, progression can be defined by the following set of criteria:\n\n  * New contrast-enhancing lesion outside of radiation field on decreasing, stable, or increasing doses of corticosteroids\n  * Increase by \\>= 25% in the sum of the products of perpendicular diameters between the first post-radiotherapy scan, or a subsequent scan with smaller tumor size, and the scan at 12 weeks or later on stable or increasing doses of corticosteroids\n  * For patients receiving antiangiogenic therapy, significant increase in T2/fluid attenuated inversion recovery (FLAIR) non-enhancing lesion may also be considered progressive disease. The increased T2/FLAIR must have occurred with the patient on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy and not be a result of comorbid events (e.g., effects of radiation therapy, demyelination, ischemic injury, infection, seizures, postoperative changes, or other treatment effects)\n* For patients with WHO grade 2 glioma progression is defined by any one of the following:\n\n  * Development of new lesions or increase of enhancement (radiological evidence of malignant transformation)\n  * A 25% increase of the T2 or FLAIR non-enhancing lesion on stable or increasing doses of corticosteroids compared with baseline scan or best response after initiation of therapy, not attributable to radiation effect or to comorbid events\n* There must be measurable disease (enhancing or non-enhancing as per Response Assessment in Neuro-Oncology \\[RANO\\] or RANO-low-grade glioma \\[LGG\\] criteria), as evaluated on pre-treatment MRI\n* Patient understands the procedures and investigational nature of the study drug and agrees to comply with study requirements by providing written informed consent\n* Patient must have Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2 (or Karnofsky \\>= 60%)\n* Absolute neutrophil count \\>= 1000/uL\n* Hemoglobin \\> 8 g/dL (Patients are allowed to be transfused to this level)\n* Platelets \\>= 100 x 10\\^9/L\n* Serum total bilirubin =\\< 1.5 x upper limit of normal (ULN), unless considered due to Gilbert's disease or disease involvement following approval by the medical monitor\n* Aspartate aminotransferase (AST) (serum glutamic-oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamic pyruvic transaminase \\[SGPT\\]) =\\< 3 x institutional ULN\n* Creatinine clearance \\> 30 mL/min (patients with mild or moderate renal impairment) based on the Cockroft-Gault glomerular filtration rate (GFR) estimation\n* Patient must have normal serum phosphate level as per local laboratory parameters. (Medical management allowed)\n* Patient must be recovered from any clinically relevant toxic effects of any prior surgery, radiotherapy, or chemotherapy treatment with temozolomide\n* Human immunodeficiency virus (HIV)-infected patients on effective anti-retroviral therapy with undetectable viral load within 6 months are eligible for this trial\n* For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n* Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* Patients should be New York Heart Association Functional Classification class 2B or better\n* The effects of erdafitinib on the developing human fetus are unknown. For this reason and because FGFR inhibitors are known to be teratogenic, women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry, for the duration of study participation, and one month after completion of erdafitinib administration. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately. Men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and one month after completion of erdafitinib administration\n* Ability to understand and the willingness to sign a written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of study participants\n\nExclusion Criteria:\n\n* Patients who are receiving any other investigational agents\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to erdafitinib\n* Patients requiring any medications or substances that are moderate CYP2C9 inducers and strong CYP3A4 inducers are ineligible. Because the lists of these agents are constantly changing, it is important to regularly consult a frequently-updated medical reference. As part of the enrollment/informed consent procedures, the patient will be counseled on the risk of interactions with other agents, and what to do if new medications need to be prescribed or if the patient is considering a new over-the-counter medicine or herbal product\n* Patients with uncontrolled intercurrent illness\n* Pregnant women are excluded from this study because erdafitinib is an FGFR inhibitor agent with the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with erdafitinib, breastfeeding should be discontinued if the mother is treated with erdafitinib\n* Current central serous retinopathy (CSR) or retinal pigment epithelial detachment of any grade\n* Corrected QT interval (QTc) prolongation as confirmed by electrocardiography (ECG) at screening (Fridericia; QTc \\> 480 milliseconds)\n* Patients who have previously received FGFR inhibitors",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Macarena I De La Fuente",
+     "affiliation": "University Health Network Princess Margaret Cancer Center LAO",
+     "role": "PRINCIPAL_INVESTIGATOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "UCHealth University of Colorado Hospital",
+     "city": "Aurora",
+     "state": "Colorado",
+     "zip": "80045",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.72943,
+      "lon": -104.83192
+     }
+    },
+    {
+     "facility": "UM Sylvester Comprehensive Cancer Center at Coral Gables",
+     "city": "Coral Gables",
+     "state": "Florida",
+     "zip": "33146",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.72149,
+      "lon": -80.26838
+     }
+    },
+    {
+     "facility": "UM Sylvester Comprehensive Cancer Center at Deerfield Beach",
+     "city": "Deerfield Beach",
+     "state": "Florida",
+     "zip": "33442",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.31841,
+      "lon": -80.09977
+     }
+    },
+    {
+     "facility": "University of Miami Miller School of Medicine-Sylvester Cancer Center",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33136",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Memorial Hospital East",
+     "city": "Shiloh",
+     "state": "Illinois",
+     "zip": "62269",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.56144,
+      "lon": -89.89732
+     }
+    },
+    {
+     "facility": "Siteman Cancer Center at Saint Peters Hospital",
+     "city": "City of Saint Peters",
+     "state": "Missouri",
+     "zip": "63376",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.80033,
+      "lon": -90.62651
+     }
+    },
+    {
+     "facility": "Siteman Cancer Center at West County Hospital",
+     "city": "Creve Coeur",
+     "state": "Missouri",
+     "zip": "63141",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.66089,
+      "lon": -90.42262
+     }
+    },
+    {
+     "facility": "Washington University School of Medicine",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Siteman Cancer Center-South County",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63129",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Siteman Cancer Center at Christian Hospital",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63136",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Basking Ridge",
+     "city": "Basking Ridge",
+     "state": "New Jersey",
+     "zip": "07920",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.70621,
+      "lon": -74.54932
+     }
+    },
+    {
+     "facility": "Hackensack University Medical Center",
+     "city": "Hackensack",
+     "state": "New Jersey",
+     "zip": "07601",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.88593,
+      "lon": -74.04347
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Monmouth",
+     "city": "Middletown",
+     "state": "New Jersey",
+     "zip": "07748",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.39428,
+      "lon": -74.11709
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Bergen",
+     "city": "Montvale",
+     "state": "New Jersey",
+     "zip": "07645",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.04676,
+      "lon": -74.02292
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Commack",
+     "city": "Commack",
+     "state": "New York",
+     "zip": "11725",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.84288,
+      "lon": -73.29289
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Westchester",
+     "city": "Harrison",
+     "state": "New York",
+     "zip": "10604",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.96899,
+      "lon": -73.71263
+     }
+    },
+    {
+     "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "NYP/Columbia University Medical Center/Herbert Irving Comprehensive Cancer Center",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Cancer Center",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10065",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Memorial Sloan Kettering Nassau",
+     "city": "Uniondale",
+     "state": "New York",
+     "zip": "11553",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.70038,
+      "lon": -73.59291
+     }
+    },
+    {
+     "facility": "Wake Forest University Health Sciences",
+     "city": "Winston-Salem",
+     "state": "North Carolina",
+     "zip": "27157",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.09986,
+      "lon": -80.24422
+     }
+    },
+    {
+     "facility": "University of Oklahoma Health Sciences Center",
+     "city": "Oklahoma City",
+     "state": "Oklahoma",
+     "zip": "73104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.46756,
+      "lon": -97.51643
+     }
+    },
+    {
+     "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "UT MD Anderson Cancer Center",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Huntsman Cancer Institute/University of Utah",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "University of Wisconsin Carbone Cancer Center - Eastpark Medical Center",
+     "city": "Madison",
+     "state": "Wisconsin",
+     "zip": "53718",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.07305,
+      "lon": -89.40123
+     }
+    },
+    {
+     "facility": "University of Wisconsin Carbone Cancer Center - University Hospital",
+     "city": "Madison",
+     "state": "Wisconsin",
+     "zip": "53792",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.07305,
+      "lon": -89.40123
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "40675687",
+     "type": "DERIVED",
+     "citation": "Alshiehk Nasany R, de la Fuente MI. Molecularly driven therapies in the treatment of primary brain tumors. Adv Cancer Res. 2025;166:183-201. doi: 10.1016/bs.acr.2025.05.005. Epub 2025 May 27."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "NCI is committed to sharing data in accordance with NIH policy. For more details on how clinical trial data is shared, access the link to the NIH data sharing policy page.",
+   "url": "https://grants.nih.gov/policy/sharing.htm"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-11-10",
+   "removedCountries": [
+    "Canada"
+   ]
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005910",
+     "term": "Glioma"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D018302",
+     "term": "Neoplasms, Neuroepithelial"
+    },
+    {
+     "id": "D017599",
+     "term": "Neuroectodermal Tumors"
+    },
+    {
+     "id": "D009373",
+     "term": "Neoplasms, Germ Cell and Embryonal"
+    },
+    {
+     "id": "D009370",
+     "term": "Neoplasms by Histologic Type"
+    },
+    {
+     "id": "D009369",
+     "term": "Neoplasms"
+    },
+    {
+     "id": "D009375",
+     "term": "Neoplasms, Glandular and Epithelial"
+    },
+    {
+     "id": "D009380",
+     "term": "Neoplasms, Nerve Tissue"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D013048",
+     "term": "Specimen Handling"
+    },
+    {
+     "id": "C000604580",
+     "term": "erdafitinib"
+    },
+    {
+     "id": "D009682",
+     "term": "Magnetic Resonance Spectroscopy"
+    },
+    {
+     "id": "D041623",
+     "term": "Tomography, Optical Coherence"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D019411",
+     "term": "Clinical Laboratory Techniques"
+    },
+    {
+     "id": "D019937",
+     "term": "Diagnostic Techniques and Procedures"
+    },
+    {
+     "id": "D003933",
+     "term": "Diagnosis"
+    },
+    {
+     "id": "D008919",
+     "term": "Investigative Techniques"
+    },
+    {
+     "id": "D013057",
+     "term": "Spectrum Analysis"
+    },
+    {
+     "id": "D002623",
+     "term": "Chemistry Techniques, Analytical"
+    },
+    {
+     "id": "D041622",
+     "term": "Tomography, Optical"
+    },
+    {
+     "id": "D061848",
+     "term": "Optical Imaging"
+    },
+    {
+     "id": "D003952",
+     "term": "Diagnostic Imaging"
+    },
+    {
+     "id": "D014054",
+     "term": "Tomography"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

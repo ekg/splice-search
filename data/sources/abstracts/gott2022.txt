@@ -1,0 +1,13 @@
+# gott2022
+short_cite: Gott and Uhl 2022 Int J Mol Sci (review)
+pmid: 35955806
+doi: 10.3390/ijms23158675
+pmcid: PMC9369421
+journal:  2022
+title: FGFR3-TACCs3 Fusions and Their Clinical Relevance in Human Glioblastoma.
+pub_types: review-article;Review;Journal Article
+notices: 
+europepmc_query: DOI:10.3390/ijms23158675
+
+## Abstract (verbatim, Europe PMC)
+Oncogenic fusion genes have emerged as successful targets in several malignancies, such as chronic myeloid leukemia and lung cancer. Fusion of the fibroblast growth receptor 3 and the transforming acidic coiled coil containing protein-FGFR3-TACC3 fusion-is prevalent in 3-4% of human glioblastoma. The fusion protein leads to the constitutively activated kinase signaling of FGFR3 and thereby promotes cell proliferation and tumor progression. The subgroup of FGFR3-TACC3 fusion-positive glioblastomas presents with recurrent clinical and histomolecular characteristics, defining a distinctive subtype of IDH-wildtype glioblastoma. This review aims to provide an overview of the available literature on FGFR3-TACC3 fusions in glioblastoma and possible implications for actual clinical practice.
