@@ -29,6 +29,8 @@ NCTS = {
     "NCT02365597": "BLC2001: erdafitinib urothelial (registration trial)",
     "NCT04424966": "infigratinib phase 0 CNS penetration (terminated: drug unavailable)",
     "NCT01975701": "BGJ398/infigratinib phase 2 recurrent GBM (context)",
+    "NCT03210714": "NCI-COG Pediatric MATCH arm B: erdafitinib in FGFR-altered paediatric tumours",
+    "NCT02465060": "NCI-MATCH platform (FGFR arms, incl. erdafitinib subprotocol K2)",
 }
 BRANDS = {"BALVERSA": "erdafitinib", "PEMAZYRE": "pemigatinib", "LYTGOBI": "futibatinib"}
 LABEL_SECTIONS = ["clinical_pharmacology", "pharmacokinetics", "dosage_and_administration",

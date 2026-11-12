@@ -8,12 +8,6 @@
   "aliases": "ERIC-1, ERIC1, OZEMA27, Tacc4, maskin"
  },
  "TAC3": {
-  "gene_id": "6866",
-  "name": "TAC3",
-  "description": "tachykinin precursor 3",
-  "chromosome": "12",
-  "maplocation": "12q13.3",
-  "aliases": "HH10, LncZBTB39, NK3, NKB, NKNB, PRO1155, ZNEUROK1",
-  "note": "retrieved by explicit gene id after esearch rate-limit (HTTP 429)"
+  "error": "HTTP Error 429: Too Many Requests"
  }
 }

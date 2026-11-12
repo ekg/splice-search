@@ -13,6 +13,7 @@ scripts below). No network access is needed to read it.
 | Want | Open |
 |---|---|
 | The report | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
+| Design memo: dimerisation blockade, degraders, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
 | Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
 | How the shortlist was chosen, what was rejected and why | [`notes/decision_log.md`](notes/decision_log.md) |
 | What is missing and what would change the answer | [`notes/evidence_gaps.md`](notes/evidence_gaps.md) |
@@ -39,12 +40,12 @@ scripts below). No network access is needed to read it.
 reports/            the deliverable, verbatim from the session log
 data/sources/       sources.csv (hand registry) -> resolved.csv (machine-verified)
                     abstracts/<key>.txt (one per source), gene_ids.json, url_checks.csv
-data/trials/        raw ClinicalTrials.gov v2 JSON + summary CSV
+data/trials/        raw ClinicalTrials.gov v2 JSON + summary CSV (11 studies)
 data/labels/        openFDA label sections used for the exposure arithmetic
 data/compounds/     PubChem MW/formula for every compound in the tables
 data/derived/       unbound_exposure.csv
 data/raw/           tool-calls.jsonl (full research log), session provenance + hash
-notes/              search log, errata, decision log, evidence gaps
+notes/              search log, errata, decision log, evidence gaps, design memo
 scripts/            export, fetch, resolve, derive — all rerunnable
 ```
 

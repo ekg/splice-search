@@ -1,0 +1,13 @@
+# zhan2024
+short_cite: Zhan 2024 Int Immunopharmacol
+pmid: 39306889
+doi: 10.1016/j.intimp.2024.112862
+pmcid: 
+journal:  2024
+title: Pluripotent stem cell-derived CTLs targeting FGFR3-TACC3 fusion gene in osteosarcoma.
+pub_types: Journal Article
+notices: 
+europepmc_query: PMID:39306889
+
+## Abstract (verbatim, Europe PMC)
+Osteosarcoma, a highly aggressive bone cancer, poses significant treatment challenges. This study investigates a novel approach utilizing induced pluripotent stem cells (iPSCs) engineered with the FGFR3-TACC3 fusion gene to generate cytotoxic T lymphocytes (CTLs) targeting osteosarcoma. The aim was to assess the efficacy of iPSC-derived CTLs in combating osteosarcoma progression. Abnormal expression of the FGFR3-TACC3 fusion gene was confirmed in osteosarcoma samples. iPSCs were successfully modified to express the fusion gene and were then differentiated into CTLs. In vitro experiments demonstrated that these modified CTLs effectively killed osteosarcoma cells, induced apoptosis, and inhibited migration and invasion. Findings were validated in in vivo experiments. This study suggests that iPSC-derived CTLs targeting FGFR3-TACC3 hold promise for personalized immunotherapy against osteosarcoma.

@@ -1,0 +1,13 @@
+# sitc2025neo
+short_cite: SITC 2025 abstr 939 (neopeptides)
+pmid: 
+doi: 10.1136/jitc-2025-SITC2025.0939
+pmcid: 
+journal: Regular and Young Investigator Award Abstracts 2025
+title: 939 Discovery of immunogenic neo-peptides from actionable RNA fusion FGFR3-TACC3 for developing cancer vaccines
+pub_types: conference-abstract
+notices: 
+europepmc_query: DOI:10.1136/jitc-2025-SITC2025.0939
+
+## Abstract (verbatim, Europe PMC)
+NO ABSTRACT IN RECORD

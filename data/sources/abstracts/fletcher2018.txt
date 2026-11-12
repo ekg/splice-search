@@ -1,0 +1,13 @@
+# fletcher2018
+short_cite: Fletcher 2018 Chem Sci
+pmid: 30393526
+doi: 10.1039/c8sc02643b
+pmcid: PMC6182421
+journal:  2018
+title: &lt;i&gt;De novo&lt;/i&gt; coiled-coil peptides as scaffolds for disrupting protein-protein interactions.
+pub_types: research-article;Journal Article
+notices: 
+europepmc_query: DOI:10.1039/C8SC02643B
+
+## Abstract (verbatim, Europe PMC)
+Protein-protein interactions (PPIs) play pivotal roles in the majority of biological processes. Therefore, improved approaches to target and disrupt PPIs would provide tools for chemical biology and leads for therapeutic development. PPIs with α-helical components are appealing targets given that the secondary structure is well understood and can be mimicked or stabilised to render small-molecule and constrained-peptide-based inhibitors. Here we present a strategy to target α-helix-mediated PPIs that exploits <i>de novo</i> coiled-coil assemblies and test this using the MCL-1/NOXA-B PPI. First, computational alanine scanning is used to identify key α-helical residues from NOXA-B that contribute to the interface. Next, these residues are grafted onto the exposed surfaces of <i>de novo</i> designed homodimeric or heterodimeric coiled-coil peptides. The resulting synthetic peptides selectively inhibit a cognate MCL-1/BID complex in the mid-nM range. Furthermore, the heterodimeric system affords control as inhibition occurs only when both the grafted peptide and its designed partner are present. This establishes proof of concept for exploiting peptides stabilised in <i>de novo</i> coiled coils as inhibitors of PPIs. This dependence on supramolecular assembly introduces new possibilities for regulation and control.
