@@ -11,6 +11,19 @@ inhibitors; §10 below carries the tumour-specific implications.
 **Question that triggered this memo:** can we block dimerisation of the fusion itself,
 not just "the tails"? And can we deliver a second, disabled fusion that poisons the first?
 
+**Relationship to the programme vision.** This memo is a mechanism annex to
+[`VISION.md`](../VISION.md); the vision sets the research goal and the experiment order,
+this memo works through one route in detail. It adopts the vision's four separate claims,
+which are not interchangeable:
+
+1. **Fusion inhibition** — reduces activity, abundance or production of F3T3;
+2. **FGFR3 isoform selectivity** — prefers FGFR3 over FGFR1/2/4 (says nothing about F3T3 vs normal FGFR3);
+3. **Molecular fusion selectivity** — engages or removes F3T3 while sparing *both* unfused parents;
+4. **Selective tumour dependence** — preferentially impairs fusion-dependent cells.
+
+Most of what follows is an argument about (2) and (3). (4) is the only claim that
+predicts clinical benefit, and none of the designs below has evidence for it.
+
 ---
 
 ## 0. Verdict
@@ -49,6 +62,13 @@ output are also required (Nelson et al., *Oncotarget* 2018; PMID 30344944).
 **Inference [H]:** because the interface is the only element holding the kinase domains
 together, disrupting it should be functionally equivalent to kinase inhibition — but with a
 different resistance profile (§4).
+
+**A near-neighbour that is not a model for this.** The other recurrent bladder FGFR3 fusion,
+**FGFR3–BAIAP2L1** (t(4;7)), retains the IRSp53/MIM actin-binding domain rather than the
+TACC coiled coil (Williams et al., *Hum Mol Genet* 2013; DOI 10.1093/hmg/dds486). It is a
+different assembly mechanism; SW780, the standard BAIAP2L1 line, is therefore a comparator
+for "another FGFR3 fusion" and **not** an F3T3 model. The archived report grouped it with
+RT4/RT112 incorrectly — see `notes/errata.md`, E5.
 
 ---
 
@@ -184,9 +204,13 @@ than competing for an interface, and it is trivial to clone.
   (Li et al., *Mol Ther* 2022; DOI 10.1016/j.ymthe.2022.02.009). Blocking the *interface*
   rather than the HSP90 ATP pocket would be more selective than ganetespib-class drugs, but
   no such clinical molecule exists.
-- **Genetic ablation as the benchmark.** CRISPR-Cas13a against the fusion transcript
-  suppresses bladder cancer growth in vitro and in vivo (Wang et al. 2024; PMC11664097) —
-  the phenotype any new modality must match.
+- **Genetic ablation as the benchmark.** CRISPR-Cas13a against the fusion transcript is
+  reported to suppress bladder cancer growth in vitro and in vivo (Wang et al. 2024;
+  PMID 39717713) — the phenotype any new modality must match. Two cautions: this is
+  abstract-level evidence whose junction specificity and collateral-RNA effects were not
+  independently established in this pass; and the earlier 2021 GBM Cas13a paper
+  (PMID 34274537) was **retracted in 2024** (PMID 38701794) and is excluded everywhere in
+  this repository. Do not cite it, and do not describe RNA knockdown as a DNA knockout.
 
 ---
 
@@ -213,6 +237,10 @@ intracellular-delivery and protease-stability caveats.
 **Question:** does disrupting the coiled coil kill fusion-dependent cells, and at what cost
 to wild-type TACC3?
 
+0. **Authenticate the models first.** Confirm the junction by RT-PCR/Sanger in every line
+   before use. RT4 and RT112 are FGFR3–TACC3; **SW780 is FGFR3–BAIAP2L1** and cannot serve as
+   an F3T3 positive control (errata E5). Verify against your own stocks, not against names in
+   the literature.
 1. **Dimerisation assay.** NanoBiT/BRET split-luciferase F3T3 pair in a fusion-dependent
    line. Establishes the assay window and confirms the fusion dimerises in cells.
 2. **Genetic proof.** Doxycycline-inducible CC-only poison (TACC3 exons 13–16).

@@ -12,10 +12,16 @@ print(f"sources: {len(rows)} rows; {len(unresolved)} unresolved non-URL")
 if unresolved:
     fail.append(f"unresolved sources: {unresolved}")
 
-retracted = [r["key"] for r in rows if "isRetracted" in (r["notices"] or "")]
-print(f"retractions flagged: {len(retracted)}")
-if retracted:
-    fail.append(f"retracted sources cited: {retracted}")
+# A row may carry a retraction notice either as isRetracted or as "Retraction in:<pmid>".
+# Rows graded EXCLUDED exist precisely so the notice is on record without being relied on.
+cited = [r for r in rows if r["evidence_grade"] != "EXCLUDED"]
+retracted_cited = [r["key"] for r in cited
+                   if "isRetracted" in (r["notices"] or "") or "Retraction in" in (r["notices"] or "")]
+excluded_retracted = [r["key"] for r in rows if r["evidence_grade"] == "EXCLUDED"
+                      and "Retraction in" in (r["notices"] or "")]
+print(f"retracted sources cited: {len(retracted_cited)}; retraction notices on excluded rows: {len(excluded_retracted)}")
+if retracted_cited:
+    fail.append(f"retracted sources cited: {retracted_cited}")
 
 expected_abstracts = [r["key"] for r in rows if r["resolved"] == "yes"]
 missing = [k for k in expected_abstracts if not os.path.exists(D("data", "sources", "abstracts", f"{k}.txt"))]

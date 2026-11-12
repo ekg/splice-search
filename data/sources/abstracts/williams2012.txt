@@ -1,5 +1,5 @@
 # williams2012
-short_cite: Williams 2012 Oncogene
+short_cite: Williams 2013 Hum Mol Genet
 pmid: 23175443
 doi: 10.1093/hmg/dds486
 pmcid: PMC3554204

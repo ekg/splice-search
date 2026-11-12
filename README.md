@@ -1,9 +1,19 @@
-# FGFR3–TACC3 inhibitor prioritisation — research record
+# FGFR3–TACC3 fusion inhibition research
 
-Critical, source-backed analysis of candidate inhibitors for **FGFR3–TACC3** (not TAC3)
-fusion-driven cancer, focused on **glioblastoma** and **urothelial carcinoma**, with
-separate laboratory and clinical shortlists, an evidence table, resistance analysis and a
-staged validation plan.
+The goal is to **inhibit the FGFR3–TACC3 fusion itself**, ideally while preserving
+normal FGFR3 and TACC3 function. The inhibitor survey is the starting evidence base,
+not the endpoint. The programme covers **glioblastoma** and **urothelial carcinoma**,
+with other models used where they help test mechanism.
+
+Start with the [research vision](VISION.md): establish fusion dependence, benchmark
+kinase inhibition, test fusion depletion, and investigate junction recognition and
+TACC3-dependent assembly. It separates published evidence from hypotheses and sets
+out experiments that could support or rule out each route. **FGFR3 isoform selectivity,
+fusion selectivity, and selective tumour dependence are different claims.**
+
+The original candidate-inhibitor report is preserved as an archival record with its
+laboratory and clinical shortlists, evidence table, resistance analysis and validation
+plan. Read it alongside the corrections and qualifications linked below.
 
 **Search date: 2026-11-11.** Regenerating the record: `make all` (or the individual
 scripts below). No network access is needed to read it.
@@ -12,8 +22,10 @@ scripts below). No network access is needed to read it.
 
 | Want | Open |
 |---|---|
-| The report | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
-| Design memo: dimerisation blockade, degraders, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
+| The research goal, hypotheses and next experiments | [`VISION.md`](VISION.md) |
+| Sources and model/selectivity qualifications for the vision | [`notes/vision_evidence.md`](notes/vision_evidence.md) |
+| Design memo: dimerisation blockade, degradation, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
+| The original inhibitor survey (archival) | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
 | Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
 | How the shortlist was chosen, what was rejected and why | [`notes/decision_log.md`](notes/decision_log.md) |
 | What is missing and what would change the answer | [`notes/evidence_gaps.md`](notes/evidence_gaps.md) |
@@ -22,7 +34,7 @@ scripts below). No network access is needed to read it.
 | Trial status, including why studies stopped | [`data/trials/trials_summary.csv`](data/trials/trials_summary.csv) |
 | The 65 tool calls that produced it | [`notes/search_log.md`](notes/search_log.md) |
 
-## Headline conclusions (see report for evidence)
+## Archived survey conclusions (see report and qualifications)
 
 - Shortlist: **erdafitinib, pemigatinib, futibatinib, vepugratinib, fexagratinib**;
   alternatives: **dabogratinib**, **TACC3-directed degraders**, **FGFRi + SRC/ERBB3**.
@@ -37,6 +49,7 @@ scripts below). No network access is needed to read it.
 ## Layout
 
 ```
+VISION.md          research goal, modality hypotheses, causal tests and decision gates
 reports/            the deliverable, verbatim from the session log
 data/sources/       sources.csv (hand registry) -> resolved.csv (machine-verified)
                     abstracts/<key>.txt (one per source), gene_ids.json, url_checks.csv
@@ -46,6 +59,7 @@ data/compounds/     PubChem MW/formula for every compound in the tables
 data/derived/       unbound_exposure.csv
 data/raw/           tool-calls.jsonl (full research log), session provenance + hash
 notes/              search log, errata, decision log, evidence gaps, design memo
+                    vision_evidence.md (focused sources and interpretation corrections)
 scripts/            export, fetch, resolve, derive — all rerunnable
 ```
 
@@ -71,3 +85,4 @@ any patient, and no statement here should be used to select therapy. Potency val
 not comparable across assays unless stated; total concentrations are not unbound
 concentrations; CSF is not tumour; and "response" in a pretreated GBM cohort is not a
 survival benefit.
+
