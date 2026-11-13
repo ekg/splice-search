@@ -1,0 +1,134 @@
+# Next steps — 90-day plan
+
+**Written 2026-11-12.** Proposed sequencing, not a funded protocol. Week 0 = week commencing
+**2026-11-16**. Companion to [`VISION.md`](../VISION.md) (research goal) and
+[`design-memo-fusion-directed-inhibition.md`](design-memo-fusion-directed-inhibition.md)
+(mechanism of one route). Nothing here has been performed in this repository.
+
+Motivating case: an osteosarcoma with a strongly expressed, in-frame FGFR3–TACC3 fusion on
+RNA sequencing. Treated here as a **clean dependence test** (extracranial, so exposure
+confounds are absent) — not as the definition of the platform.
+
+---
+
+## The gating decision
+
+**Is this tumour's fusion kinase-active or mitotic?**
+
+Everything downstream depends on it: drug choice, whether an FGFR inhibitor is rational at
+all, and whether a chemistry programme has a plausible readout. It is also cheap to answer.
+**Do not start chemistry before it is answered.**
+
+---
+
+## Days 0–14 — three cheap, decisive actions
+
+| # | Action | Cost / effort | What it settles |
+|---|---|---|---|
+| 1 | **pERK1/2, pFGFR3, pFRS2 immunohistochemistry on the existing diagnostic block** | one slide, days, no new tissue | Kinase-active vs not; also whether fusion *protein* is expressed, not just transcript |
+| 2 | **Authenticate every model line** by junction RT-PCR + Sanger against local stocks | days | RT4 and RT112 are F3T3; **SW780 is FGFR3–BAIAP2L1 and is excluded** (errata E5); confirm any GBM GSC (GIC-1123-type) on receipt |
+| 3 | **Order reagents**: erdafitinib, futibatinib, KHS101, FGFR3 N-terminal antibody, pERK/pFRS2 antibodies, NanoBiT vectors, doxycycline-inducible lentiviral system | 1–3 weeks lead time | Removes the reagent bottleneck from the critical path |
+
+Rationale for (1): RNA expression establishes that the transcript exists and is abundant.
+It does not establish dependence, and it does not tell you *which function* of the fusion the
+tumour is using. pERK on the block is the cheapest separation of those two possibilities.
+
+---
+
+## Weeks 2–8 — the causal controls
+
+Two experiments, run in parallel, in the patient's own cells where culture is feasible.
+
+### Experiment A — fusion knockdown with rescue
+- siRNA or ASO across the junction; measure viability, pERK, and mitotic phenotype
+  (spindle morphology, micronuclei, aneuploidy).
+- Rescue with a knockdown-resistant fusion construct to prove on-target effect.
+- **Do not use Cas13 for this yet**: collateral RNA damage confounds the interpretation, and
+  the 2021 GBM Cas13 precedent was retracted (see errata).
+
+### Experiment B — inducible CC-only poison
+- TACC3 exons 13–16 with no kinase domain, doxycycline-inducible (design memo §5–6).
+- This is simultaneously the dependence assay and the first direct test of the
+  dimerisation hypothesis.
+- Counter-screen: wild-type TACC3 homodimerisation and mitotic integrity in a non-fusion
+  line. This is where most CC-directed programmes die; find out cheaply.
+
+### Kill criteria — decided in advance
+
+| Result | Interpretation | Decision |
+|---|---|---|
+| Knockdown kills; pERK falls; poison kills at ≤10 µM with ≥5× window vs WT TACC3 | Kinase-dependent **and** dimerisation-dependent | Proceed to chemistry (bivalent degrader) **and** to a clinical attempt |
+| Knockdown kills; pERK unchanged; poison kills | Mitotic/TACC3 axis | FGFR inhibitors predicted to fail; pivot to TACC3/taxane axis |
+| Poison kills everything, including WT-TACC3 controls | No therapeutic window | Abandon CC-directed chemistry; retain degradation with a junction-proximal binder |
+| Neither knockdown nor poison kills | Fusion not the driver in this tumour | Stop this case; do not build a platform on it |
+
+Recording these thresholds *before* the data exist is the point. Update the table, do not
+rewrite history, if a threshold proves wrong in practice.
+
+---
+
+## Weeks 6–16 — branch, then commit to one chemistry aim
+
+Only if the poison works, and only one:
+
+| Aim | Case for | Case against |
+|---|---|---|
+| **Bivalent avidity degrader** (FGFR3-kinase-domain head + TACC3-coil head) — *flagship* | Only architecture delivering **molecular fusion selectivity** (VISION claim 3) rather than isoform selectivity; resistance-proof to ATP-site mutations; clearly novel | Needs a med-chemistry collaborator and a binding-head discovery step |
+| Plain TACC3 PROTAC — *fast follower* | Precedent exists (SNIPER(TACC3)-11; KHS-C4 abstracts) | Crowded; competes on chemistry without a differentiation story; does not spare wild-type TACC3 |
+| Junction neoantigen — *orthogonal* | Osteosarcoma is arguably the best substrate (low TMB, clonal junction); CTL precedent in this exact tumour type (Zhan 2024) | Not a dimerisation strategy; competitive (SITC 2025 neopeptide screen exists); a collaboration, not a programme |
+
+---
+
+## Two strategic cautions
+
+1. **Do not let one osteosarcoma dictate the platform.** Use it as the clean dependence test,
+   but build reagents against RT112/RT4 and a GBM GSC, where the programme will be judged.
+   VISION scopes GBM and urothelial carcinoma; other models test mechanism.
+2. **The dimerisation interface is a tool target, not a product target.** It is wild-type
+   TACC3 sequence. Success validates the *mechanism* for a degrader or bivalent design; it
+   does not turn a coiled-coil binder into a drug.
+
+---
+
+## This week (week 0)
+
+1. Order and run the pERK / pFGFR3 / pFRS2 stains on the block.
+2. Clone the CC-only poison into an inducible vector; authenticate RT112/RT4 alongside.
+3. Complete the prediction record in Appendix A — before the pERK result exists.
+
+---
+
+## Appendix A — prediction record (template, complete before results)
+
+Fill this in and commit it. The value is in having the prediction on file before the data.
+
+```
+Case: osteosarcoma, FGFR3-TACC3 (de-identified)
+
+Known at time of prediction
+- Fusion detected: RNA-seq, in-frame, highly expressed
+- Breakpoint: FGFR3 exon __ / TACC3 exon __
+- Co-alterations: TP53 __ RB1 __ MYC __ CDK4 __ other __
+- Specimen available: FFPE block __ frozen __ viable cells __
+
+Prediction (circle one, then justify in one line)
+- A) kinase-active        B) mitotic-function        C) fusion not the driver
+Justification:
+
+Falsification criteria (what result would prove the prediction wrong)
+-
+
+Next experiment implied by this prediction
+-
+
+Signed / dated:
+```
+
+---
+
+## Appendix B — open repository tasks
+
+- Corrected `v2` of the archived report body (four identifiers and the SW780 error are
+  recorded in [`errata.md`](errata.md) but still present in the archived text).
+- Branch protection on `main` now that the repository is shared.
+- Decide whether the raw session transcript is committed or only its hash.
