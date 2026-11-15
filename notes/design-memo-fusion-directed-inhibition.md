@@ -52,7 +52,7 @@ predicts clinical benefit, and none of the designs below has evidence for it.
 | **TACC3 coiled coil** (≥5 heptads of exon 13 + exons 14–16) | Forces the two FGFR3 kinase domains into proximity; constitutive, ligand-independent | **Yes — identical WT sequence** | Poor: shallow, extended α-helical PPI, no cavity |
 | **FGFR3 kinase-domain asymmetric dimer** | Required for trans-autophosphorylation | Yes (WT FGFR3) | Real allosteric site class; no F3T3-specific compounds exist |
 | **FGFR3 ectodomain dimer** | Ligand-driven; irrelevant to a ligand-independent fusion | Yes | Antibody-accessible, but blocking it cannot stop CC-driven assembly |
-| **The junction** | Only genuinely fusion-unique surface | **No** | Intracellular/linear → peptide–MHC or intracellular binder |
+| **The junction** | Only genuinely fusion-unique surface — **but its sequence is variant-specific** | **No** | Intracellular/linear → peptide–MHC or intracellular binder; too short (e.g. 4 residues) for an antibody footprint |
 
 **Established:** the coiled-coil region (exons 13–16, minimum 5 heptads of exon 13) is
 required for transformation, and disulfide-bond formation is required for stability
@@ -62,6 +62,15 @@ output are also required (Nelson et al., *Oncotarget* 2018; PMID 30344944).
 **Inference [H]:** because the interface is the only element holding the kinase domains
 together, disrupting it should be functionally equivalent to kinase inhibition — but with a
 different resistance profile (§4).
+
+**Variant caveat — read this before designing a reagent.** The table describes the *canonical*
+variant (FGFR3 1–760 + TACC3 648–838). Junction position and retained FGFR3 tail are
+**variant-specific**: a collaborator case (CDC_001) carries FGFR3 **1–798** + a 4-residue
+insertion (RGMG) + TACC3 **583–838**, i.e. the disordered C-terminal tail (765–798) is retained
+and the junction sequence is different. Consequences: junction-directed reagents must be built
+per variant; the retained tail may change downstream wiring (so kinase activity cannot be
+inferred from pERK alone); and the TACC3 start site changes how much sequence sits N-terminal to
+the coiled coil. Details and the comparator panel: [`fusion-variant-architecture.md`](fusion-variant-architecture.md).
 
 **A near-neighbour that is not a model for this.** The other recurrent bladder FGFR3 fusion,
 **FGFR3–BAIAP2L1** (t(4;7)), retains the IRSp53/MIM actin-binding domain rather than the
@@ -200,6 +209,10 @@ than competing for an interface, and it is trivial to clone.
   in orthotopic F3T3 GBM PDX (AACR abstract 2634, 2023; DOI 10.1158/1538-7445.AM2023-2634).
   Mechanistically indifferent to dimerisation; the most practical fusion-dependent killing
   strategy with in vivo data.
+- **A note that applies to all of the above.** None of these modalities is variant-specific by
+  construction: an FGFR3-directed or TACC3-directed reagent engages whatever carries that domain.
+  Only junction-directed reagents (neoantigen, or a bivalent binder keyed to the junction
+  geometry) are variant-specific, which is another argument for the avidity design.
 - **Chaperone interface.** The fusion binds HSP90/CDC37 ~4-fold more than wild-type FGFR3
   (Li et al., *Mol Ther* 2022; DOI 10.1016/j.ymthe.2022.02.009). Blocking the *interface*
   rather than the HSP90 ATP pocket would be more selective than ganetespib-class drugs, but

@@ -25,6 +25,7 @@ scripts below). No network access is needed to read it.
 | The research goal, hypotheses and next experiments | [`VISION.md`](VISION.md) |
 | Sources and model/selectivity qualifications for the vision | [`notes/vision_evidence.md`](notes/vision_evidence.md) |
 | 90-day plan: what to do next, with kill criteria decided in advance | [`notes/roadmap-next-steps.md`](notes/roadmap-next-steps.md) |
+| Fusion variant architecture (canonical vs tail-retained) and the CDC_001 case | [`notes/fusion-variant-architecture.md`](notes/fusion-variant-architecture.md) |
 | Design memo: dimerisation blockade, degradation, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
 | The original inhibitor survey (archival) | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
 | Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
@@ -59,7 +60,8 @@ data/labels/        openFDA label sections used for the exposure arithmetic
 data/compounds/     PubChem MW/formula for every compound in the tables
 data/derived/       unbound_exposure.csv
 data/raw/           tool-calls.jsonl (full research log), session provenance + hash
-notes/              roadmap, design memo, search log, errata, decision log, evidence gaps
+notes/              roadmap, design memo, variant architecture, search log, errata,
+                    decision log, evidence gaps
                     vision_evidence.md (focused sources and interpretation corrections)
 scripts/            export, fetch, resolve, derive — all rerunnable
 ```

@@ -25,13 +25,21 @@ all, and whether a chemistry programme has a plausible readout. It is also cheap
 
 | # | Action | Cost / effort | What it settles |
 |---|---|---|---|
-| 1 | **pERK1/2, pFGFR3, pFRS2 immunohistochemistry on the existing diagnostic block** | one slide, days, no new tissue | Kinase-active vs not; also whether fusion *protein* is expressed, not just transcript |
+| 1 | **pFGFR3 (Y647/Y648) + pFRS2 + pERK1/2 immunohistochemistry on the existing diagnostic block** | one slide, days, no new tissue | Kinase-active vs not; also whether fusion *protein* is expressed, not just transcript. **pERK alone is not sufficient** — see the readout note below |
 | 2 | **Authenticate every model line** by junction RT-PCR + Sanger against local stocks | days | RT4 and RT112 are F3T3; **SW780 is FGFR3–BAIAP2L1 and is excluded** (errata E5); confirm any GBM GSC (GIC-1123-type) on receipt |
 | 3 | **Order reagents**: erdafitinib, futibatinib, KHS101, FGFR3 N-terminal antibody, pERK/pFRS2 antibodies, NanoBiT vectors, doxycycline-inducible lentiviral system | 1–3 weeks lead time | Removes the reagent bottleneck from the critical path |
 
 Rationale for (1): RNA expression establishes that the transcript exists and is abundant.
 It does not establish dependence, and it does not tell you *which function* of the fusion the
-tumour is using. pERK on the block is the cheapest separation of those two possibilities.
+tumour is using.
+
+**Readout hierarchy (corrected 2026-11-15).** Phospho-ERK is a *wiring* readout, not a
+kinase-activity readout: if a retained FGFR3 tail shifts output toward PLCγ/PKC, an active kinase
+can give a weak ERK signal and be scored as inactive. Therefore:
+- **primary:** pFGFR3 (activation loop Y647/Y648) and pFRS2 — direct evidence of kinase activity;
+- **secondary (wiring):** pERK1/2, pPLCγ1, pSTAT3;
+- treat "pERK negative" as uninformative on its own. See
+  [`fusion-variant-architecture.md`](fusion-variant-architecture.md) §3 and §5.
 
 ---
 
@@ -57,8 +65,9 @@ Two experiments, run in parallel, in the patient's own cells where culture is fe
 
 | Result | Interpretation | Decision |
 |---|---|---|
-| Knockdown kills; pERK falls; poison kills at ≤10 µM with ≥5× window vs WT TACC3 | Kinase-dependent **and** dimerisation-dependent | Proceed to chemistry (bivalent degrader) **and** to a clinical attempt |
-| Knockdown kills; pERK unchanged; poison kills | Mitotic/TACC3 axis | FGFR inhibitors predicted to fail; pivot to TACC3/taxane axis |
+| Knockdown kills; pFGFR3/pFRS2 fall; poison kills at ≤10 µM with ≥5× window vs WT TACC3 | Kinase-dependent **and** dimerisation-dependent | Proceed to chemistry (bivalent degrader) **and** to a clinical attempt |
+| Knockdown kills; pFGFR3/pFRS2 unchanged but pERK/pPLCγ1/pSTAT3 change, or poison kills | Output not kinase-driven, or a non-MAPK wiring branch | Re-read stage 2 before concluding "mitotic": distinguish kinase-active-but-non-ERK from kinase-inactive. Only the latter predicts FGFR-inhibitor failure |
+| Knockdown kills; pFGFR3, pFRS2 and all downstream readouts flat | Mitotic/TACC3 axis | FGFR inhibitors predicted to fail; pivot to TACC3/taxane axis |
 | Poison kills everything, including WT-TACC3 controls | No therapeutic window | Abandon CC-directed chemistry; retain degradation with a junction-proximal binder |
 | Neither knockdown nor poison kills | Fusion not the driver in this tumour | Stop this case; do not build a platform on it |
 
@@ -95,6 +104,10 @@ Only if the poison works, and only one:
 1. Order and run the pERK / pFGFR3 / pFRS2 stains on the block.
 2. Clone the CC-only poison into an inducible vector; authenticate RT112/RT4 alongside.
 3. Complete the prediction record in Appendix A — before the pERK result exists.
+4. **Resolve the expressed ORF from long reads, not from genomic breakpoints.** A reconstruction
+   from WGS breakpoints can put the product out of frame by dropping an untemplated junctional
+   insertion; the CDC_001 case is exactly this, and the long-read answer is the correct one.
+   Confirm frame from FLNC/IsoSeq reads, and record the insertion and its support.
 
 ---
 

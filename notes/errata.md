@@ -30,6 +30,19 @@ before recording.
 control was testing a different fusion with a different dimerisation mechanism. The
 model-authentication requirement in the design memo (§9) exists partly because of this.
 
+## Architecture corrections (E7, E8)
+
+| # | Where | As delivered | Correct position |
+|---|---|---|---|
+| E7 | §2.3 of the archived report ("the C-terminal ~45 residues are replaced") | Presented as a property of FGFR3–TACC3 generally | True of the **canonical** variant only. Junction position and retained FGFR3 tail are variant-specific: a collaborator case (CDC_001, unpublished) is FGFR3 **1–798** + RGMG + TACC3 **583–838**, retaining the disordered tail (765–798) and losing only 8 residues. See [`fusion-variant-architecture.md`](fusion-variant-architecture.md) |
+| E8 | My own statement in discussion (2026-11-14) that the canonical fusion loses the PLCγ-docking site | Wrong | Canonical FGFR3 1–760 **retains Y760**; UniProt annotates Y647, Y648, Y724 and Y760 as phosphotyrosines on an 806 aa protein with the kinase domain ending at 761. The variant difference is the **disordered tail 765–798**, not the PLCγ site. Also: **Y770 is not an annotated phosphotyrosine** — it appears in the case's structure render as a hypothesis |
+
+**Superseded conclusion, recorded so it is not propagated:** a reconstruction of CDC_001 from
+Illumina WGS breakpoints yields an out-of-frame product (FGFR3 truncated at exon 17, no TACC3).
+That is an artefact — the junction carries a **9 nt untemplated insertion** that restores frame,
+observed in 406/464 IsoSeq FLNC reads with no microhomology. Any statement that this
+rearrangement is "out of frame" or "not a classical FGFR3::TACC3 chimera" is **superseded**.
+
 ## Retracted work in this area (excluded)
 
 **Wu et al., "Precise editing of FGFR3-TACC3 fusion genes with CRISPR-Cas13a in

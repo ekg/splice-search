@@ -1,0 +1,59 @@
+{
+ "case": "CDC_001",
+ "tumour": "relapsed osteosarcoma (WGD, TP53-null)",
+ "status": "unpublished internal data; de-identified; no clinical detail beyond molecular facts",
+ "reported_by": "collaborator analysis in github.com/ivazquez/cdc_001",
+ "provenance": {
+  "repo": "git@github.com:ivazquez/cdc_001.git",
+  "commit": "6d07e24",
+  "files": [
+   "scripts/build_fusion_constructs.py",
+   "scripts/render_fgfr3_structure.py",
+   "notebooks/02_mapk_signature_across_timepoints.ipynb",
+   "references/rna_timepoints.tsv"
+  ]
+ },
+ "fusion": {
+  "architecture": "FGFR3 1-798 + RGMG (4 junction residues) + TACC3 583-838",
+  "junction_insertion": "9 nt untemplated; no microhomology either side",
+  "frame": "in-frame, single terminal stop",
+  "long_read_support": "464 FLNC reads span the junction; 406 agree on the same junction",
+  "superseded_claim": "ORF reconstructed from Illumina WGS breakpoints appears out of frame (FGFR3 truncated at exon 17) - artefact of dropping the untemplated insertion"
+ },
+ "structural_reference": {
+  "uniprot_fgfr3": {
+   "accession": "P22607",
+   "length": 806,
+   "kinase_domain": "472-761",
+   "disordered_c_terminal": "765-806",
+   "phosphotyrosines": [
+    647,
+    648,
+    724,
+    760
+   ]
+  },
+  "uniprot_tacc3": {
+   "accession": "Q9Y6A5",
+   "length": 838,
+   "coiled_coil": "637-837"
+  },
+  "note": "canonical variant FGFR3 1-760 retains Y760; the variant difference is the disordered tail 765-798"
+ },
+ "construct_panel": [
+  "observed",
+  "tail_truncated_matched",
+  "common_patient_junction",
+  "wildtype_5prime"
+ ],
+ "missing_controls": [
+  "FGFR3 K508M kinase-dead",
+  "coiled-coil-deleted",
+  "fusion-negative isogenic parental line"
+ ],
+ "open_questions": [
+  "clonality / per-timepoint long-read support",
+  "protein-level expression",
+  "dependence (no knockdown or poison experiment yet)"
+ ]
+}
