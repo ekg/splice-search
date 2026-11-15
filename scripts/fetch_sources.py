@@ -98,7 +98,10 @@ def main():
             nfound += 1
             entry.update({
                 "resolved": "yes",
-                "pmid": rec.get("pmid", ""), "doi": rec.get("doi", ""),
+                "pmid": rec.get("pmid", ""),
+                # Europe PMC records sometimes omit the DOI (abstracts, supplements); keep the
+                # registry's DOI in that case so identifiers are never silently lost.
+                "doi": rec.get("doi", "") or (row["id"] if row["id_type"] == "DOI" else ""),
                 "pmcid": rec.get("pmcid", ""), "journal": rec.get("journalTitle", ""),
                 "year": rec.get("pubYear", ""), "title": rec.get("title", ""),
                 "pub_types": ";".join(rec.get("pubTypeList", {}).get("pubType", []) or []),
