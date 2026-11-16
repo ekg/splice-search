@@ -26,6 +26,7 @@ scripts below). No network access is needed to read it.
 | Sources and model/selectivity qualifications for the vision | [`notes/vision_evidence.md`](notes/vision_evidence.md) |
 | 90-day plan: what to do next, with kill criteria decided in advance | [`notes/roadmap-next-steps.md`](notes/roadmap-next-steps.md) |
 | Fusion variant architecture (canonical vs tail-retained) and the CDC_001 case | [`notes/fusion-variant-architecture.md`](notes/fusion-variant-architecture.md) |
+| Junction vaccine target: candidate peptides, anchor triage, long-peptide design | [`notes/vaccine-target-junction.md`](notes/vaccine-target-junction.md) |
 | Design memo: dimerisation blockade, degradation, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
 | The original inhibitor survey (archival) | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
 | Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
