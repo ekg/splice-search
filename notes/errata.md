@@ -39,9 +39,20 @@ model-authentication requirement in the design memo (§9) exists partly because 
 
 **Superseded conclusion, recorded so it is not propagated:** a reconstruction of CDC_001 from
 Illumina WGS breakpoints yields an out-of-frame product (FGFR3 truncated at exon 17, no TACC3).
-That is an artefact — the junction carries a **9 nt untemplated insertion** that restores frame,
-observed in 406/464 IsoSeq FLNC reads with no microhomology. Any statement that this
+Use the observed coding boundaries including a **9 nt untemplated insertion**: the collaborator
+reports one join in 406/464 junction-spanning FLNC reads and an in-frame translated ORF with
+split junction codons. The insertion **alone** cannot change reading phase (9 is divisible by 3). Any statement that this
 rearrangement is "out of frame" or "not a classical FGFR3::TACC3 chimera" is **superseded**.
+
+## Targeting corrections (2026-11-23; includes later working notes and discussion)
+
+| # | Previous claim | Correction and effect on decisions |
+|---|---|---|
+| E9 | RGMG is absent from the germline and eliminates central tolerance; non-A2 closes the minimal-epitope route. | **Wrong.** The motif occurs in 195 records (65 gene IDs) in GENCODE v37. None of the 50 full overlapping 8–11-aa windows matches that reference exactly; this is not a TCR safety test. There are 39 windows for **9–11** aa, not 8–11; `LLPPAPRGM` is a 9-mer. Test actual alleles and natural presentation. Neither an anchor miss nor the presence of a putative long antigen selects the modality. |
+| E10 | Any HLA LOH or B2M alteration kills the immune route; general FGFR3/TACC3 expression, a phospho stain or FLNC support establishes coverage or clonality. | LOH is allele- and cell-specific; loss of functional B2M principally threatens classical class I in affected cells. RNA-expression fractions require a **junction-specific** measurement in malignant cells. Kinase activity, fusion protein, dependence and presentation are separate measurements. Short-read non-detection is not proof of absence. |
+| E11 | One preclinical CTL paper is the only osteosarcoma evidence. | [Yeung 2026, Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13239132/) reports **two** RNA-confirmed F3T3 osteosarcomas, none treated with an FGFR inhibitor. Selected cohort, no prevalence denominator or response estimate. |
+| E12 | A coiled-coil-only heterodimer must be inactive, and a kinase-dead one active; sequestration implies inhibition; extracranial location eliminates exposure issues. | Hypotheses, not established mechanisms. [Sarkar 2017](https://pubmed.ncbi.nlm.nih.gov/28855393/) gives positive evidence for *harmful* sequestration of WT TACC3. Measure assembly, fusion-associated signalling, spindle WT TACC3 and normal-cell effects. Extracranial delivery remains unproven. |
+| E13 | Cas13 is the main RNA precedent; clinical UC evidence cannot be broken out by variant. | [Parker Kerrigan 2020](https://pubmed.ncbi.nlm.nih.gov/33241214/) directly tested junction RNAi with parental protein controls. UC BLC2001 has an independently reviewed **2/18 FGFR3-fusion** response count and a **different** CDx bridging subset with investigator-reviewed V1/V3 counts. See the [decision memo](fusion-targeting-decision.md); do not pool or transfer to osteosarcoma. |
 
 ## Retracted work in this area (excluded)
 
@@ -70,6 +81,6 @@ PMID 38978962), and the deliberate `wu2021retracted` row above.
 |---|---|---|
 | Unbound brain `Kp,uu` for any FGFR inhibitor | No primary value located | CNS penetration is inference from clinical outcomes only |
 | `Kp` values in secondary reviews (e.g. infigratinib brain:plasma ≈0.68) | Review text only; original not retrieved | Excluded rather than cited second-hand |
-| BLC2001 fusion-subgroup response (4/11) | Secondary literature, not the primary NEJM paper or supplement | Labelled "[B, secondary source]" and paired with the contradicting series |
+| BLC2001 fusion-subgroup response (4/11) | Legacy secondary estimate | Superseded for decision-making by the explicitly labelled populations in E13. |
 | KHS101 target identity | KHS101 binds TACC3 at ~1 µM and destabilises it indirectly; Polson 2018 associates KHS101 activity with HSPD1/metabolism | Design memo describes the warhead as "a TACC3 ligand" without claiming exclusive target engagement |
-| Fusion variant–response relationship in patients | No stratified clinical data exist | Stated as a gap, not extrapolated from deletion mapping |
+| Fusion variant–response relationship in patients | Small descriptive V1/V3 subgroup counts exist in UC; no validated predictor for the case junction | E13; do not extrapolate response from deletion mapping or extrapolate between lineages |

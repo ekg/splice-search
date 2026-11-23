@@ -1,0 +1,13 @@
+# yang2019fusionhla
+short_cite: Yang 2019 Nat Med
+pmid: 31011208
+doi: 10.1038/s41591-019-0434-2
+pmcid: PMC6558662
+journal:  2019
+title: Immunogenic neoantigens derived from gene fusions stimulate T cell responses.
+pub_types: Research Support, Non-U.S. Gov't;research-article;Journal Article;Case Reports;Research Support, N.I.H., Extramural
+notices: Comment in:31160733
+europepmc_query: PMID:31011208
+
+## Abstract (verbatim, Europe PMC)
+Anti-tumor immunity is driven by self versus non-self discrimination. Many immunotherapeutic approaches to cancer have taken advantage of tumor neoantigens derived from somatic mutations. Here, we demonstrate that gene fusions are a source of immunogenic neoantigens that can mediate responses to immunotherapy. We identified an exceptional responder with metastatic head and neck cancer who experienced a complete response to immune checkpoint inhibitor therapy, despite a low mutational load and minimal pre-treatment immune infiltration in the tumor. Using whole-genome sequencing and RNA sequencing, we identified a novel gene fusion and demonstrated that it produces a neoantigen that can specifically elicit a host cytotoxic T cell response. In a cohort of head and neck tumors with low mutation burden, minimal immune infiltration and prevalent gene fusions, we also identified gene fusion-derived neoantigens that generate cytotoxic T cell responses. Finally, analyzing additional datasets of fusion-positive cancers, including checkpoint-inhibitor-treated tumors, we found evidence of immune surveillance resulting in negative selective pressure against gene fusion-derived neoantigens. These findings highlight an important class of tumor-specific antigens and have implications for targeting gene fusion events in cancers that would otherwise be less poised for response to immunotherapy, including cancers with low mutational load and minimal immune infiltration.

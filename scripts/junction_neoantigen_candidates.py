@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Enumerate junction-spanning peptides (potential neoepitopes) for an FGFR3-TACC3 fusion.
 
-Design rule this script enforces: a candidate must contain at least one residue from the
-*untemplated junctional insertion* (or otherwise span the junction boundary). Peptides lying
-entirely within FGFR3 or entirely within TACC3 are self-antigens and must not be carried
-forward as vaccine targets.
+For a variant with a nonempty junction segment, enumerate windows overlapping that segment.
+This does not establish that the peptide is foreign, binds an HLA allele, or is displayed.
+This tool does not handle a direct join without junctional residues.
 
 The output is an enumeration plus weak physicochemical annotation. It is NOT a binding
 prediction: real work needs NetMHCpan/MixMHCpred/BigMHC, then an experimental binding assay.
@@ -62,10 +61,14 @@ def spec_to_seq(spec):
     """'file.fa:1-798' or 'file.fa:583-838' -> subsequence."""
     path, _, rng = spec.partition(":")
     seqs = read_fasta(path)
-    seq = next(iter(seqs.values())) if len(seqs) == 1 else seqs[sorted(seqs)[0]]
+    if len(seqs) != 1:
+        raise SystemExit(f"Expected one parent sequence in {path}")
+    seq = next(iter(seqs.values()))
     if not rng:
         return seq
     a, _, b = rng.partition("-")
+    if not (a.isdigit() and b.isdigit() and 1 <= int(a) <= int(b) <= len(seq)):
+        raise SystemExit(f"Invalid 1-based inclusive interval: {spec}")
     return seq[int(a) - 1:int(b)]
 
 
@@ -84,13 +87,26 @@ def main():
     ap.add_argument("--reconstruct", nargs=2, metavar=("FIVE", "THREE"),
                     help="e.g. fgfr3.fa:1-798 tacc3.fa:583-838")
     ap.add_argument("--insertion", required=True, help="junction insertion residues, e.g. RGMG")
-    ap.add_argument("--lengths", default="9,10,11")
+    ap.add_argument("--lengths", default="8,9,10,11")
     ap.add_argument("--alleles", default="")
     ap.add_argument("--out", default="candidates")
     a = ap.parse_args()
 
+    a.insertion = a.insertion.strip().upper()
+    if not a.insertion or not set(a.insertion) <= KD.keys():
+        ap.error("need a nonempty junction amino-acid sequence")
+    if bool(a.fasta) == bool(a.reconstruct):
+        ap.error("choose exactly one of --fasta or --reconstruct")
+    try:
+        lengths = sorted(set(map(int, a.lengths.split(","))))
+    except ValueError:
+        ap.error("--lengths must be comma-separated integers")
+    if min(lengths) < 2:
+        ap.error("lengths must be at least 2 for the P2 annotation")
     if a.fasta:
         recs = read_fasta(a.fasta)
+        if (not a.record and len(recs) != 1) or (a.record and a.record not in recs):
+            ap.error("supply a unique --record present in the ORF FASTA")
         seq = recs[a.record] if a.record else next(iter(recs.values()))
         prov = f"{a.fasta}:{a.record or '(first record)'}"
     elif a.reconstruct:
@@ -113,8 +129,9 @@ def main():
         if k not in ANCHORS:
             print(f"warning: no anchor heuristic for {k}; skipping its triage", file=sys.stderr)
 
+    alleles = list(dict.fromkeys(k for k in alleles if k in ANCHORS))
     rows = []
-    for L in [int(x) for x in a.lengths.split(",")]:
+    for L in lengths:
         for s in range(max(1, start0 + 1 - L + 1), start0 + len(ins) + 1):
             e = s + L - 1
             if e > len(seq):
@@ -163,12 +180,12 @@ def main():
         p2ok, pok = ANCHORS[k]
         n_weak = sum(1 for r in rows if r["p2"] in p2ok and r["p_last"] in pok)
         n_part = sum(1 for r in rows if (r["p2"] in p2ok) ^ (r["p_last"] in pok))
-        print(f"\n{k}: full anchor heuristic {n_weak}/{len(rows)}, partial {n_part}/{len(rows)}"
-              f"  -> {'worth testing' if n_weak else 'no strong-motif candidate; expect to rely on long peptides / class II'}")
+        print(f"\n{k}: two-anchor matches {n_weak}/{len(rows)}, one-anchor matches {n_part}/{len(rows)}."
+              " Descriptive only: neither a match nor a miss decides binding or modality.")
 
-    print("\nNext: (1) BLAST each peptide against the human proteome; (2) NetMHCpan/MixMHCpred/BigMHC;")
-    print("(3) experimental binding (T2 stabilisation for A*02:01, competitive binding otherwise);")
-    print("(4) ELISPOT on donor/patient PBMCs. Prediction is not evidence.")
+    print("\nAfter sequence verification: check self matches; test all actual retained alleles, not just A2.")
+    print("Binding or peptide-pulsed responses do not establish natural presentation.")
+    print("Test unpulsed fusion-positive targets, junction loss, HLA restriction and normal-cell sparing.")
     print(f"\nwrote {a.out}.tsv and {a.out}.fasta")
 
 

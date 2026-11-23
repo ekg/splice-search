@@ -22,12 +22,13 @@ scripts below). No network access is needed to read it.
 
 | Want | Open |
 |---|---|
+| **Which approach to test first**: junction RNAi versus kinase inhibition, spindle rescue, osteosarcoma evidence and reference-peptide audit (2026-11-23) | [`notes/fusion-targeting-decision.md`](notes/fusion-targeting-decision.md) |
 | The research goal, hypotheses and next experiments | [`VISION.md`](VISION.md) |
 | Sources and model/selectivity qualifications for the vision | [`notes/vision_evidence.md`](notes/vision_evidence.md) |
 | 90-day plan: what to do next, with kill criteria decided in advance | [`notes/roadmap-next-steps.md`](notes/roadmap-next-steps.md) |
 | Fusion variant architecture (canonical vs tail-retained) and the CDC_001 case | [`notes/fusion-variant-architecture.md`](notes/fusion-variant-architecture.md) |
-| Junction vaccine target: candidate peptides, anchor triage, long-peptide design | [`notes/vaccine-target-junction.md`](notes/vaccine-target-junction.md) |
-| HLA typing and presentation competence (gates all epitope work) | [`notes/hla-and-presentation-competence.md`](notes/hla-and-presentation-competence.md) |
+| Candidate junction antigen: sequence, self matches and the natural-presentation test | [`notes/vaccine-target-junction.md`](notes/vaccine-target-junction.md) |
+| HLA typing and presentation competence for the immune branch | [`notes/hla-and-presentation-competence.md`](notes/hla-and-presentation-competence.md) |
 | Design memo: dimerisation blockade, degradation, dominant-negative constructs | [`notes/design-memo-fusion-directed-inhibition.md`](notes/design-memo-fusion-directed-inhibition.md) |
 | The original inhibitor survey (archival) | [`reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md`](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) |
 | Known citation errors (3 DOIs) and retraction check | [`notes/errata.md`](notes/errata.md) |
@@ -42,9 +43,7 @@ scripts below). No network access is needed to read it.
 
 - Shortlist: **erdafitinib, pemigatinib, futibatinib, vepugratinib, fexagratinib**;
   alternatives: **dabogratinib**, **TACC3-directed degraders**, **FGFRi + SRC/ERBB3**.
-- F3T3-specific clinical benefit is real but small: dedicated GBM trials read out at
-  ORR 8% (pemigatinib n=74; fexagratinib n=12) and ~10% IRC (erdafitinib n=30 HGG).
-  The frequently quoted 23% CNS ORR is 3 responders in 13 patients.
+- In the **all-F3T3** recurrent high-grade glioma TARGET cohort, 1/12 patients responded to fexagratinib. The pemigatinib (n=74 GBM), erdafitinib (n=30 HGG) and 3/13 CNS response figures in the archived report concern **FGFR-altered cohorts**, not F3T3-only denominators.
 - Unbound plasma concentrations of the approved pan-FGFR inhibitors sit within roughly
   4–10× of F3T3 cellular GI50 — a narrow margin that AAG binding variability can erase.
 - No unbound brain `Kp,uu` exists for any of these drugs. Every CNS claim in the

@@ -18,6 +18,7 @@ log:
 	python3 scripts/make_search_log.py
 
 check:
+	python3 -m unittest discover -s tests
 	python3 scripts/verify.py
 	python3 scripts/unbound_exposure.py
 

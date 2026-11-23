@@ -18,7 +18,7 @@
   "junction_insertion": "9 nt untemplated; no microhomology either side",
   "frame": "in-frame, single terminal stop",
   "long_read_support": "464 FLNC reads span the junction; 406 agree on the same junction",
-  "superseded_claim": "ORF reconstructed from Illumina WGS breakpoints appears out of frame (FGFR3 truncated at exon 17) - artefact of dropping the untemplated insertion"
+  "superseded_claim": "ORF reconstructed from Illumina WGS breakpoints appears out of frame (FGFR3 truncated at exon 17) - superseded by translation across the observed coding boundaries; omission of 9 nt alone cannot shift phase"
  },
  "structural_reference": {
   "uniprot_fgfr3": {

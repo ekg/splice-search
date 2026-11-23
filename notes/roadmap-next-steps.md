@@ -5,19 +5,13 @@
 [`design-memo-fusion-directed-inhibition.md`](design-memo-fusion-directed-inhibition.md)
 (mechanism of one route). Nothing here has been performed in this repository.
 
-Motivating case: an osteosarcoma with a strongly expressed, in-frame FGFR3–TACC3 fusion on
-RNA sequencing. Treated here as a **clean dependence test** (extracranial, so exposure
-confounds are absent) — not as the definition of the platform.
+Motivating case: a relapsed osteosarcoma with an RNA-supported, in-frame FGFR3–TACC3 fusion. Neither cellular coverage nor patient-tumour dependence is established. Extracranial disease does not eliminate exposure confounds. **Amended 2026-11-23:** the [decision memo](fusion-targeting-decision.md) sets the current order: selective RNA depletion versus kinase blockade first, immune presentation in parallel.
 
 ---
 
 ## The gating decision
 
-**Is this tumour's fusion kinase-active or mitotic?**
-
-Everything downstream depends on it: drug choice, whether an FGFR inhibitor is rational at
-all, and whether a chemistry programme has a plausible readout. It is also cheap to answer.
-**Do not start chemistry before it is answered.**
+**Is the expressed fusion required for growth, and does its removal do anything that kinase blockade does not?** Kinase and spindle effects can coexist. Neither a phospho stain nor a response in an engineered line establishes dependence in the case.
 
 ---
 
@@ -25,11 +19,11 @@ all, and whether a chemistry programme has a plausible readout. It is also cheap
 
 | # | Action | Cost / effort | What it settles |
 |---|---|---|---|
-| 1 | **pFGFR3 (Y647/Y648) + pFRS2 + pERK1/2 immunohistochemistry on the existing diagnostic block** | one slide, days, no new tissue | Kinase-active vs not; also whether fusion *protein* is expressed, not just transcript. **pERK alone is not sufficient** — see the readout note below |
+| 1 | **Ask which relapse material is fusion-supported and fit for a junction-specific RNA or protein assay**; pFGFR3/pFRS2/pERK can be companion stains | pathology review first | Maps the target and its signalling context. The phospho stains cannot distinguish the fusion from normal receptors or establish dependence. |
 | 2 | **Authenticate every model line** by junction RT-PCR + Sanger against local stocks | days | RT4 and RT112 are F3T3; **SW780 is FGFR3–BAIAP2L1 and is excluded** (errata E5); confirm any GBM GSC (GIC-1123-type) on receipt |
 | 3 | **Order reagents**: erdafitinib, futibatinib, KHS101, FGFR3 N-terminal antibody, pERK/pFRS2 antibodies, NanoBiT vectors, doxycycline-inducible lentiviral system | 1–3 weeks lead time | Removes the reagent bottleneck from the critical path |
 
-Rationale for (1): RNA expression establishes that the transcript exists and is abundant.
+Rationale for (1): long reads establish transcript architecture in the material assayed, not uniform expression or protein abundance.
 It does not establish dependence, and it does not tell you *which function* of the fusion the
 tumour is using.
 
@@ -61,7 +55,9 @@ Two experiments, run in parallel, in the patient's own cells where culture is fe
 - Counter-screen: wild-type TACC3 homodimerisation and mitotic integrity in a non-fusion
   line. This is where most CC-directed programmes die; find out cheaply.
 
-### Kill criteria — decided in advance
+### Original decision table (superseded 2026-11-23; retained as prediction history)
+
+**Not actionable.** The original µM criterion cannot be applied to an expressed bait. Negative pERK or any one phospho readout does not prove kinase independence; a positive dish experiment does not justify a clinical attempt. A negative experiment without adequate target engagement is uninterpretable. See the replacement [lab decision criteria](fusion-targeting-decision.md#the-experiment-to-give-the-cellular-testing-lab).
 
 | Result | Interpretation | Decision |
 |---|---|---|
@@ -78,13 +74,13 @@ rewrite history, if a threshold proves wrong in practice.
 
 ## Weeks 6–16 — branch, then commit to one chemistry aim
 
-Only if the poison works, and only one:
+Historical proposals below, now conditional on verified engagement, parent sparing and additional value over the RNA/kinase benchmarks; no compound here is known to be resistance-proof.
 
 | Aim | Case for | Case against |
 |---|---|---|
-| **Bivalent avidity degrader** (FGFR3-kinase-domain head + TACC3-coil head) — *flagship* | Only architecture delivering **molecular fusion selectivity** (VISION claim 3) rather than isoform selectivity; resistance-proof to ATP-site mutations; clearly novel | Needs a med-chemistry collaborator and a binding-head discovery step |
+| **Bivalent avidity degrader** (FGFR3-kinase-domain head + TACC3-coil head) — *flagship* | Could gain selectivity from recognition in cis; neither selectivity nor resistance profile is established | Needs a med-chemistry collaborator and a binding-head discovery step |
 | Plain TACC3 PROTAC — *fast follower* | Precedent exists (SNIPER(TACC3)-11; KHS-C4 abstracts) | Crowded; competes on chemistry without a differentiation story; does not spare wild-type TACC3 |
-| Junction neoantigen — *orthogonal* | Osteosarcoma is arguably the best substrate (low TMB, clonal junction); CTL precedent in this exact tumour type (Zhan 2024) | Not a dimerisation strategy; competitive (SITC 2025 neopeptide screen exists); a collaboration, not a programme |
+| Junction neoantigen — *orthogonal* | Preclinical CTL work in osteosarcoma (Zhan 2024); case coverage, HLA and natural presentation unknown. Can be tested independently of growth dependence | Not a dimerisation strategy; competitive (SITC 2025 neopeptide screen exists); a collaboration, not a programme |
 
 ---
 
@@ -104,9 +100,7 @@ Only if the poison works, and only one:
 1. Order and run the pERK / pFGFR3 / pFRS2 stains on the block.
 2. Clone the CC-only poison into an inducible vector; authenticate RT112/RT4 alongside.
 3. Complete the prediction record in Appendix A — before the pERK result exists.
-4. **Resolve the expressed ORF from long reads, not from genomic breakpoints.** A reconstruction
-   from WGS breakpoints can put the product out of frame by dropping an untemplated junctional
-   insertion; the CDC_001 case is exactly this, and the long-read answer is the correct one.
+4. **Resolve the expressed ORF from long reads, not from genomic breakpoints.** Coding boundaries and inserted bases must be translated together. Dropping 9 nt alone does not shift phase.
    Confirm frame from FLNC/IsoSeq reads, and record the insertion and its support.
 
 ---
@@ -119,7 +113,7 @@ Fill this in and commit it. The value is in having the prediction on file before
 Case: osteosarcoma, FGFR3-TACC3 (de-identified)
 
 Known at time of prediction
-- Fusion detected: RNA-seq, in-frame, highly expressed
+- Fusion detected: in-frame by collaborator-reported long-read ORF; cellular coverage and protein unknown
 - Breakpoint: FGFR3 exon __ / TACC3 exon __
 - Co-alterations: TP53 __ RB1 __ MYC __ CDK4 __ other __
 - Specimen available: FFPE block __ frozen __ viable cells __

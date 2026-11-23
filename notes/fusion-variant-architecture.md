@@ -36,9 +36,9 @@ render as a tyrosine "of interest," which is a hypothesis, not an annotation.
 ## 2. Why the genomic reconstruction disagreed — and which answer wins
 
 Reconstructing the ORF from Illumina WGS breakpoints produces an **out-of-frame** product
-(FGFR3 truncated at exon 17, no TACC3 added). That is an artefact of the method: a 9 nt
-untemplated insertion at the junction is invisible to breakpoint-block reconstruction, and
-dropping it shifts the frame. The long-read data contain the insertion and restore frame.
+(FGFR3 truncated at exon 17, no TACC3 added). That is an artefact of the method: the observed nucleotide boundaries and intervening bases must be translated together.
+The insertion is 9 nt; adding or dropping a multiple of three cannot by itself shift reading
+phase. The breakpoint-only inference does not supersede the observed ORF.
 
 **The long-read answer wins**, for three reasons: the insertion is directly observed rather than
 inferred; there is no microhomology to make the boundary ambiguous; and 406/464 reads agree on a
@@ -59,7 +59,7 @@ never be cited as evidence that this rearrangement is out of frame. Recorded in
 | Extra TACC3 583–647 | N-terminal to the minimal region (exon 11 = codon 648; exons 11–12 dispensable per Wang 2023), so predicted **dispensable for transformation** but potentially affecting stability/maturation | Hypothesis — test by comparing protein levels, not just phenotype |
 | Disordered FGFR3 tail 765–798 retained | Changes the docking/regulation surface relative to canonical; may alter signalling balance and turnover | **Unknown direction.** This is the single most interesting question the comparator panel answers |
 | Kinase domain intact, activation-loop Y647/Y648 present | Kinase-competent; autophosphorylation expected | High confidence structurally; **not yet demonstrated in this tumour** |
-| Junction peptide RGMG | Unique 4-residue neoepitope | Real but small: adequate for HLA presentation, **too small for an antibody footprint** → argues for avidity-based binder design, not a junction antibody |
+| Junction segment RGMG | Novel arrangement with flanking FGFR3/TACC3 | RGMG itself occurs in normal proteins. A flanked segment might bind an intracellular recogniser or yield a presented peptide; neither follows from sequence length. See [reference audit](fusion-targeting-decision.md). |
 
 **What it does not settle:** whether the fusion is expressed as protein in this tumour, whether
 it is clonal, and whether the tumour depends on it. Domain retention says what the protein
@@ -75,7 +75,7 @@ The case repository builds four ORFs — this is the right design and our progra
 |---|---|
 | `observed` | 1–798 + RGMG + TACC3 583–838 |
 | `tail_truncated_matched` | same TACC3 segment (583–838), FGFR3 truncated at exon 17 → **isolates the disordered tail** while holding the partner constant |
-| `common_patient_junction` | exon 17 → TACC3 exon 11 (codon 648) → the literature junction |
+| `common_patient_junction` | FGFR3 ends at 758 in the script; TACC3 starts at 648. Not the 1–760/648–838 literature reference above |
 | `wildtype_5prime` | unrearranged FGFR3 → baseline |
 
 **Missing members we would add before drawing mechanistic conclusions:** kinase-dead
@@ -102,11 +102,11 @@ separated from expression-level or transfection artefacts.
 
 ## 6. Open questions this exposes
 
-1. **Clonality.** The case's short-read analysis finds the fusion absent at diagnosis and
-   detected only at relapse. If IsoSeq covers more than one timepoint, per-sample FLNC counts
-   decide whether this is acquired or merely below short-read detection. Copy-number-adjusted
+1. **Clonality.** The case's short-read analysis did not detect the fusion at diagnosis and
+   found stronger evidence at relapse. Per-sample FLNC counts and assay sensitivity can
+   constrain, not necessarily resolve, timing and cellular prevalence. Copy-number-adjusted
    cancer-cell fraction at WGD ploidy is the cheap companion measurement.
-2. **Wiring.** The case's bulk ERK signatures do not track the fusion (T1, fusion-negative, had
+2. **Wiring.** The case's bulk ERK signatures do not track the fusion (T1, without short-read detection, had
    the highest output; T3, strongest fusion, the lowest on Hallmark KRAS-UP), and the case
    notebook correctly calls these descriptive. If true, it argues against MAPK being the fusion's
    main output here — which makes the tail-retained architecture more interesting, not less.

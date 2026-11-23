@@ -1,0 +1,13 @@
+# sarkar2017
+short_cite: Sarkar 2017 Open Biol
+pmid: 28855393
+doi: 10.1098/rsob.170080
+pmcid: PMC5577446
+journal:  2017
+title: FGFR3-TACC3 cancer gene fusions cause mitotic defects by removal of endogenous TACC3 from the mitotic spindle.
+pub_types: Research Support, Non-U.S. Gov't;research-article;Journal Article
+notices: 
+europepmc_query: PMID:28855393
+
+## Abstract (verbatim, Europe PMC)
+Fibroblast growth factor receptor 3-transforming acidic coiled-coil containing protein 3 (FGFR3-TACC3; FT3) is a gene fusion resulting from rearrangement of chromosome 4 that has been identified in many cancers including those of the urinary bladder. Altered FGFR3 signalling in FT3-positive cells is thought to contribute to cancer progression. However, potential changes in TACC3 function in these cells have not been explored. TACC3 is a mitotic spindle protein required for accurate chromosome segregation. Errors in segregation lead to aneuploidy, which can contribute to cancer progression. Here we show that FT3-positive bladder cancer cells have lower levels of endogenous TACC3 on the mitotic spindle, and that this is sufficient to cause mitotic defects. FT3 is not localized to the mitotic spindle, and by virtue of its TACC domain, recruits endogenous TACC3 away from the spindle. Knockdown of the fusion gene or low-level overexpression of TACC3 partially rescues the chromosome segregation defects in FT3-positive bladder cancer cells. This function of FT3 is specific to TACC3 as inhibition of FGFR3 signalling does not rescue the TACC3 level on the spindle in these cancer cells. Models of FT3-mediated carcinogenesis should, therefore, include altered mitotic functions of TACC3 as well as altered FGFR3 signalling.

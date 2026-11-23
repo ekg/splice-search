@@ -1,7 +1,7 @@
 # Design memo — fusion-directed inhibition of FGFR3–TACC3
 
 **Date:** 2026-11-11. **Status:** design analysis, not a protocol. **Motivating case:** an
-osteosarcoma with a strongly expressed, in-frame FGFR3–TACC3 fusion on RNA sequencing.
+relapsed osteosarcoma with an RNA-supported, in-frame FGFR3–TACC3 fusion. **Updated 2026-11-23:** use the [decision memo](fusion-targeting-decision.md) for priorities and decision criteria.
 
 **Scope:** how to attack the fusion protein itself — dimerisation, degradation, and
 dominant-negative constructs — rather than the ATP site. Companion to
@@ -21,8 +21,7 @@ which are not interchangeable:
 3. **Molecular fusion selectivity** — engages or removes F3T3 while sparing *both* unfused parents;
 4. **Selective tumour dependence** — preferentially impairs fusion-dependent cells.
 
-Most of what follows is an argument about (2) and (3). (4) is the only claim that
-predicts clinical benefit, and none of the designs below has evidence for it.
+Most of what follows concerns molecular recognition and dependence. Neither suffices to predict clinical benefit; distribution and a safety window matter too.
 
 ---
 
@@ -37,11 +36,7 @@ predicts clinical benefit, and none of the designs below has evidence for it.
    inhibitor T-5224 reached phase II and was discontinued). A **bivalent/avidity** design
    is the only architecture I would take into chemistry, because it gets selectivity from
    geometry rather than from the shared interface.
-3. **The dominant-negative idea is right but inverted in its usual form.** In a
-   two-stranded dimer, *a disabled kinase leaves the dimer active* (the partner
-   trans-phosphorylates it), whereas *a partner with no kinase leaves the dimer dead*.
-   The correct reagent is therefore the **coiled coil without the kinase**, not the kinase
-   without its activity.
+3. **Use CC-only as a mechanistic probe.** Neither binding nor kinase-domain counting establishes dominant-negative activity. A bait could inhibit or stabilise the fusion, or harm the normal spindle.
 
 ---
 
@@ -51,8 +46,8 @@ predicts clinical benefit, and none of the designs below has evidence for it.
 |---|---|---|---|
 | **TACC3 coiled coil** (≥5 heptads of exon 13 + exons 14–16) | Forces the two FGFR3 kinase domains into proximity; constitutive, ligand-independent | **Yes — identical WT sequence** | Poor: shallow, extended α-helical PPI, no cavity |
 | **FGFR3 kinase-domain asymmetric dimer** | Required for trans-autophosphorylation | Yes (WT FGFR3) | Real allosteric site class; no F3T3-specific compounds exist |
-| **FGFR3 ectodomain dimer** | Ligand-driven; irrelevant to a ligand-independent fusion | Yes | Antibody-accessible, but blocking it cannot stop CC-driven assembly |
-| **The junction** | Only genuinely fusion-unique surface — **but its sequence is variant-specific** | **No** | Intracellular/linear → peptide–MHC or intracellular binder; too short (e.g. 4 residues) for an antibody footprint |
+| **FGFR3 ectodomain** | Retained in these variants | Yes | Antibody-accessible if at the surface; RT112 ectodomain-antibody activity is reported, not proof of CC disruption (Yang 2024, PMID 39082679) |
+| **The junction** | Only genuinely fusion-unique surface — **but its sequence is variant-specific** | **No** | Intracellular; consider peptide–HLA or a binder to the junction **with its flanks**. Accessibility must be measured |
 
 **Established:** the coiled-coil region (exons 13–16, minimum 5 heptads of exon 13) is
 required for transformation, and disulfide-bond formation is required for stability
@@ -87,7 +82,7 @@ RT4/RT112 incorrectly — see `notes/errata.md`, E5.
 |---|---|---|
 | Small molecule, orthosteric on the coiled coil | **Low** | Coiled coils lack defined pockets; numerous attempts have had limited success and the bZIP inhibitor T-5224 was discontinued after phase II (Arora & Mason, *InsiliCoil* review, PMC12930490, 2025) |
 | Peptide / peptidomimetic (incl. stapled) | **Plausible** | De novo coiled-coil peptides are an established PPI-disruption scaffold class (Fletcher et al., *Chem Sci* 2018; DOI 10.1039/C8SC02643B); the minimal unit (5 heptads + exons 14–16) is peptide-sized |
-| Bivalent / avidity (kinase-domain head + CC head) | **Best available design** | Selectivity requires both elements in one polypeptide — true only for the fusion |
+| Bivalent / avidity (kinase-domain head + CC head) | **Untested design** | Test whether linking both elements in one polypeptide creates preference over separate co-expressed parents |
 | Degradation (SNIPER/PROTAC) | **Exists preclinically** | See §7 |
 | Genetic (dominant-negative construct) | **Exists as a tool; delivery-limited** | See §5–6 |
 
@@ -105,12 +100,10 @@ is therefore a mitotic poison with a fusion-shaped target. Two routes to selecti
 
 1. **Avidity / bivalent design.** One head on the FGFR3 kinase domain, one on the TACC3
    coiled coil. WT TACC3 homodimers present only the second; WT FGFR3 presents only the
-   first; only the fusion presents both at fixed intramolecular geometry. Selectivity comes
-   from geometry, so a relatively promiscuous CC-binding head becomes usable.
+   first; only the fusion presents both at fixed intramolecular geometry. Whether this produces selective engagement is unknown: compare each arm alone and both WT parents co-expressed in trans.
 2. **Junction-directed.** Peptides spanning the fusion junction are being mined as HLA
    ligands (36 peptides screened against HLA-A\*01:01; SITC 2025 abstract 939,
-   DOI 10.1136/jitc-2025-SITC2025.0939) and iPSC-derived CTLs raised against the junction
-   kill F3T3-expressing osteosarcoma cells in vitro and in vivo (Zhan et al.,
+   DOI 10.1136/jitc-2025-SITC2025.0939) and iPSC-derived CTL activity was reported in osteosarcoma models, without establishing the CDC_001 peptide–HLA pair (Zhan et al.,
    *Int Immunopharmacol* 2024; PMID 39306889). Neither is a dimerisation strategy, but the
    junction is the only truly fusion-unique target.
 
@@ -123,7 +116,7 @@ therapy, and therefore out of scope for a drug.
 
 ## 4. Why dimerisation blockade is still worth pursuing
 
-An agent acting upstream of the kinase is **immune to ATP-site resistance**, which is the
+An agent with no ATP-site interaction could retain activity against some forms of ATP-site resistance. This is one
 documented failure mode of the current drug class: gatekeeper (V555M), molecular-brake
 (N540K), V553L/M and E587Q mutations accounted for a third of acquired resistance in
 FGFR-driven urothelial cancer (Facchinetti et al., *Cancer Discov* 2023;
@@ -133,8 +126,7 @@ It also has a second, under-appreciated property: the TACC3 moiety carries mitot
 functions independent of kinase output, and in some cellular contexts F3T3 localises to
 spindle microtubules and drives mitotic errors **without** canonical MAPK/PI3K activation
 (Singh et al., *Science* 2012, DOI 10.1126/science.1220834; discussed in Brown et al.,
-*Oncogene* 2023, DOI 10.1038/s41388-023-02705-7). A CC-directed agent would hit that
-function; an ATP-site inhibitor would not.
+*Oncogene* 2023, DOI 10.1038/s41388-023-02705-7). Fusion depletion partly corrected a spindle defect that kinase inhibition did not correct in RT112 (Sarkar 2017, PMID 28855393). A CC-directed agent could correct **or aggravate** it.
 
 ---
 
@@ -143,32 +135,22 @@ function; an ATP-site inhibitor would not.
 **Claim under test:** co-express a second, disabled version of the fusion so that it
 hetero-dimerises with the oncogenic protein and shuts it down.
 
-**Established mechanics:** a two-stranded parallel coiled coil means **one kinase per
-dimer**, and RTK activation requires trans-autophosphorylation between the two kinase
-domains. Therefore:
-
-- fusion + **chain with no kinase** → no trans partner → **inactive**;
-- fusion + **kinase-dead fusion** → the active partner phosphorylates the dead one in
-  trans → **still active**. If the dead chain's activation-loop and docking tyrosines are
-  intact it becomes a phosphorylated scaffold that may recruit signalling proteins —
-  neutral or even weakly agonistic.
+**Toy model, not established mechanics.** Two full fusion chains carry two kinase domains. A CC-only partner would leave one kinase domain; a kinase-dead fusion would leave one catalytically competent domain among two domains. This accounting predicts neither activation state nor downstream signalling. A phosphorylated inactive chain could still scaffold signalling.
 
 Stoichiometry for the CC-only design, assuming random pairing, two-stranded dimers and
-excess poison chain *p* (fraction of fusion chains trapped in dead heterodimers = p/(1+p)):
+equal affinities, ignoring WT competition (heteropair fraction among fusion chains = p/(1+p), p = bait:fusion ratio):
 
-| poison : fusion | fusion chains in dead heterodimers |
+| bait : fusion | fusion chains in heteropairs (activity unknown) |
 |---|---|
 | 1 : 1 | 50% |
 | 3 : 1 | 75% |
 | 10 : 1 | 91% |
 
-With the kinase-dead design, 100% of heterodimers retain one active kinase at **any**
-ratio. That asymmetry is the whole argument.
+These numbers describe idealised occupancy, not signal inhibition.
 
 **Assumptions to state plainly [H]:** random pairing; strictly two-stranded dimers; no
 higher-order assembly. If the fusion forms higher-order oligomers — plausible given TACC3
-self-association and the disulfide-dependent species reported by Wang 2023 — the poison
-effect becomes super-stoichiometric and the table above is conservative.
+self-association and the disulfide-dependent species reported by Wang 2023 — even the direction of error in the table is unknown.
 
 **Caveat:** kinase-dead RTKs *can* act dominant-negatively in other systems (the
 EGFR K721R precedent), but that efficacy depends on the dead chain being a poor substrate
@@ -184,7 +166,7 @@ must be measured rather than assumed.
 | Design | Construct | Mechanism | Selectivity vs WT TACC3 |
 |---|---|---|---|
 | **A. CC-only poison** | TACC3 exons 13–16, no kinase | Occupies one CC strand, leaving the fusion with a single kinase domain | **Poor** — pairs equally with WT TACC3; expect mitotic toxicity |
-| **B. Bivalent poison fusion** | CC strand + low-affinity FGFR3-kinase-domain binder | Productive assembly requires both elements → only the fusion is engaged | **Good** |
+| **B. Bivalent poison fusion** | CC strand + low-affinity FGFR3-kinase-domain binder | Test whether both elements are engaged in cis rather than in trans | **Unmeasured** |
 | **C. bioPROTAC / "ubiquitin body"** | anti-FGFR3 or anti-TACC3 binder + E3 ligase (SPOP/CRBN) | Removes the protein instead of poisoning assembly | Binder-dependent |
 | D. kinase-dead F3T3 | FGFR3(K508M)-TACC3 ± Y→F | See §5 | Not selective |
 | E. mislocalisation | CC + NLS/ER-retention signal | Drags the fusion out of the membrane compartment it requires (Nelson 2018) | Poor (shares CC) but simple to build |
@@ -201,9 +183,7 @@ than competing for an interface, and it is trivial to clone.
   while sparing wild-type **FGFR3** (Shibata et al., *Bioorg Med Chem Lett* 2022;
   DOI 10.1016/j.bmcl.2022.128584); PROTAC KHS-C4-class compounds degrade at low nanomolar
   with fusion-selective killing (AACR abstract B120, 2025;
-  DOI 10.1158/1535-7163.TARG-25-B120). **Read the selectivity claim carefully:** the warhead
-  is a TACC3 ligand (KHS101, which itself destabilises TACC3 at ~1 µM; Guo et al.,
-  PMC3600089) — so "sparing wild-type FGFR3" does **not** mean "sparing wild-type TACC3".
+  DOI 10.1158/1535-7163.TARG-25-B120). **Read the selectivity claim carefully:** the SNIPER uses a TACC3 ligand (KHS108); KHS101 is related but not the ligand named for compound 5a by Shibata — so "sparing wild-type FGFR3" does **not** mean "sparing wild-type TACC3".
 - **Antibody–drug conjugate.** AMB302/GR1017 binds the retained FGFR3 ectodomain and
   delivers a topoisomerase-I payload: regression in F3T3 bladder models and survival benefit
   in orthotopic F3T3 GBM PDX (AACR abstract 2634, 2023; DOI 10.1158/1538-7445.AM2023-2634).
@@ -217,7 +197,7 @@ than competing for an interface, and it is trivial to clone.
   (Li et al., *Mol Ther* 2022; DOI 10.1016/j.ymthe.2022.02.009). Blocking the *interface*
   rather than the HSP90 ATP pocket would be more selective than ganetespib-class drugs, but
   no such clinical molecule exists.
-- **Genetic ablation as the benchmark.** CRISPR-Cas13a against the fusion transcript is
+- **Selective RNA depletion as the benchmark.** Parker Kerrigan et al. (PMID 33241214) demonstrated parent-sparing junction RNAi in cells; use this as the causal control. Separately, CRISPR-Cas13a against the fusion transcript is
   reported to suppress bladder cancer growth in vitro and in vivo (Wang et al. 2024;
   PMID 39717713) — the phenotype any new modality must match. Two cautions: this is
   abstract-level evidence whose junction specificity and collateral-RNA effects were not
@@ -269,28 +249,21 @@ to wild-type TACC3?
 
 | Result | Interpretation | Action |
 |---|---|---|
-| pERK falls and cells die | Dimerisation-dependent and kinase-dependent | FGFR inhibitors rational; dimerisation strategy has real mechanism |
-| Cells die but pERK unchanged | Fusion acting through the mitotic/TACC3 axis | FGFR inhibitors will fail; pursue TACC3/taxane axis |
-| Neither | Fusion is not the driver in this tumour, whatever the RNA shows | Stop |
+| Assembly and fusion-associated signalling fall, then cells die | Candidate on-target mechanism | Require rescue and parent controls |
+| Cells die but pERK unchanged | Non-MAPK signalling, spindle dysfunction or toxicity are possible | Measure proximal phospho-signals and WT spindle TACC3 |
+| No effect | Inadequate engagement or no dependence in this model | Check engagement before stopping |
 | Everything dies, including WT-TACC3 controls | Intrinsically toxic; no therapeutic window | Abandon the CC-directed chemistry |
 
-**Go/no-go for chemistry:** poison effective below ~10 µM with ≥5-fold window versus
-wild-type TACC3. Below that, the honest conclusion is that "dimerisation blocker" is a
-biology experiment, not a drug.
+**Go/no-go for chemistry:** require reproducible suppression with normal-parent functional sparing. Expressed bait is measured by intracellular abundance relative to the fusion; a nominal extracellular µM cutoff does not apply.
 
 ---
 
 ## 10. What this means for the osteosarcoma case
 
-- **A clear, highly expressed in-frame fusion settles expression and clonality** but not
-  dependence. The cheap discriminator remains **pERK/pFGFR3 immunohistochemistry on the
-  existing block**: high pERK → kinase-dependent → FGFR inhibitor rational; low pERK with
-  high fusion transcript → the mitotic axis is more likely, and the FGFR-inhibitor reflex is
-  wrong for mechanistic reasons that no dose escalation fixes.
+- **Bulk fusion RNA does not establish clonality, protein or dependence.** Seek junction-specific coverage in relapse material. Phospho stains are not fusion-specific; selective perturbation with rescue is more informative than a high or low baseline pERK.
 - **Precedent for FGFR dependence in osteosarcoma exists but via a different alteration:**
   FGFR1 amplification as a BGJ398 sensitivity biomarker (Guagnano et al., *Cancer Discov*
-  2012; DOI 10.1158/2159-8290.CD-12-0210). F3T3 in osteosarcoma is documented only as a
-  single preclinical immunology paper (Zhan 2024) with no prevalence estimate; in paediatric
+  2012; DOI 10.1158/2159-8290.CD-12-0210). Yeung 2026 (PMID 42185943, Table 3) reports two RNA-confirmed F3T3 osteosarcomas, neither treated with an FGFR inhibitor. Zhan 2024 is preclinical immunology, not a prevalence or drug-response estimate; in paediatric
   sequencing cohorts, FGFR3::TACC3 accounted for 3 of 41 FGFR-altered tumours among 1,395
   cases (Lazo de la Vega et al., *JCO PO* 2022; PMID 36446043).
 - **Clinical reality if a drug is pursued:** NCI-COG Pediatric MATCH arm B (NCT03210714,
@@ -301,9 +274,7 @@ biology experiment, not a drug.
   **epiphysiolysis and limb fracture** (Carranza et al., *JCO PO* 2026;
   DOI 10.1200/PO-25-01094) — material in a patient who may be skeletally immature or have
   had limb-salvage surgery.
-- **Best research fit:** osteosarcoma's low tumour mutational burden plus a clonal junction
-  makes the **neoantigen/CTL** route (Zhan 2024; SITC 2025) at least as attractive as the
-  kinase route, and it is the only approach that is unambiguously fusion-specific.
+- **Parallel research question:** is the junction naturally presented on tumour HLA? Neither clonality nor recognition is established. The best evidenced parent-sparing approach in cells is junction RNAi at another breakpoint.
 
 ---
 
@@ -320,7 +291,7 @@ biology experiment, not a drug.
 | Kinase-dead F3T3 is dominant-negative here | **Hypothesis, likely weak** (trans-phosphorylation) |
 | Bivalent avidity design achieves fusion selectivity | **Hypothesis** (design argument only) |
 | Dimerisation blockade is resistance-proof to ATP-site mutations | **Inference** from mechanism; untested |
-| F3T3 drives osteosarcoma | **Unestablished** — one preclinical paper, no prevalence, no drug data |
+| F3T3 drives osteosarcoma | **Unestablished as a dependency** — pathology and preclinical CTL evidence, no case-specific functional proof |
 
 ---
 

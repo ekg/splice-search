@@ -5,6 +5,8 @@ It is not an exhaustive new systematic review and does not alter the archived
 inhibitor report or its source registry. Proposed experiments and prioritisation in
 the vision are research judgments, not published results.
 
+**Follow-up (2026-11-23):** the [decision memo](fusion-targeting-decision.md) adds direct junction RNAi, WT spindle-TACC3 rescue, FGFR3-directed degradation, a surface-antibody comparator, and RNA-confirmed osteosarcoma pathology. This dated ledger documents the earlier pass.
+
 ## Source ledger
 
 | Source | Evidence used | Limit in this pass |

@@ -48,7 +48,7 @@ resistance analysis and a staged validation plan.
   a number from a related compound.
 - **Contradictions were kept, not smoothed.** The BLC2001 fusion-subgroup response
   (4/11) and the institutional series reporting poor fusion responses are both stated,
-  with the caveat that both rest on single-digit denominators.
+  as historical estimates. For current interpretation use the independently reviewed BLC2001 label and CDx bridging populations **separately** ([updated evidence](fusion-targeting-decision.md#how-far-does-the-clinical-analogy-reach)).
 - **Conference abstracts were used but labelled.** CTNI-61 (n=5 evaluable), FIGHT-209
   (ASCO), FORAGER-1 (ASCO), the infigratinib phase 0 (ASCO) and the PROTAC abstracts are
   all marked `[C]`. The infigratinib phase 0 is the weakest-linked but most decision-
