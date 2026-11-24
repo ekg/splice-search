@@ -14,6 +14,7 @@ import unittest
 from urllib.parse import unquote
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+import audit_whole_syng as audit
 import isoseq_junction_probes as jp
 import prepare_chm13_annotation as ann
 import project_isoseq_fusions as pr
@@ -32,6 +33,14 @@ class GraphUnits(unittest.TestCase):
         self.assertEqual(jp.bridges(native,left,right),[('-',17,17+len(q),q)])
         self.assertEqual(jp.bridges(f,left,right),[]);self.assertGreater(len(jp.bridges(q+q,left,right)),1)
         for end,x,start in jp.explain(q,f,t,a,b):self.assertEqual(f[a:end]+x+t[start:b],q)
+
+    def test_literal_reference_crosses_chunk_not_path(self):
+        # Plus hit crosses a search chunk and FASTA line; minus hit is on b.
+        f=io.BytesIO(b'>a\nTCCT\nAGGC\n>b\nTAGG\nATTT\n')
+        ix={'a':(8,3,4,5),'b':(8,16,4,5)}
+        probes={'cross':b'TCCTA','absent':b'AGGCTAGG'}
+        self.assertEqual(list(audit.reference_hits(f,ix,probes,chunk=3)),
+                         [('cross','a',0,5,'+'),('cross','b',0,5,'-')])
 
     def test_order_not_just_two_genes(self):
         self.assertEqual(pr.arm_order({'FGFR3':[(90,199,'-')],'TACC3':[(0,70,'-')]}),'ordered_minus')

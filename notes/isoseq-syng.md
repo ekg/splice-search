@@ -29,7 +29,21 @@ FGFR3 and TACC3 provided 674 transcript-associated exon rows, **61 distinct exon
 
 These are **1-based retained RNA-base placements**, not genomic cut coordinates or independent tumour WGS calls. We spliced-aligned each versioned WT CDS to each AGC locus slice (`mappy 2.31`, `splice:hq`), required exactly one full-CDS placement within the slice, walked the CIGAR, and checked 25 spliced reference bases around each retained position. Both positions are inside the relevant CHM13 exons and their syng projections onto GRCh38. The TACC3 base is in a CDS block ending at nt 1748: only four bases remain in this exon before the next splice. Treating the entire TACC3 flank as contiguous genomic DNA would misplace the acceptor. Test these placements against matched WGS before assigning a rearrangement mechanism.
 
-## Locus graph versus whole-reference graph
+## Whole-graph result
+
+The all-path `impg map` and exon projections **completed**. The modal join has three distinct junction-spanning 63-nt syncmers. They identify **464 distinct FLNC paths / 464 ZMWs**, **434** of which exactly match the whole 112-nt bridge. **30** have junction-spanning syncmer evidence but are not whole-bridge exact matches. Neither HPRC2 reference assembly yielded a junction hit. The exon-17/583 and exon-17/648 comparator probes had zero graph hits; WT FGFR3 had 5 FLNC syncmer hits (4 exact whole probe) and WT TACC3 had 373 (358 exact). A spliced WT cDNA probe need not appear contiguously on a reference chromosome.
+
+| 63-nt tile start in 112-nt probe (0-based) | FGFR3 + insert + TACC3 bases | FLNC paths containing that exact tile |
+|---:|---|---:|
+| 6 | 45 + 9 + 9 | 449 |
+| 17 | 34 + 9 + 20 | 451 |
+| 42 | 9 + 9 + 45 | 459 |
+
+All 1,359 reported tile placements checked base-for-base at the reported positions in the FLNC sequences; 444 paths contain all three tiles. The counts in the table overlap. This is sequence evidence from one RNA specimen, not DNA clonality, antigen presentation, or a claim of specificity in every human genome. The **464** graph-selected molecules need not be the **same 464** in the collaborator's caller-selected BED. Applying their more distant upstream-anchor decomposition rule *to our graph-selected reads* gives 414 modal partitions, 12 different partitions, 28 missing the upstream anchor, and 10 without a qualifying downstream match. That is distinct from both our whole-probe criterion (434) and their reported result (406); the original read-ID list is needed for reconciliation.
+
+The CHM13 GFF3 was attached on its native graph paths. For **homology projection**, 55/61 distinct FGFR3/TACC3 exon intervals reached `GRCh38#0#chr4` (FGFR3 21/22; TACC3 34/39) and **45/61** reached at least one FLNC path (12/22 and 33/39). `projected-exons.gff3.gz` contains 14,337 projected match intervals, not that many distinct exons. Of the 464 junction-hit reads, 333 had non-overlapping FGFR3 then TACC3 exon projections in transcript order, including 312 of the 434 whole-bridge exact reads. Missing an exon projection did not exclude a molecule with direct junction sequence.
+
+## Build and selected-path pilot
 
 **Completed locus pilot:** two AGC chr4 slices plus **814 selected FLNC paths** (the union of all dual-anchor reads and exact control hits). The graph contains **no synthetic fusion path**. Three distinct 63-nt junction-spanning syncmer nodes matched **446** pilot read paths, including **all 434** exact whole-bridge paths, and neither *reference slice*. The other 12 share a junction syncmer without the complete modal sequence. The two comparator probes had no hits. Of 61 CHM13 exon queries, **55** projected onto the GRCh38 slice and **28** onto at least one selected FLNC path. **312/434** exact modal paths also had non-overlapping FGFR3 then TACC3 exon projections in transcriptional order. A missing exon projection is not a contradiction of the read sequence. The pilot was **selected using the same read screens**: it tests mapping/annotation, not independent sensitivity, prevalence or whole-genome uniqueness.
 
@@ -46,7 +60,8 @@ Root: `/moosefs/erikg/fgfr3-tacc3/`. Raw reads, read IDs, full references, graph
 | `results/syng-flnc-v1/annotation/` | Source checksums, accession map, native-path `chm13.graph-path.gff3.gz`, distinct `fusion-exons.bed` and transcript-feature lookup |
 | `results/syng-flnc-v1/junction/` | `junction.json`, bridge variants, exact probe/read table, RNA-implied parent coordinates and supporting CIGARs |
 | `results/syng-flnc-v1/locus-pilot/` | Selection manifest, two slices with explicit offsets, 816-path syng prefix `graph/pan`, targeted `projection/` |
-| `results/syng-flnc-v1/projection/` | **Whole graph only once complete**: same projection outputs and read-level evidence as pilot |
+| `results/syng-flnc-v1/projection/` | **Completed whole graph**: `junction-coverage.tsv`, `read-evidence.tsv`, `exon-coverage.tsv`, `projected-exons.gff3.gz`, BEDPE/PAF/GAF and `projection.json` |
+| `results/syng-flnc-v1/whole-graph-audit/` | Literal sequence checks of FLNC tile placements, reference controls and upstream-anchor rule on the graph-selected read set |
 
 Whole run (sequential reproduction; annotation and read screening can start earlier once the corresponding input FASTAs have been published):
 
@@ -60,6 +75,7 @@ bash "$S/scripts/build_isoseq_syng.sh"
 python3 -B "$S/scripts/prepare_chm13_annotation.py" "$W/inputs" "$O/annotation"
 python3 -B "$S/scripts/isoseq_junction_probes.py" "$W/inputs/flnc.fa" "$O/annotation/gencode.v37.pc_transcripts.fa.gz" "$O/junction"
 python3 -B "$S/scripts/project_isoseq_fusions.py" "$R"
+python3 -B "$S/scripts/audit_whole_syng.py" "$R"
 # Optional selected-path pilot, then RNA-base coordinates (requires mappy):
 python3 -B "$S/scripts/isoseq_locus_pilot.py" "$R"
 python3 -B "$S/scripts/isoseq_parent_coordinates.py" "$O"
