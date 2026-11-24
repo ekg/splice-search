@@ -8,6 +8,8 @@
 - A vaccine or TCR requires that tumour cells **show** the junction peptide on the relevant HLA, not that they need the fusion. A dispensable antigen can still be a target, but can more easily be lost.
 - A drug that binds normal FGFR3 or TACC3 can kill a fusion-dependent cell without **recognising the fusion selectively**. Test the two normal parents separately *and co-expressed in the same cell*.
 
+**2026-11-24 follow-up:** [Public FLNC and syng analysis](isoseq-syng.md) now checks the expressed local bridge directly; see its separate read-inclusion rules and RNA-implied reference coordinates. This does not measure protein or tumour-cell prevalence.
+
 ## The target in this case, and the two missing measurements
 
 The collaborator reports **FGFR3 1–798 | RGMG | TACC3 583–838**, based on agreement among **406/464 junction-spanning FLNC reads**. That denominator is not the fraction of malignant cells, nor a measurement of protein. Use the `observed` nucleotide and protein records, not the exon-17 comparator (ends at 758), the RT112 literature reference (1–760/648–838), or a reverse translation. The 9 inserted nucleotides are not by themselves a frameshift: the joined coding boundaries, including split codons, determine the four junction residues. Short-read non-detection at diagnosis is not proof of absence; the five bulk timepoints are pre-erdafitinib, not paired treatment-response measurements.

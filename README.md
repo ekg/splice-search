@@ -22,6 +22,7 @@ scripts below). No network access is needed to read it.
 
 | Want | Open |
 |---|---|
+| **Public Iso-Seq junction evidence, HPRC2/CHM13 graph and exon projections** (2026-11-24) | [`notes/isoseq-syng.md`](notes/isoseq-syng.md) |
 | **Which approach to test first**: junction RNAi versus kinase inhibition, spindle rescue, osteosarcoma evidence and reference-peptide audit (2026-11-23) | [`notes/fusion-targeting-decision.md`](notes/fusion-targeting-decision.md) |
 | The research goal, hypotheses and next experiments | [`VISION.md`](VISION.md) |
 | Sources and model/selectivity qualifications for the vision | [`notes/vision_evidence.md`](notes/vision_evidence.md) |
@@ -77,7 +78,7 @@ python3 scripts/unbound_exposure.py           # arithmetic + anchor assertions
 python3 scripts/make_search_log.py            # render the audit trail
 ```
 
-Scripts use only the Python standard library and public APIs (Europe PMC, Semantic
+The original survey scripts use only the Python standard library and public APIs (Europe PMC, Semantic
 Scholar, ClinicalTrials.gov v2, openFDA, PubChem, NCBI E-utilities). Re-running them
 will change timestamps and may change trial statuses — that is the point; the committed
 CSV snapshots are the record of the 2026-11-11 state.
