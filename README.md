@@ -22,6 +22,7 @@ scripts below). No network access is needed to read it.
 
 | Want | Open |
 |---|---|
+| **Proposed next analysis: a specimen-by-specimen tumour history and HPRCv2 matched-normal diplotype** | [`notes/longitudinal-tumour-and-normal-genome-plan.md`](notes/longitudinal-tumour-and-normal-genome-plan.md) |
 | **Blind 1% Iso-Seq fusion pilot: split-supported models, known-junction recovery and short-arm misses** (2026-11-25) | [`notes/fusion-census-pilot.md`](notes/fusion-census-pilot.md) |
 | **Plan: discover and rank genome-wide RNA fusions, then benchmark short-read filtering** | [`notes/genome-wide-fusion-analysis-plan.md`](notes/genome-wide-fusion-analysis-plan.md) |
 | **Public Iso-Seq junction evidence, HPRC2/CHM13 graph and exon projections** (2026-11-24) | [`notes/isoseq-syng.md`](notes/isoseq-syng.md) |
