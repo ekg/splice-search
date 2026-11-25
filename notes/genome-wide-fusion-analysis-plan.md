@@ -2,6 +2,8 @@
 
 **Proposed, 2026-11-24.** First scan the April femur PacBio FLNC paths without a gene list. Then test a filtered short-read RNA graph against an unfiltered baseline before scaling to other specimens. The unit of discovery is an **oriented RNA junction on an observed read**, not a gene pair, a graph edge or a DNA translocation. “All” means all detectable candidates in the assayed libraries, with exclusions and unassessable reads reported. Unexpressed rearrangements, absent specimens and indistinguishable paralogs are outside that claim.
 
+**Implementation update, 2026-11-25:** the synthetic controls, [blind 1% pilot and independent splice-aware comparison](fusion-census-pilot.md) have now run. The known cis junction was recovered without supplying its sequence. Short arms account for many misses; neither a full de novo scan nor the short-read filter benchmark has run. The design below records the original plan.
+
 ## 1. Start from the graph we have
 
 - Root `R=/moosefs/erikg/fgfr3-tacc3`. The validated prefix is `$R/indexes/syng/chm13-grch38-flnc-v1/graph/pan`: 220 HPRC2 CHM13/GRCh38 contigs plus 15,112,246 primary FLNC paths (539 have no syncmer). The pinned `impg` is `7ba9a30`; the graph uses 63-nt syncmers, inner s-mer 8, seed 7. Use the **whole graph**, not the 814-read selected pilot. The existing exon projection covers only FGFR3/TACC3; the full accession-checked CHM13 GFF3 is available for annotation.

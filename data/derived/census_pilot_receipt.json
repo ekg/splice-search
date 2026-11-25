@@ -1,0 +1,149 @@
+{
+  "scope": "One deterministic April femur FLNC pilot. Full-library target replay only; not a full-library blind discovery census.",
+  "walk": {
+    "sampling": "FNV1a64(fusion-census-v1:movie/hole) modulo",
+    "mod": 100,
+    "bucket": 0,
+    "input_paths": 15112246,
+    "sample_paths": 150838,
+    "distinct_sample_nodes": 2449674,
+    "chm13_bases": 3117292070,
+    "grch38_bases": 3099922541,
+    "reference_paths": 220,
+    "threads": 12
+  },
+  "nomination": {
+    "stage": "blind anchor nominations; not base-resolved fusions",
+    "sample_paths": 150838,
+    "sample_ZMW": 150838,
+    "nominated_ZMW": 4613,
+    "both_reference_transition_ZMW": 3811,
+    "status_paths": {
+      "single_chain": 136505,
+      "single_chain_plus_weak": 7141,
+      "no_strong_arm": 1202,
+      "nominated": 4613,
+      "no_unique_reference_anchor": 1374,
+      "seed_free": 3
+    },
+    "edges_by_class": {
+      "cis_colinear_intergenic": 584,
+      "trans": 3902,
+      "cis_strand_switch": 255,
+      "cis_backtrack": 887,
+      "same_gene_backtrack": 218,
+      "cis_long_gap": 98
+    },
+    "locus_pairs": 2447,
+    "thresholds": {
+      "k": 63,
+      "min_nodes": 2,
+      "min_arm_span": 80,
+      "max_intron": 500000,
+      "backtrack_tolerance": 20
+    }
+  },
+  "local_refinement": {
+    "stage": "exact-from-anchor local models, not called fusions or N_walk",
+    "nominated_paths": 4613,
+    "edges": 5944,
+    "status": {
+      "single_template_covers_window": 3307,
+      "local_exact_model": 2622,
+      "long_gap_not_modelled": 15
+    },
+    "different_models": 2378,
+    "models_with_two_or_more_ZMW": 98,
+    "skipped_overlapping_exon_transcript_models": 0,
+    "max_window": 1024,
+    "min_parent": 15
+  },
+  "independent_splice_comparison_paths": {
+    "CHM13": {
+      "graph_physical_paths": 4123,
+      "mapper_physical_paths": 1613,
+      "both_same_path": 1297,
+      "both_oriented_contigs_near_query_bounds": 1283,
+      "graph_only": 2826,
+      "mapper_only": 316,
+      "neither": 146399
+    },
+    "GRCh38": {
+      "graph_physical_paths": 4123,
+      "mapper_physical_paths": 1640,
+      "both_same_path": 1316,
+      "both_oriented_contigs_near_query_bounds": 1287,
+      "graph_only": 2807,
+      "mapper_only": 324,
+      "neither": 146391
+    }
+  },
+  "review_tiers": {
+    "no_clean_CHM13_split": 1110,
+    "one_split_molecule": 1252,
+    "recurrent_split_for_review": 12,
+    "recurrent_split_long_unassigned": 4
+  },
+  "mapper_only_by_graph_flow": {
+    "single_chain_plus_weak": 221,
+    "single_chain": 88,
+    "no_strong_arm": 4,
+    "no_unique_reference_anchor": 2,
+    "nominated": 1
+  },
+  "known_control_replay": {
+    "all_primary_FLNC_paths": 15112246,
+    "all_distinct_movie_hole": 15112246,
+    "duplicate_movie_hole_paths": 0,
+    "any_graph_tile_ZMW": 464,
+    "per_tile_paths": {
+      "17": 451,
+      "42": 459,
+      "6": 449
+    },
+    "base_checked_PAF_rows": 1359,
+    "all_three_graph_ZMW": 444,
+    "coherent_orientation_and_spacing_three_ZMW": 444,
+    "raw_any_literal_tile_ZMW": 464,
+    "raw_exact_112_ZMW": 434,
+    "raw_exact_without_graph_tile_ZMW": 0,
+    "reference_paths": 220,
+    "reference_bases": 6217214611,
+    "graph_reference_hits": 0,
+    "literal_reference_hits": {},
+    "GENCODE_v37_pc_transcripts": 104760,
+    "pc_transcript_literal_hits": {},
+    "ctrl_RPM_per_all_primary_ZMW_any_tile": 30.7036,
+    "pilot": {
+      "paths": 150838,
+      "sampled_graph_positive_ZMW": 4,
+      "sampled_exact_ZMW": 4,
+      "named_cis_nominated_ZMW": 4,
+      "expected_base_model_ZMW": 4,
+      "graph_positive_with_expected_model": 4,
+      "graph_positive_missed": 0,
+      "model_without_graph_tile": 0
+    },
+    "gate_passed": true
+  },
+  "product_sha256": {
+    "pilot-01/methods.sha256": "081d6579973bb8a51066bb5fe8e585f345c9893d6e0690b3e8eb89165096b3f8",
+    "pilot-01/outputs.sha256": "794095f002f405ab83c347979bd4c360723982fccebbc7f66c76d8f2b8854e2b",
+    "pilot-01/fixture/gate.json": "53ee6c013b2912c9c754f712256dd16cf5364ba9bfa98eded03e9933b01b0471",
+    "pilot-01-local/methods.sha256": "d4a15f38336848c25bfc0f9d81fb395848d7a63b6971015548537ec4fcd054f1",
+    "pilot-01-local/outputs.sha256": "d97be29dcbcb49e8504c169d4842bf4d724b98836a74b832e13beb7f9bc03182",
+    "pilot-01-local/fixture/gate.json": "d3666e6b5523d27212297eeec167303fb7d34e584f5cd2af3f1afdc3af5f867d",
+    "pilot-01-splice/methods.sha256": "a7cce03d4bb6be4ae7d8a60c6e679a1ccf74fe15bfa445fcab63fcbd95b01100",
+    "pilot-01-splice/outputs.sha256": "37ef56a123f09f373c2eb95924d9a5e232b3dda74892386dd2854994e9726d40",
+    "pilot-01-splice/fixture/gate.json": "32220c4a7f0e239380648ac1db8559f54bb8b3985aaed41c0e37ecb2ff28a9c1",
+    "pilot-01-review-v2/events.tsv": "6bbbb592a6da4794cb28cbda396321db7b5d38a034ee6ea01db5a39894e89284",
+    "pilot-01-review-v2/junction-windows.fa": "3d746ba0099abe65a3e9822d9fb903a28a7f93004193f3df60a39ecee41f5b33",
+    "pilot-01-review-v2/read-evidence.tsv.gz": "94656cec69df8f1529975bcb1fb04a71b4d77e166c94a43abd9d51a39e159e96",
+    "pilot-01-review-v2/mapper-opportunity.tsv": "9edd04b6356bdf7a678f3aa798ba6f60a6b483c55dfd0ddd54526577ae34e285",
+    "pilot-01-review-v2/CHM13-mapper-only-rescue.tsv.gz": "e4bd7a22226804609d6682da26ae4c32d91e428db59d007f119b6e5f02f2ebc7",
+    "pilot-01-review-v2/unresolved-edges.tsv.gz": "6fb916f9ea940fd79521a7a81946813497f66f85ba36949ae77d76c22928ca7a",
+    "pilot-01-review-v2/review.json": "f252b497f3770ecc117fc25ffe7780eff6e7e21d79959546feacdd8e72c7fbfc",
+    "pilot-01-unblind/control.json": "07300635f7b6e6d0987b1ce6712340dcafb449f9500b6e89ebe52dc91def990a",
+    "pilot-01-unblind/blind-output-sha256.json": "39925c4b019ecebcbec4283a78a649d39624586799913b7be21c1bb3f07dacf1"
+  }
+}
