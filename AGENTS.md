@@ -1,0 +1,13 @@
+# Operating rules for this project
+
+## Runtime is part of the analysis contract
+
+- Sequencing scans, builds, inference, transfers and verification of large artifacts can take **hours to days**. Use managed asynchronous jobs (`process start` for local analysis) **without a wall-clock kill timer**. Never run the analysis inside a synchronous tool call, model turn, `contact_supervisor` wait, `timeout(1)` wrapper or short-lived CI gate. A quiet log or expired observation window is not a reason to kill/relaunch a job.
+- Check the **shortest effective deadline** before dispatch: scheduler/allocation, outer workflow, child agent, shell/tool, subprocess and any queue/idle watchdog. Composite Pi workflows: async, no outer deadline. Set each project child explicitly to **at least 604800000 ms (7 days)**; if a compute backend requires walltime use at least 7 days **and** enough for ≥2× the conservative runtime estimate plus queue/I/O margin. If a hard platform maximum is shorter, use a persistent execution backend or split at verified restart points; never silently clamp or rely on an unknown default. This is not a request to disable short network request/retry or process teardown safeguards.
+- Start a fresh reviewer **after** the host's results exist. Do not leave an agent waiting on a supervisor or a model request for the duration of patient-data processing. Provider HTTP/request timeouts are not sequencing-job timeouts. Keep the Pi owner alive for managed processes; do not assume they survive a Pi shutdown/reboot.
+- Record run/process ID, effective deadlines (with units, or `none`), input/code hashes, log and checkpoint location in the lane board. Use exit/progress notifications, checkpoint/atomically publish completed units, and on resumption reconcile receipts and live jobs **before** restarting anything. An integrity, identity, coverage or safety failure still blocks the affected lane; no success-by-timeout.
+
+## Data and scope
+
+- `R=/moosefs/erikg/fgfr3-tacc3`; all data, indexes, analysis outputs, scratch and `TMPDIR` under `$R` (scratch under `$R/scratch/`). At most 32 analysis threads **total**, including native pools. Public: `umask 022`; private inputs/read evidence stay segregated. No patient records or read IDs in issues or external-model requests.
+- For the approved longitudinal tranche: `lunaroute/deepseek-4.1-flash`, fresh data-blind children, ≤3 concurrent; parent runs reviewed local analysis and controls acceptance. Consult `$R/results/longitudinal-v1/oversight/BOARD.md`. Don't repeat accepted A/B, infer a DNA change from RNA, or start a panel rebuild or patient-wide projection under this approval.

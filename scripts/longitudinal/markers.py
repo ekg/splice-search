@@ -721,13 +721,10 @@ def get_bam_contigs(bam_path: str):
             ["samtools", "view", "-H", bam_path],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
-            timeout=120,
-            check=False,
+            check=False,  # no elapsed-time kill on shared-storage BAM access
         )
     except FileNotFoundError:
         raise PipelineError("samtools_not_found")
-    except subprocess.TimeoutExpired:
-        raise PipelineError("samtools_header_timeout")
     except OSError:
         raise PipelineError("samtools_start_failed")
 
@@ -816,29 +813,14 @@ def run_samtools_pipeline(bam_path: str, bed_path: str) -> str:
             view_proc.stdout.close()
 
         try:
-            output, _mpileup_stderr = mpileup_proc.communicate(timeout=600)
-        except subprocess.TimeoutExpired:
+            # Data-plane runtime belongs to the local job, not a wall-clock timer.
+            output, _mpileup_stderr = mpileup_proc.communicate()
+        except BaseException:
             mpileup_proc.kill()
             view_proc.kill()
-            try:
-                mpileup_proc.communicate(timeout=5)
-            except Exception:
-                pass
-            try:
-                view_proc.wait(timeout=5)
-            except Exception:
-                pass
-            raise PipelineError("samtools_timeout")
-        except Exception:
-            try:
-                mpileup_proc.kill()
-            except Exception:
-                pass
-            try:
-                view_proc.kill()
-            except Exception:
-                pass
-            raise PipelineError("samtools_pipeline_failed")
+            mpileup_proc.wait()
+            view_proc.wait()
+            raise
 
         view_rc = view_proc.wait()
 

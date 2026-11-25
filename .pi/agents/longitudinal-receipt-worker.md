@@ -4,6 +4,7 @@ description: Data-blind native Pi lane worker: fresh summary-only evidence, no f
 tools: contact_supervisor
 model: lunaroute/deepseek-4.1-flash
 thinking: medium
+timeoutMs: 604800000
 systemPromptMode: replace
 inheritProjectContext: false
 inheritGlobalContext: false
