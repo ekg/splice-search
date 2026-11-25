@@ -1,6 +1,6 @@
 # April femur: a DNA adjacency explains the observed FGFR3–TACC3 RNA
 
-**Internal computational assessment, 2026-11-25; paired-omics review pending.** The April femur WGS contains a chr4 DNA adjacency that was not detected in matched PBMC WGS. A splice on that derivative sequence accounts for **all 112 bases** of the modal long-read RNA bridge. The nine bases not assigned to either parental *coding transcript* can come from genomic TACC3 sequence; they do **not** require a nine-base insertion during DNA repair. This updates the interpretation, not the observed RNA bases or the reference-flanked translation. It is not a clinical test or evidence of protein production.
+**Internal computational assessment, 2026-11-25; see the [integrated timeline and review](longitudinal-targeted-timeline.md).** The April femur WGS contains a chr4 DNA adjacency that was not detected in matched PBMC WGS. A splice on that derivative sequence accounts for **all 112 bases** of the modal long-read RNA bridge. The nine bases not assigned to either parental *coding transcript* can come from genomic TACC3 sequence; they do **not** require a nine-base insertion during DNA repair. This updates the interpretation, not the observed RNA bases or the reference-flanked translation. It is not a clinical test or evidence of protein production.
 
 ## What was measured
 

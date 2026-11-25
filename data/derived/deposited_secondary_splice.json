@@ -1,0 +1,106 @@
+{
+  "FGFR3_CDS_kept": 2274,
+  "FGFR3_last_retained1": 1806934,
+  "TACC3_CDS_start1": 1749,
+  "TACC3_first_retained1": 1737241,
+  "different_from_primary_and_both_frozen_ex17_controls": true,
+  "predicted_frame": "out-of-frame for the direct splice on these transcript versions",
+  "reference": "GRCh38 / GENCODE v37",
+  "retained_table_results": [
+    {
+      "caller_rows": [],
+      "exact_consensus_entries": 0,
+      "library": "BG_F1",
+      "retained_table_available": true,
+      "source_sha256": "709430740045dcdfee92c6e04ab4800200f1203b411d3d92cc2bae6885118b72"
+    },
+    {
+      "caller_rows": [],
+      "exact_consensus_entries": 0,
+      "library": "BG_F2",
+      "retained_table_available": true,
+      "source_sha256": "775f4d5607f824d232da7fb4a47835d765605cddbc3c3fd0f9b9c5579b3165f0"
+    },
+    {
+      "caller_rows": [
+        {
+          "confidence": "medium",
+          "discordant_mates": "1",
+          "reading_frame": "out-of-frame",
+          "split_reads1": "1",
+          "split_reads2": "2"
+        }
+      ],
+      "exact_consensus_entries": 1,
+      "library": "BG_F3",
+      "retained_table_available": true,
+      "source_sha256": "e70c9be3aeb6e4bd4515302b1c960d06f71ac16a175567cb3b8fd2d6fa749954"
+    },
+    {
+      "caller_rows": [
+        {
+          "confidence": "low",
+          "discordant_mates": "0",
+          "reading_frame": "out-of-frame",
+          "split_reads1": "0",
+          "split_reads2": "1"
+        }
+      ],
+      "exact_consensus_entries": 1,
+      "library": "BG_F4",
+      "retained_table_available": true,
+      "source_sha256": "16cd3e536c92116f0c74bd9e1b19f9c3812667d0a4ab2cd9a6458999c4703928"
+    },
+    {
+      "caller_rows": [
+        {
+          "confidence": "low",
+          "discordant_mates": "0",
+          "reading_frame": "out-of-frame",
+          "split_reads1": "3",
+          "split_reads2": "2"
+        }
+      ],
+      "exact_consensus_entries": 1,
+      "library": "BG_L1",
+      "retained_table_available": true,
+      "source_sha256": "3aa57ffabff4751f4c2471025650541ee23f625bc4b21ff129e29a0ae166eea8"
+    },
+    {
+      "caller_rows": [
+        {
+          "confidence": "medium",
+          "discordant_mates": "17",
+          "reading_frame": "out-of-frame",
+          "split_reads1": "4",
+          "split_reads2": "7"
+        }
+      ],
+      "exact_consensus_entries": 1,
+      "library": "PER_S10",
+      "retained_table_available": true,
+      "source_sha256": "ee153571b4fe98a07508b74b50d26c908d1e3dc980ef605ce65d5284e3300653"
+    },
+    {
+      "caller_rows": [
+        {
+          "confidence": "high",
+          "discordant_mates": "161",
+          "reading_frame": "out-of-frame",
+          "split_reads1": "79",
+          "split_reads2": "40"
+        }
+      ],
+      "exact_consensus_entries": 1,
+      "library": "PER_S11",
+      "retained_table_available": true,
+      "source_sha256": "37aab8f6cdac9343678f37978e17f3d1a6a6d993edba0632a8c94f52e8b24f3c"
+    },
+    {
+      "exact_consensus_entries": null,
+      "library": "BG_L2",
+      "retained_table_available": false
+    }
+  ],
+  "scope": "Post-freeze reference and table audit, not original-read validation. One candidate secondary RNA isoform, not an independently proved new genomic fusion, protein or somatic mutation."
+}
