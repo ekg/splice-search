@@ -1,0 +1,2679 @@
+{
+  "assemblies": [
+    "GRCh38",
+    "CHM13",
+    "HG00097#1",
+    "HG00097#2"
+  ],
+  "coordinates": "GRCh38 0-based interbase; retained lower (L) or higher (R) side, canonical order not transcriptional order",
+  "discovery": {
+    "control4": {
+      "T_enriched_models": 2,
+      "input_T_N": {
+        "N": 101517,
+        "T": 101053
+      },
+      "recruitment": "chr4:1700001-1830000"
+    },
+    "prefix": {
+      "T_enriched_models": 0,
+      "input_T_N": {
+        "N": 250000,
+        "T": 250000
+      },
+      "recruitment": "first unaligned original FASTQ prefix per role, not random or deep"
+    },
+    "survey12": {
+      "T_enriched_models": 5,
+      "input_T_N": {
+        "N": 1536474,
+        "T": 906629
+      },
+      "recruitment": "chr12:104000001-106000000"
+    },
+    "survey19": {
+      "T_enriched_models": 23,
+      "input_T_N": {
+        "N": 7755034,
+        "T": 9980092
+      },
+      "recruitment": "chr19:32000001-42000000"
+    }
+  },
+  "events": [
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 135,
+            "HQ_primary_Q20_join_templates": 139,
+            "SA_and_exact": 120,
+            "SA_and_pair": 6,
+            "SA_unique_start_proxies": 59,
+            "all_three": 5,
+            "graph_and_SA": 24,
+            "graph_and_local_union": 24,
+            "graph_split_discovery_templates": 24,
+            "local_union_unique_templates": 159,
+            "pair_and_exact": 6,
+            "two_observed_mates_supporting_geometry": 12
+          }
+        },
+        "exon_context": [
+          {
+            "DERA": {
+              "nearest_exon_edge_bp": 4212,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 9
+            }
+          },
+          {
+            "C12orf75": {
+              "nearest_exon_edge_bp": 1127,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 1
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 125.85,
+                "min": 119,
+                "width": 20
+              },
+              {
+                "mean": 116.45,
+                "min": 110,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3369
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 151.0,
+                "min": 64,
+                "width": 20
+              },
+              {
+                "mean": 138.2,
+                "min": 95,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              118,
+              93
+            ],
+            "distinct_starts": [
+              37,
+              30
+            ],
+            "q20_exact_templates": [
+              139,
+              109
+            ],
+            "recruited_primary_records": 3292
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_skip",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr12",
+        15978095,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr12",
+        105328190,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "DERA"
+      ],
+      "genes2": [
+        "C12orf75"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 20,
+      "graph_T_start_proxies": 20,
+      "graph_T_templates": 24,
+      "id": "D845c135fc7984d5a4aa071",
+      "intervening_DNA_bases": 1,
+      "recruitment": "survey12",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "DERA",
+          "C12orf75"
+        ]
+      ]
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 48,
+            "HQ_primary_Q20_join_templates": 38,
+            "SA_and_exact": 34,
+            "SA_and_pair": 19,
+            "SA_unique_start_proxies": 39,
+            "all_three": 10,
+            "graph_and_SA": 23,
+            "graph_and_local_union": 23,
+            "graph_split_discovery_templates": 23,
+            "local_union_unique_templates": 77,
+            "pair_and_exact": 13,
+            "two_observed_mates_supporting_geometry": 47
+          }
+        },
+        "exon_context": [
+          {
+            "DPY19L3": {
+              "nearest_exon_edge_bp": 43,
+              "retained_base_exonic_transcripts": 2,
+              "transcript_spans": 7
+            }
+          },
+          {
+            "ACTN4": {
+              "nearest_exon_edge_bp": 4517,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 7
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 105.4,
+                "min": 101,
+                "width": 20
+              },
+              {
+                "mean": 104.1,
+                "min": 96,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3344
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 158.9,
+                "min": 135,
+                "width": 20
+              },
+              {
+                "mean": 110.6,
+                "min": 77,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              32,
+              25
+            ],
+            "distinct_starts": [
+              19,
+              16
+            ],
+            "q20_exact_templates": [
+              38,
+              30
+            ],
+            "recruited_primary_records": 4933
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_backtrack",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [
+          "BG_F2",
+          "BG_F3",
+          "BG_F4",
+          "BG_L1",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "rows": [
+          {
+            "RNA_retained_bases1": [
+              "chr19:38647907",
+              "chr19:32468731"
+            ],
+            "RNA_strands": [
+              "+",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F2",
+              "BG_F3",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "in-frame",
+            "caller_type": "duplication",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ACTN4",
+            "gene2": "DPY19L3",
+            "literal_consensus_word_libraries": [
+              "BG_F3",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr19:38647907",
+              "chr19:32477522"
+            ],
+            "RNA_strands": [
+              "+",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F2",
+              "BG_F3",
+              "BG_F4",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "out-of-frame",
+            "caller_type": "duplication",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ACTN4",
+            "gene2": "DPY19L3",
+            "literal_consensus_word_libraries": [
+              "BG_F2",
+              "BG_F3",
+              "BG_F4",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": true
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr19:38647907",
+              "chr19:32480399"
+            ],
+            "RNA_strands": [
+              "+",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F3",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "in-frame",
+            "caller_type": "duplication",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ACTN4",
+            "gene2": "DPY19L3",
+            "literal_consensus_word_libraries": [
+              "BG_F3",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          }
+        ],
+        "sense_compatible_literal_consensus_tables": [
+          "BG_F2",
+          "BG_F3",
+          "BG_F4",
+          "BG_L1",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "sense_compatible_tables": [
+          "BG_F2",
+          "BG_F3",
+          "BG_F4",
+          "BG_L1",
+          "PER_S10",
+          "PER_S11"
+        ]
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        32467516,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        38696082,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "DPY19L3"
+      ],
+      "genes2": [
+        "ACTN4"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 20,
+      "graph_T_start_proxies": 19,
+      "graph_T_templates": 23,
+      "id": "Daf7dc97c6caf7c57fb0650",
+      "intervening_DNA_bases": 4,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "ACTN4",
+          "DPY19L3"
+        ]
+      ]
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 56,
+            "HQ_primary_Q20_join_templates": 47,
+            "SA_and_exact": 43,
+            "SA_and_pair": 20,
+            "SA_unique_start_proxies": 44,
+            "all_three": 18,
+            "graph_and_SA": 22,
+            "graph_and_local_union": 22,
+            "graph_split_discovery_templates": 22,
+            "local_union_unique_templates": 97,
+            "pair_and_exact": 20,
+            "two_observed_mates_supporting_geometry": 59
+          }
+        },
+        "exon_context": [
+          {
+            "ZNF569": {
+              "nearest_exon_edge_bp": 511,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 2
+            },
+            "ZNF570": {
+              "nearest_exon_edge_bp": 30,
+              "retained_base_exonic_transcripts": 2,
+              "transcript_spans": 2
+            }
+          },
+          {
+            "AC010616.1": {
+              "nearest_exon_edge_bp": 925,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 1
+            },
+            "ATP1A3": {
+              "nearest_exon_edge_bp": 925,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 5
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 92.7,
+                "min": 88,
+                "width": 20
+              },
+              {
+                "mean": 101.2,
+                "min": 98,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3168
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 116.65,
+                "min": 86,
+                "width": 20
+              },
+              {
+                "mean": 86.25,
+                "min": 64,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              42,
+              33
+            ],
+            "distinct_starts": [
+              4,
+              4
+            ],
+            "q20_exact_templates": [
+              47,
+              36
+            ],
+            "recruited_primary_records": 3126
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_flip",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [
+          "BG_F1",
+          "BG_F3",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "rows": [
+          {
+            "RNA_retained_bases1": [
+              "chr19:41984918",
+              "chr19:37469477"
+            ],
+            "RNA_strands": [
+              "-",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F1",
+              "BG_F3",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "in-frame",
+            "caller_type": "inversion",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ATP1A3",
+            "gene2": "ZNF570",
+            "literal_consensus_word_libraries": [
+              "BG_F3",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr19:41984918",
+              "chr19:37475881"
+            ],
+            "RNA_strands": [
+              "-",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F3",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "in-frame",
+            "caller_type": "inversion",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ATP1A3",
+            "gene2": "ZNF570",
+            "literal_consensus_word_libraries": [
+              "BG_F3",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr19:41985306",
+              "chr19:37470304"
+            ],
+            "RNA_strands": [
+              "-",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "PER_S11"
+            ],
+            "caller_frame": "out-of-frame",
+            "caller_type": "inversion",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "ATP1A3",
+            "gene2": "ZNF570",
+            "literal_consensus_word_libraries": [
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": true,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          }
+        ],
+        "sense_compatible_literal_consensus_tables": [
+          "BG_F3",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "sense_compatible_tables": [
+          "BG_F1",
+          "BG_F3",
+          "PER_S10",
+          "PER_S11"
+        ]
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37467801,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        41983031,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "ZNF569",
+        "ZNF570"
+      ],
+      "genes2": [
+        "AC010616.1",
+        "ATP1A3"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 20,
+      "graph_T_start_proxies": 20,
+      "graph_T_templates": 22,
+      "id": "D3ea83f588a70c80fb9f3a2",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "AC010616.1",
+          "ZNF570"
+        ],
+        [
+          "ATP1A3",
+          "ZNF570"
+        ]
+      ]
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 67,
+            "HQ_primary_Q20_join_templates": 71,
+            "SA_and_exact": 62,
+            "SA_and_pair": 37,
+            "SA_unique_start_proxies": 51,
+            "all_three": 33,
+            "graph_and_SA": 19,
+            "graph_and_local_union": 19,
+            "graph_split_discovery_templates": 19,
+            "local_union_unique_templates": 99,
+            "pair_and_exact": 36,
+            "two_observed_mates_supporting_geometry": 63
+          }
+        },
+        "exon_context": [
+          {},
+          {
+            "ZNF540": {
+              "nearest_exon_edge_bp": 25,
+              "retained_base_exonic_transcripts": 7,
+              "transcript_spans": 9
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 108.35,
+                "min": 106,
+                "width": 20
+              },
+              {
+                "mean": 98.2,
+                "min": 94,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3380
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 163.1,
+                "min": 133,
+                "width": 20
+              },
+              {
+                "mean": 96.7,
+                "min": 65,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              53,
+              41
+            ],
+            "distinct_starts": [
+              30,
+              25
+            ],
+            "q20_exact_templates": [
+              71,
+              56
+            ],
+            "recruited_primary_records": 5146
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_backtrack",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        30961017,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37599727,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        4
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [],
+      "genes2": [
+        "ZNF540"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 14,
+      "graph_T_start_proxies": 15,
+      "graph_T_templates": 19,
+      "id": "D32caff889cf829a4f19e54",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 57,
+            "HQ_primary_Q20_join_templates": 43,
+            "SA_and_exact": 39,
+            "SA_and_pair": 29,
+            "SA_unique_start_proxies": 49,
+            "all_three": 20,
+            "graph_and_SA": 12,
+            "graph_and_local_union": 12,
+            "graph_split_discovery_templates": 12,
+            "local_union_unique_templates": 90,
+            "pair_and_exact": 24,
+            "two_observed_mates_supporting_geometry": 62
+          }
+        },
+        "exon_context": [
+          {
+            "COQ8B": {
+              "nearest_exon_edge_bp": 368,
+              "retained_base_exonic_transcripts": 35,
+              "transcript_spans": 35
+            }
+          },
+          {
+            "DEDD2": {
+              "nearest_exon_edge_bp": 1027,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 12
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 124.65,
+                "min": 112,
+                "width": 20
+              },
+              {
+                "mean": 87.7,
+                "min": 82,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3106
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 80.3,
+                "min": 51,
+                "width": 20
+              },
+              {
+                "mean": 86.9,
+                "min": 48,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              37,
+              27
+            ],
+            "distinct_starts": [
+              4,
+              4
+            ],
+            "q20_exact_templates": [
+              43,
+              34
+            ],
+            "recruited_primary_records": 3010
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_flip",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [
+          "BG_F2",
+          "BG_F3",
+          "BG_F4",
+          "BG_L1",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "rows": [
+          {
+            "RNA_retained_bases1": [
+              "chr19:40691951",
+              "chr19:42203100"
+            ],
+            "RNA_strands": [
+              "-",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "BG_F2",
+              "BG_F3",
+              "BG_F4",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": "stop-codon",
+            "caller_type": "inversion/5'-5'",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "COQ8B",
+            "gene2": "DEDD2",
+            "literal_consensus_word_libraries": [
+              "BG_F2",
+              "BG_F3",
+              "BG_F4",
+              "BG_L1",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GA-CA",
+            "ordinary_gene_strand_5to3_compatible": false,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          }
+        ],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40691950,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        42203099,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        5
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "COQ8B"
+      ],
+      "genes2": [
+        "DEDD2"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 10,
+      "graph_T_start_proxies": 11,
+      "graph_T_templates": 12,
+      "id": "D6f540577295ddee76e7cc9",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 33,
+            "HQ_primary_Q20_join_templates": 30,
+            "SA_and_exact": 28,
+            "SA_and_pair": 20,
+            "SA_unique_start_proxies": 30,
+            "all_three": 17,
+            "graph_and_SA": 11,
+            "graph_and_local_union": 11,
+            "graph_split_discovery_templates": 11,
+            "local_union_unique_templates": 52,
+            "pair_and_exact": 17,
+            "two_observed_mates_supporting_geometry": 37
+          }
+        },
+        "exon_context": [
+          {
+            "LINC00662": {
+              "nearest_exon_edge_bp": 805,
+              "retained_base_exonic_transcripts": 1,
+              "transcript_spans": 53
+            }
+          },
+          {}
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 107.35,
+                "min": 103,
+                "width": 20
+              },
+              {
+                "mean": 106.1,
+                "min": 93,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3264
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 108.5,
+                "min": 94,
+                "width": 20
+              },
+              {
+                "mean": 109.95,
+                "min": 74,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              27,
+              23
+            ],
+            "distinct_starts": [
+              4,
+              4
+            ],
+            "q20_exact_templates": [
+              30,
+              25
+            ],
+            "recruited_primary_records": 3548
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_flip",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        27772861,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        34521215,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        2
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "LINC00662"
+      ],
+      "genes2": [],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 10,
+      "graph_T_start_proxies": 10,
+      "graph_T_templates": 11,
+      "id": "Dab69b60aad40ec235a6f4a",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 63,
+            "HQ_primary_Q20_join_templates": 66,
+            "SA_and_exact": 55,
+            "SA_and_pair": 34,
+            "SA_unique_start_proxies": 45,
+            "all_three": 29,
+            "graph_and_SA": 10,
+            "graph_and_local_union": 10,
+            "graph_split_discovery_templates": 10,
+            "local_union_unique_templates": 115,
+            "pair_and_exact": 31,
+            "two_observed_mates_supporting_geometry": 77
+          }
+        },
+        "exon_context": [
+          {
+            "TDRD12": {
+              "nearest_exon_edge_bp": 809,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 3
+            }
+          },
+          {}
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 94.15,
+                "min": 87,
+                "width": 20
+              },
+              {
+                "mean": 117.1,
+                "min": 113,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3198
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 139.4,
+                "min": 109,
+                "width": 20
+              },
+              {
+                "mean": 89.5,
+                "min": 54,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              49,
+              35
+            ],
+            "distinct_starts": [
+              50,
+              35
+            ],
+            "q20_exact_templates": [
+              66,
+              47
+            ],
+            "recruited_primary_records": 4373
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "cis_flip",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        32743709,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        43400187,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "TDRD12"
+      ],
+      "genes2": [],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 10,
+      "graph_T_start_proxies": 10,
+      "graph_T_templates": 10,
+      "id": "Df47397d09544ae503c356e",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 21,
+            "HQ_primary_Q20_join_templates": 21,
+            "SA_and_exact": 19,
+            "SA_and_pair": 6,
+            "SA_unique_start_proxies": 19,
+            "all_three": 5,
+            "graph_and_SA": 7,
+            "graph_and_local_union": 7,
+            "graph_split_discovery_templates": 7,
+            "local_union_unique_templates": 27,
+            "pair_and_exact": 5,
+            "two_observed_mates_supporting_geometry": 10
+          }
+        },
+        "exon_context": [
+          {},
+          {
+            "DAP": {
+              "nearest_exon_edge_bp": 123,
+              "retained_base_exonic_transcripts": 1,
+              "transcript_spans": 1
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 111.05,
+                "min": 106,
+                "width": 20
+              },
+              {
+                "mean": 93.35,
+                "min": 89,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3362
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 133.8,
+                "min": 114,
+                "width": 20
+              },
+              {
+                "mean": 43.1,
+                "min": 30,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              23,
+              16
+            ],
+            "distinct_starts": [
+              4,
+              4
+            ],
+            "q20_exact_templates": [
+              21,
+              15
+            ],
+            "recruited_primary_records": 3117
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "trans",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        33601110,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr5",
+        10679352,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        5
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [],
+      "genes2": [
+        "DAP"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 8,
+      "graph_T_start_proxies": 8,
+      "graph_T_templates": 7,
+      "id": "D178832989342341939b3c8",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 26,
+            "HQ_primary_Q20_join_templates": 24,
+            "SA_and_exact": 24,
+            "SA_and_pair": 9,
+            "SA_unique_start_proxies": 24,
+            "all_three": 8,
+            "graph_and_SA": 6,
+            "graph_and_local_union": 6,
+            "graph_split_discovery_templates": 6,
+            "local_union_unique_templates": 38,
+            "pair_and_exact": 8,
+            "two_observed_mates_supporting_geometry": 21
+          }
+        },
+        "exon_context": [
+          {
+            "LGR6": {
+              "nearest_exon_edge_bp": 113,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 5
+            }
+          },
+          {
+            "APPL2": {
+              "nearest_exon_edge_bp": 606,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 8
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 114.8,
+                "min": 111,
+                "width": 20
+              },
+              {
+                "mean": 112.85,
+                "min": 108,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3437
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 92.7,
+                "min": 76,
+                "width": 20
+              },
+              {
+                "mean": 67.7,
+                "min": 52,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              20,
+              17
+            ],
+            "distinct_starts": [
+              10,
+              9
+            ],
+            "q20_exact_templates": [
+              24,
+              21
+            ],
+            "recruited_primary_records": 2915
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "tumour-enriched DNA adjacency for review",
+        "unique_GRCh38_40bp_flanks": true
+      },
+      "class": "trans",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [
+          "BG_F3",
+          "BG_F4",
+          "BG_L1",
+          "PER_S10",
+          "PER_S11"
+        ],
+        "rows": [
+          {
+            "RNA_retained_bases1": [
+              "chr12:105211922",
+              "chr1:202305860"
+            ],
+            "RNA_strands": [
+              "-",
+              "-"
+            ],
+            "available_retained_libraries": [
+              "BG_F3",
+              "BG_F4",
+              "PER_S10",
+              "PER_S11"
+            ],
+            "caller_frame": ".",
+            "caller_type": "translocation/5'-5'",
+            "fits_retained_sides_and_RNA_strands": false,
+            "gene1": "APPL2",
+            "gene2": "LGR6",
+            "literal_consensus_word_libraries": [],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": false,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr12:105217069",
+              "chr1:202294263"
+            ],
+            "RNA_strands": [
+              "-",
+              "-"
+            ],
+            "available_retained_libraries": [
+              "BG_L1"
+            ],
+            "caller_frame": "out-of-frame",
+            "caller_type": "translocation/5'-5'",
+            "fits_retained_sides_and_RNA_strands": true,
+            "gene1": "APPL2",
+            "gene2": "LGR6",
+            "literal_consensus_word_libraries": [
+              "BG_L1"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": false,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          },
+          {
+            "RNA_retained_bases1": [
+              "chr12:105217069",
+              "chr1:202297508"
+            ],
+            "RNA_strands": [
+              "-",
+              "+"
+            ],
+            "available_retained_libraries": [
+              "PER_S11"
+            ],
+            "caller_frame": "out-of-frame",
+            "caller_type": "translocation",
+            "fits_retained_sides_and_RNA_strands": false,
+            "gene1": "APPL2",
+            "gene2": "LGR6",
+            "literal_consensus_word_libraries": [
+              "PER_S11"
+            ],
+            "motif_if_spliced": "GT-AG",
+            "ordinary_gene_strand_5to3_compatible": false,
+            "same_63nt_word_in_existing_ACTN4_blind_IsoSeq_modal_window": false
+          }
+        ],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr1",
+        202305862,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr12",
+        105211923,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        6
+      ],
+      "evidence_tier": "paired_DNA_supported",
+      "genes1": [
+        "LGR6"
+      ],
+      "genes2": [
+        "APPL2"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 6,
+      "graph_T_start_proxies": 6,
+      "graph_T_templates": 6,
+      "id": "D1165797337742795bbe840",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey12",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": {
+        "PBMC_depth_gate": true,
+        "alignment_and_template_overlaps": {
+          "N": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 0,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 0,
+            "local_union_unique_templates": 0,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          },
+          "T": {
+            "HQ_SA_split_templates": 0,
+            "HQ_primary_Q20_join_templates": 16,
+            "SA_and_exact": 0,
+            "SA_and_pair": 0,
+            "SA_unique_start_proxies": 0,
+            "all_three": 0,
+            "graph_and_SA": 0,
+            "graph_and_local_union": 0,
+            "graph_split_discovery_templates": 9,
+            "local_union_unique_templates": 16,
+            "pair_and_exact": 0,
+            "two_observed_mates_supporting_geometry": 0
+          }
+        },
+        "exon_context": [
+          {
+            "LGR6": {
+              "nearest_exon_edge_bp": 3394,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 3
+            }
+          },
+          {
+            "UBR3": {
+              "nearest_exon_edge_bp": 701,
+              "retained_base_exonic_transcripts": 0,
+              "transcript_spans": 2
+            }
+          }
+        ],
+        "literal_four_set_counts": {
+          "flank": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 2,
+              "GRCh38#0": 2,
+              "HG00097#1": 2,
+              "HG00097#2": 2
+            }
+          ],
+          "join": [
+            {},
+            {}
+          ]
+        },
+        "q20_words_in_both_BAMs": {
+          "N": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 113.25,
+                "min": 108,
+                "width": 20
+              },
+              {
+                "mean": 105.4,
+                "min": 102,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              0,
+              0
+            ],
+            "distinct_starts": [
+              0,
+              0
+            ],
+            "q20_exact_templates": [
+              0,
+              0
+            ],
+            "recruited_primary_records": 3208
+          },
+          "T": {
+            "depth_20bp_by_end": [
+              {
+                "mean": 89.75,
+                "min": 72,
+                "width": 20
+              },
+              {
+                "mean": 65.3,
+                "min": 62,
+                "width": 20
+              }
+            ],
+            "distinct_mate_sequences": [
+              15,
+              9
+            ],
+            "distinct_starts": [
+              2,
+              2
+            ],
+            "q20_exact_templates": [
+              16,
+              9
+            ],
+            "recruited_primary_records": 2356
+          }
+        },
+        "short_word_absent_from_four_sets": true,
+        "status": "unresolved / not sufficiently specific",
+        "unique_GRCh38_40bp_flanks": false
+      },
+      "class": "trans",
+      "deposited_RNA": {
+        "gene_pair_retained_tables": [],
+        "rows": [],
+        "sense_compatible_literal_consensus_tables": [],
+        "sense_compatible_tables": []
+      },
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr1",
+        202207269,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr2",
+        169932210,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        3
+      ],
+      "evidence_tier": "specificity_or_normal_opportunity_unresolved",
+      "genes1": [
+        "LGR6"
+      ],
+      "genes2": [
+        "UBR3"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 8,
+      "graph_T_start_proxies": 9,
+      "graph_T_templates": 9,
+      "id": "Dfc33f3ec8161077c984f51",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey12",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr12",
+        89190624,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr12",
+        105328326,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "LINC02458"
+      ],
+      "genes2": [
+        "C12orf75"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 8,
+      "graph_T_start_proxies": 8,
+      "graph_T_templates": 9,
+      "id": "D40f1098920a8a5ab9d71e3",
+      "intervening_DNA_bases": 16,
+      "recruitment": "survey12",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "C12orf75",
+          "LINC02458"
+        ]
+      ]
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        27838781,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        36091140,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "AC006504.5"
+      ],
+      "genes2": [
+        "WDR62"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 8,
+      "graph_T_start_proxies": 8,
+      "graph_T_templates": 8,
+      "id": "D5f03c95154a27fa588142c",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_skip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        39317661,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        52541615,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "LRFN1"
+      ],
+      "genes2": [
+        "ZNF808"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 7,
+      "graph_T_start_proxies": 7,
+      "graph_T_templates": 8,
+      "id": "Ddf08d3acda6812c2d7060b",
+      "intervening_DNA_bases": 10,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        34984339,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        43648792,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        2
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "PLAUR"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 6,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 7,
+      "id": "D6d788f24222a5c585c30a0",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        31694083,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37486675,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        3
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "ZNF570"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 7,
+      "graph_T_start_proxies": 7,
+      "graph_T_templates": 7,
+      "id": "Df79c9330c25940948abc20",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_backtrack",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        29929072,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        38529712,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        4
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "URI1"
+      ],
+      "genes2": [
+        "RYR1"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 6,
+      "graph_T_start_proxies": 6,
+      "graph_T_templates": 7,
+      "id": "Dfd4662ae78c2f4386244ac",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "RYR1",
+          "URI1"
+        ]
+      ]
+    },
+    {
+      "audit": null,
+      "class": "cis_backtrack",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        30138758,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40817374,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "AC008537.1"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 5,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 6,
+      "id": "D4e449a9fe07d03ad801f37",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        32247757,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40321751,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "C19orf47"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 5,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 6,
+      "id": "D5db4e77b2b1c27a64a6290",
+      "intervening_DNA_bases": 1,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37627619,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        53605077,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "ZFP30"
+      ],
+      "genes2": [],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 6,
+      "graph_T_start_proxies": 6,
+      "graph_T_templates": 6,
+      "id": "Ddb8ab653c12c38a185890e",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40851889,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        41086991,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "AC008537.1"
+      ],
+      "genes2": [],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 4,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 5,
+      "id": "D16667aad81cb6e09ab60ea",
+      "intervening_DNA_bases": 1,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_skip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        36676883,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        42223369,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        35
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "AC006486.3",
+        "ZNF526"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 5,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 5,
+      "id": "D2907f807d20180db9af36b",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_skip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        28214749,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37484020,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        2
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "ZNF570"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 5,
+      "graph_T_start_proxies": 5,
+      "graph_T_templates": 5,
+      "id": "D431a0d6b54b0527a8bb584",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "trans",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        33601032,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr5",
+        10679663,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        2
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "DAP"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 4,
+      "graph_T_start_proxies": 4,
+      "graph_T_templates": 5,
+      "id": "D9751a2e12688729fd89044",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        29627666,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40699857,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        2
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [],
+      "genes2": [
+        "COQ8B"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 2,
+      "graph_T_start_proxies": 2,
+      "graph_T_templates": 4,
+      "id": "D0a236924e476edda8a26c6",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr12",
+        2738905,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr12",
+        105307560,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "ITFG2-AS1"
+      ],
+      "genes2": [
+        "C12orf75",
+        "KCCAT198"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 3,
+      "graph_T_start_proxies": 3,
+      "graph_T_templates": 4,
+      "id": "Db1705e5638b6c94bb80371",
+      "intervening_DNA_bases": 3,
+      "recruitment": "survey12",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "ITFG2-AS1",
+          "C12orf75"
+        ]
+      ]
+    },
+    {
+      "audit": null,
+      "class": "cis_flip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        37245327,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        42591888,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        3
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "AC016590.1",
+        "ZNF383"
+      ],
+      "genes2": [
+        "CEACAM8",
+        "LIPE-AS1"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 3,
+      "graph_T_start_proxies": 3,
+      "graph_T_templates": 3,
+      "id": "D02da3a2afa964b06e0daf1",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": [
+        [
+          "AC016590.1",
+          "LIPE-AS1"
+        ],
+        [
+          "CEACAM8",
+          "ZNF383"
+        ]
+      ]
+    },
+    {
+      "audit": null,
+      "class": "cis_backtrack",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        30651019,
+        "R"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        33601200,
+        "L"
+      ],
+      "equivalent_cut_counts": [
+        1
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "ZNF536"
+      ],
+      "genes2": [],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 2,
+      "graph_T_start_proxies": 2,
+      "graph_T_templates": 3,
+      "id": "D0bd879ca61fd1ece79de16",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    },
+    {
+      "audit": null,
+      "class": "cis_skip",
+      "deposited_RNA": null,
+      "end1_0based_retained_side": [
+        "GRCh38#0#chr19",
+        40424074,
+        "L"
+      ],
+      "end2_0based_retained_side": [
+        "GRCh38#0#chr19",
+        45865437,
+        "R"
+      ],
+      "equivalent_cut_counts": [
+        4
+      ],
+      "evidence_tier": "graph_nomination_only",
+      "genes1": [
+        "SERTAD1"
+      ],
+      "genes2": [
+        "FOXA3"
+      ],
+      "graph_N_templates_in_stream": 0,
+      "graph_T_sequences": 3,
+      "graph_T_start_proxies": 3,
+      "graph_T_templates": 3,
+      "id": "D5f5eb3673f8090b49a0ad9",
+      "intervening_DNA_bases": 0,
+      "recruitment": "survey19",
+      "sense_5_to_3_compatible_pairs": []
+    }
+  ],
+  "positive_control": {
+    "geometry": {
+      "N": {
+        "HQ_SA_split_templates": 0,
+        "HQ_primary_Q20_join_templates": 0,
+        "SA_and_exact": 0,
+        "SA_and_pair": 0,
+        "SA_unique_start_proxies": 0,
+        "all_three": 0,
+        "graph_and_SA": 0,
+        "graph_and_local_union": 0,
+        "graph_split_discovery_templates": 0,
+        "local_union_unique_templates": 0,
+        "pair_and_exact": 0,
+        "two_observed_mates_supporting_geometry": 0
+      },
+      "T": {
+        "HQ_SA_split_templates": 16,
+        "HQ_primary_Q20_join_templates": 10,
+        "SA_and_exact": 10,
+        "SA_and_pair": 9,
+        "SA_unique_start_proxies": 14,
+        "all_three": 5,
+        "graph_and_SA": 4,
+        "graph_and_local_union": 4,
+        "graph_split_discovery_templates": 4,
+        "local_union_unique_templates": 19,
+        "pair_and_exact": 5,
+        "two_observed_mates_supporting_geometry": 12
+      }
+    },
+    "graph": {
+      "N": 0,
+      "T": 4
+    },
+    "id": "Dfce94d15576e40af1d33dc"
+  },
+  "scope": "one April tumour/PBMC WGS pair, two full-depth RNA-informed regions with unrestricted DNA partners plus two shallow paired FASTQ prefixes; no unassayed-region negatives, no protein or clinical assertion",
+  "source_sha256": {
+    "after-freeze-rna-context": "404ffa397bca3b030f5f835a9f6fe4143bfabc3b1594ce5144b2ca512861d649",
+    "audit-survey19-survey12-prefix": "1da0e82ddeb27fe8a475b36d39e35f6f91aeedfaf9631b55492f8ab2661a6d04",
+    "control4": "baf4098933ba2e5092a22a00725d16842321e0c3a07f9c80c5bf06946e1da23f",
+    "geometry-ten-plus-control": "045a4241f513c9e2a9708f5b281459a6426cf3662c04f2351d9f114ec71dd790",
+    "prefix": "7deb5042ff945514d3508654621e4c82342cfc59c9260bc18075b38398714bf5",
+    "survey12": "2bbf676f150f89178ad7e3f3d852a80ecf9859a297fcc77dd2e7c6e1845ffdca",
+    "survey19": "e7684642b6237ddd6cc6664b228891cf830ad1b585d518eeab22e2c69fc64c9f"
+  },
+  "tier_counts": {
+    "graph_nomination_only": 18,
+    "paired_DNA_supported": 9,
+    "specificity_or_normal_opportunity_unresolved": 1
+  },
+  "tier_definition": "paired_DNA_supported: >=3 T graph templates, >=2 sequences/start proxies, exact Q20 local rerecruitment, intact normal breakend coverage, both GRCh38 flanks unique and no ordinary short join on four assemblies, >=2 high-MAPQ split and >=2 actual geometry-supporting mate pairs in T, graph/SA intersection >=1 and none in N; same WGS, not independent material. Not all rearrangements are expressed fusions."
+}
