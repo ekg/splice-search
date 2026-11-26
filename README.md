@@ -24,6 +24,7 @@ scripts below). No network access is needed to read it.
 |---|---|
 | Operating a long-running analysis (timeouts, checkpoints, resource limits) | [`AGENTS.md`](AGENTS.md) |
 | **Targeted RNA timeline, April DNA rearrangement and an additional deposited RNA isoform** | [`notes/longitudinal-targeted-timeline.md`](notes/longitudinal-targeted-timeline.md) · [per-library counts](data/derived/longitudinal_targeted_v1.tsv) |
+| **DNA-first SYNG breakend pilot:** stream tumour and PBMC WGS against an HPRC subset, without a fusion-gene whitelist | [`notes/dna-syng-breakend-pilot.md`](notes/dna-syng-breakend-pilot.md) |
 | Longitudinal intake and normal-panel readiness | [`notes/longitudinal-first-checkpoint.md`](notes/longitudinal-first-checkpoint.md) |
 | **Analysis plan: a specimen-by-specimen tumour history and HPRCv2 matched-normal diplotype** | [`notes/longitudinal-tumour-and-normal-genome-plan.md`](notes/longitudinal-tumour-and-normal-genome-plan.md) |
 | **Blind 1% Iso-Seq fusion pilot: split-supported models, known-junction recovery and short-arm misses** (2026-11-25) | [`notes/fusion-census-pilot.md`](notes/fusion-census-pilot.md) |
