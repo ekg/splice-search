@@ -24,6 +24,7 @@ scripts below). No network access is needed to read it.
 |---|---|
 | Operating a long-running analysis (timeouts, checkpoints, resource limits) | [`AGENTS.md`](AGENTS.md) |
 | **Targeted RNA timeline, April DNA rearrangement and an additional deposited RNA isoform** | [`notes/longitudinal-targeted-timeline.md`](notes/longitudinal-targeted-timeline.md) · [per-library counts](data/derived/longitudinal_targeted_v1.tsv) |
+| **Genome-wide DNA / structural-variant census (in progress):** complete original April tumour and PBMC WGS pair streams; no gene or chromosome recruitment | [Question, SV classes, run and acceptance criteria](notes/genome-wide-dna-sv-census.md) |
 | **DNA-first SYNG pilot:** 28 non-FGFR3 junction nominees; 9 of 10 audited supported by paired tumour/PBMC WGS | [Results and scope](notes/dna-syng-breakend-pilot.md) · [candidate table](data/derived/dna_syng_pilot_v1.tsv) |
 | Longitudinal intake and normal-panel readiness | [`notes/longitudinal-first-checkpoint.md`](notes/longitudinal-first-checkpoint.md) |
 | **Analysis plan: a specimen-by-specimen tumour history and HPRCv2 matched-normal diplotype** | [`notes/longitudinal-tumour-and-normal-genome-plan.md`](notes/longitudinal-tumour-and-normal-genome-plan.md) |

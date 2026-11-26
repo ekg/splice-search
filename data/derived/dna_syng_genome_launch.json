@@ -1,0 +1,29 @@
+{
+  "BAM_paired_chromosomes_complete": {
+    "chr15": "f2abfb193666b3e73b89ee91e7da3ad69cc934d525f1cfddc614b37bae76aee7",
+    "chr16": "b5ed6f2787e3ea67a8ec4110e747f8ccb123f7dc3b064f8e3ed1a462af9448a7",
+    "chr17": "390c9e9ede0c41b5492a53a73a97d843db0f6ac1e9731cec029d2f34487e41d1",
+    "chr18": "62b2e13a2857f8e88b256d53c52ed14afe9daa6a9b2f20e48eb610580bcbff08",
+    "chr19": "3521fb445ba9671c3269966cc38530215cdfcbf02c9bfd5be8c506a7a2e367d4",
+    "chr20": "b5f9f425e1f41312bb236ceb2b87e1e71fdd748ab7748a257580d9c579ecb8ae",
+    "chr21": "d51182bfdeea836659eae9ee44c771a7088d4dd0c5da8b41176b24cccc60c189",
+    "chr22": "45aff5a8b4455a855519534c3ace5139ea87b2d91f36e985e0a4863332b6dde2",
+    "chrY": "3d9782b3d5f3a8726ceb5cdd884e14fa3da91a94416c593327e1264ed5b2475a"
+  },
+  "as_of_UTC": "2026-11-26T04:25:50Z",
+  "config": "9f47dc954799c420dd6dfe2f199df09557e7e958638fb1598bd326fe0febac99",
+  "normalization_checkpoint_role_shards": 136,
+  "roles": {
+    "N": {
+      "contiguous_sealed_pairs": 174250000,
+      "ordered_receipt_digests_sha256": "5bb60d847dcde2af4a181bb6b658b38f0f84eb3de9637af605b75c2407f90f8e",
+      "sealed_shards": 88
+    },
+    "T": {
+      "contiguous_sealed_pairs": 172250000,
+      "ordered_receipt_digests_sha256": "4e15fd4b434f46de9222da1942ec896e42c4d763e995b62c5b4238aa6f259b38",
+      "sealed_shards": 87
+    }
+  },
+  "stage": "mid-scan progress only; sums of intact input pairs, not complete EOF or genome-wide biological results"
+}

@@ -2,6 +2,8 @@
 
 **Initiated 2026-11-26 in response to the request to try DNA-first, any-gene discovery in SYNG.** This is not the [RNA pilot](fusion-census-pilot.md), an extension of a target-specific read count, a whole-genome mutation callset, or an HPRC germline diplotype. Only after a candidate is nominated from April femur WGS, compare with the matched PBMC WGS, then annotate the breakends and optionally compare with RNA. An expressed RNA fusion can have no detectable DNA counterpart; a real DNA break between two genes need not produce a fusion transcript or protein.
 
+**Continuation, not conclusion:** the requested [genome-wide DNA / structural-variant census](genome-wide-dna-sv-census.md) now uses the *complete original* tumour and PBMC paired streams. The counts on this page remain the bounded calibration results; they are not genome-wide totals.
+
 ## How the pilot works
 
 1. **Build the public reference once; stream the patient reads.** From the checksum-checked HPRC r2 `0.6.1` AGC, take all contigs of GRCh38 (195), CHM13 (25) and two complete, non-patient HG00097 haplotype assemblies (75/62). These are **four of the 466 sets listed in this AGC** (357 paths, 12,293,900,844 bases), not the whole HPRC or the patient's chromosomes. New, read-only SYNG prefix using `impg 7ba9a30`, metadata v2, 31-bp nodes, s=8, seed=7. Shorter nodes give a 150-bp split read more opportunity on either side than 63 bp; test rather than assume specificity. No patient path inserted, no read–read all-versus-all, no relabeling of v1 metadata, no `IMPG_PANEL_LEGACY_V1_OK`, no normal-inference rebuild.
