@@ -1,0 +1,100 @@
+{
+  "configuration_sha256": "9f47dc954799c420dd6dfe2f199df09557e7e958638fb1598bd326fe0febac99",
+  "roles": {
+    "N": {
+      "counts": {
+        "complete_pairs": 1276345458,
+        "discordant_for_review": 3414162,
+        "discordant_with_ordinary_panel_alternative": 20774,
+        "fragments_or_single_records": 1276345458,
+        "inward_span_1_250": 64367881,
+        "inward_span_251_500": 457651523,
+        "inward_span_501_2000": 116133556,
+        "mate_no_q20_node": 69542432,
+        "mate_no_strong_GRCh38_arm": 410521443,
+        "mate_no_unique_GRCh38_step": 223355994,
+        "mates": 2552690916,
+        "mates_multiple_models": 380758,
+        "mates_single_split_model": 4196653,
+        "mates_with_strong_arm": 2142169473,
+        "pair_discordant": 3434936,
+        "pairs_both_well_placed": 641587896,
+        "split_for_review": 3579458,
+        "split_with_ordinary_panel_alternative": 617195
+      },
+      "private_role_sha256": "11790a64bd677a56a9f1749cf4f65ab48c73e22ee9497c6a1dd374002fab57c4",
+      "shards": 640,
+      "stream": {
+        "compressed_bytes": [
+          89241844612,
+          90142610760
+        ],
+        "compressed_md5": [
+          "787e701fb0771526d2469a79d6b0b12d",
+          "f5d654a6811082e448bca0625a76b428"
+        ],
+        "gzip_members_crc_checked": [
+          320119,
+          320119
+        ],
+        "mate_bases": [
+          191451818700,
+          191451818700
+        ],
+        "mate_length_minmax": [
+          150,
+          150
+        ],
+        "pairs": 1276345458
+      }
+    },
+    "T": {
+      "counts": {
+        "complete_pairs": 1025285993,
+        "discordant_for_review": 4469243,
+        "discordant_with_ordinary_panel_alternative": 14542,
+        "fragments_or_single_records": 1025285993,
+        "inward_span_1_250": 89119404,
+        "inward_span_251_500": 412501362,
+        "inward_span_501_2000": 43200044,
+        "mate_no_q20_node": 57850390,
+        "mate_no_strong_GRCh38_arm": 325187471,
+        "mate_no_unique_GRCh38_step": 181271459,
+        "mates": 2050571986,
+        "mates_multiple_models": 320765,
+        "mates_single_split_model": 4518563,
+        "mates_with_strong_arm": 1725384515,
+        "pair_discordant": 4483785,
+        "pairs_both_well_placed": 549304595,
+        "split_for_review": 3983575,
+        "split_with_ordinary_panel_alternative": 534988
+      },
+      "private_role_sha256": "ba1fac17130b123f434f9bad45ae7186627bb3de03c7dec0eff69cedf47d5f3c",
+      "shards": 514,
+      "stream": {
+        "compressed_bytes": [
+          69895895655,
+          69849728069
+        ],
+        "compressed_md5": [
+          "ee62f8b751423df41b9a24beb2677c00",
+          "8fe37a8cf8aa791c1e0112d91ee7e2be"
+        ],
+        "gzip_members_crc_checked": [
+          564142,
+          564142
+        ],
+        "mate_bases": [
+          153792898950,
+          153792898950
+        ],
+        "mate_length_minmax": [
+          150,
+          150
+        ],
+        "pairs": 1025285993
+      }
+    }
+  },
+  "stage": "whole read discovery complete; not yet a paired event census"
+}

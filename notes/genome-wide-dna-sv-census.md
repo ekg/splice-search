@@ -10,7 +10,7 @@ In the [bounded pilot](dna-syng-breakend-pilot.md), 12 Mb in two RNA-informed wi
 
 Those windows were not random, and their yields cannot be multiplied up to estimate a genome-wide SV burden. The requested census therefore **changes which molecules enter the search**, not just which gene names are reported.
 
-## Whole-library discovery, now underway (2026-11-26)
+## Whole-library DNA scan complete; joint event census underway (2026-11-26)
 
 - **Both original April WGS FASTQ mate pairs, in their entirety:** tumour and matched PBMC, four gzip files, approximately 319 GB compressed in total. Every intact fragment enters in sequenced orientation. No window, transcript, candidate list, MAPQ, mate-location or requirement that the read aligned to GRCh38. No August duplicate delivery. This is not just passing a chromosome whitelist to a BAM caller. Identity/consistency and source receipts are inherited from the [paired intake](longitudinal-first-checkpoint.md); no new patient diplotype is assumed.
 - **Same frozen SYNG scanner and four-assembly reference:** GRCh38, CHM13 and HG00097 haplotypes 1 and 2. Genome-wide refers to the **patient data searched**, not use of every HPRC donor. No sequence is appended. On each sequenced mate separately, the scanner looks for two ordered uniquely addressed arms made of signed graph nodes and tests for an ordinary single-path explanation on all four axes. The strict thresholds and original-base refinement are [specified here](dna-syng-breakend-pilot.md#how-the-pilot-works). The first 250,000 pairs *per role* must reproduce the previously accepted byte stream, observation file and graph counters exactly; that is a handoff test, **not the stopping point**.
@@ -18,6 +18,17 @@ Those windows were not random, and their yields cannot be multiplied up to estim
 - **Provenance and completion:** two simultaneous role streams, strict lockstep FASTQ validation, per-gzip-member CRC and both compressed-file publisher MD5s at EOF for each role. A first 250k shard then contiguous 2M-pair shards, plus any shorter final shard, each with hashes of the original-pair stream and exact scanner outputs. A resumed run rechecks preceding data and seals rather than double-counting. Partial shards, one sample's EOF, or a process exit are **not** a paired genome census. The original four input hashes, graph/lookup hashes, control and code bindings are on the [host lane board](#host-handoff).
 
 **Measured checkpoint (04:25:50 UTC):** [172,250,000 tumour pairs and 174,250,000 PBMC pairs](../data/derived/dna_syng_genome_launch.json) had passed the graph scanner in contiguous, sealed shards (87 and 88). These are input fragment counts, **not** numbers of junctions or uniform genome coverage estimates. Joint normalization had been tested on 136 role-shards, including reproduction of both prior prefix model ledgers. Neither final role EOF was implied by this snapshot. By 05:19:23 UTC, after the separate alignment checks below, the contiguous graph checkpoints represented **742,250,000 tumour / 746,250,000 PBMC pairs**; the combined end-of-input receipt was still pending.
+
+**End-of-input checkpoint (06:07 UTC).** The scanner finished both original libraries. All four compressed-file publisher MD5s, per-member gzip CRCs, R1/R2 names and mate roles, and source sizes reconciled. The complete input was **2,301,631,451 fragments (4,603,262,902 reads; 690,489,435,300 bases)**, not a sample or BAM-region recruitment. [Verified scan receipt](../data/derived/dna_syng_genome_read_scan.json).
+
+| Raw graph search | Tumour | PBMC |
+|---|---:|---:|
+| Intact original read pairs | 1,025,285,993 | 1,276,345,458 |
+| Sealed input shards | 514 | 640 |
+| Single-mate split observations for base-level review | 3,983,575 | 3,579,458 |
+| Discordant mate-pair observations for review | 4,469,243 | 3,414,162 |
+
+The last two rows are observations **after removing ordinary-path alternatives**, not distinct rearrangements, somatic calls or genes. They must not be added, nor the PBMC totals subtracted from the tumour totals. The two libraries have different denominators and many fragments can report the same allele. The follow-up has accepted both full input receipts and is reconciling exact sequences, equivalent cuts and distinct templates across all shards before comparing tumour and PBMC **at the same junction**. The genome-wide event totals await that comparison and the per-candidate checks.
 
 ### Where do both DNA samples have depth?
 
@@ -66,4 +77,4 @@ These molecules do **not** establish two chromosomal SVs, focal copy number, or 
 
 ### Host handoff
 
-`R=/moosefs/erikg/fgfr3-tacc3`. Public reference remains under `$R/indexes/syng/hprc-r2-four-k31-v1`; aggregate receipts and `BOARD.md` under `$R/results/dna-syng-genome-v1/`; template evidence and sample checkpoints under `$R/scratch/longitudinal-v1/host-private/dna-syng-v1/whole-genome-v1/` (`0700`). New scripts in `scripts/dna_census/`. No external release. Managed processes without a wall-clock kill timer; joint ceiling 32 CPUs including native pools. `finish_after_scan.py` is armed on the exact managed producer: a producer exit without the two hashed whole-role receipts **holds**, rather than releases, joint reconciliation. With verified EOFs it runs `reconcile.py finish`, checks the positive control, then runs `audit_all.py` for the complete eligible list. Actual genome-wide findings will be reported after these checks. **The only completed event totals at launch are the pilot totals above.**
+`R=/moosefs/erikg/fgfr3-tacc3`. Public reference remains under `$R/indexes/syng/hprc-r2-four-k31-v1`; aggregate receipts and `BOARD.md` under `$R/results/dna-syng-genome-v1/`; template evidence and sample checkpoints under `$R/scratch/longitudinal-v1/host-private/dna-syng-v1/whole-genome-v1/` (`0700`). New scripts in `scripts/dna_census/`. No external release. Managed processes without a wall-clock kill timer; joint ceiling 32 CPUs including native pools. `finish_after_scan.py` has verified both whole-role EOF receipts and released `reconcile.py finish`. It checks the positive control before `audit_all.py` runs on the entire eligible list. A producer exit without the two hashed whole-role receipts would have held the handoff. The read scan and the complementary aligned-gap survey are complete; genome-wide **graph event counts** are not the raw scan counts.
