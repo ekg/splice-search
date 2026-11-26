@@ -1,0 +1,85 @@
+{
+  "aligned_gap_and_literal_supported": [
+    {
+      "chr": "chr18",
+      "cut0": 65965330,
+      "distinct_CIGAR_templates_T_N": [
+        12,
+        0
+      ],
+      "genes1": [],
+      "genes2": [],
+      "id": "D6155eef694be6a89c49355",
+      "length": 60,
+      "local_HQ_word_T": 87,
+      "local_exact_word_N": [
+        0,
+        0
+      ],
+      "min_PBMC_depth": [
+        101,
+        93
+      ],
+      "op": "D",
+      "union_T": 87,
+      "word_and_CIGAR_T": 12
+    },
+    {
+      "chr": "chr18",
+      "cut0": 65965360,
+      "distinct_CIGAR_templates_T_N": [
+        5,
+        0
+      ],
+      "genes1": [],
+      "genes2": [],
+      "id": "Da87a072aaba8843af86521",
+      "length": 63,
+      "local_HQ_word_T": 19,
+      "local_exact_word_N": [
+        0,
+        0
+      ],
+      "min_PBMC_depth": [
+        93,
+        92
+      ],
+      "op": "D",
+      "union_T": 19,
+      "word_and_CIGAR_T": 5
+    }
+  ],
+  "audit_tiers": {
+    "PBMC_local_evidence_or_related_gap": 3,
+    "aligned_gap_and_literal_supported": 2,
+    "ambiguous_or_reference_allele": 20,
+    "no_specific_multi_template_literal_confirmation": 2
+  },
+  "configuration_sha256": "f707a4e73c9e7bb5c3f4c8d8178e11856d45cf1dfac8da908c7cb2db94278eb1",
+  "input_opportunity_sha256": "72f590840ed003497d6366520252cd4c8636ba8c1d6bb0a3dd1e2b066c400a03",
+  "normalized_exact_models": {
+    "D:N_only": 1171,
+    "D:T_only": 784,
+    "D:both": 419,
+    "D:recurrent_T:T_only": 25,
+    "D:recurrent_T:both": 313,
+    "I:N_only": 15,
+    "I:T_only": 8,
+    "I:both": 21,
+    "I:recurrent_T:T_only": 2,
+    "I:recurrent_T:both": 13
+  },
+  "private_complete_sha256": "e4dad3747a3b119b13c5e8f3716415fc25f791415d936610ee6a753a75b043b3",
+  "raw_eligible_operations": {
+    "N": {
+      "D": 6654,
+      "I": 255
+    },
+    "T": {
+      "D": 5264,
+      "I": 141
+    }
+  },
+  "scope": "Alignment-only >=50 bp I/D on 24 GRCh38 nuclear chromosomes with immediate 20-bp Q20 alignment flanks. Same WGS check, not independent material or a graph vote. Cannot estimate total SV burden or long novel insertions. A recurrent normalized CIGAR without a matching normal CIGAR is not by itself evidence of somatic origin.",
+  "strict_audited_models": 27
+}

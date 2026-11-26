@@ -1,0 +1,66 @@
+{
+  "at_least_20_HQ_read_bases_partition": {
+    "PBMC_only": 22356463,
+    "both": 2800568685,
+    "neither": 264326754,
+    "tumour_only": 1017930
+  },
+  "complete_sha256": "72f590840ed003497d6366520252cd4c8636ba8c1d6bb0a3dd1e2b066c400a03",
+  "configuration_sha256": "83ef2be12a9637ac3b6824c83c04f1374c56dca199e6853d57e3136e80f4d3d0",
+  "definition": "aligned M/= /X bases of primary nonduplicate QC-pass mapped reads; BQ>=20, 20<=MAPQ<255, no deletion or N depth. Overlapping mates count separately. Not mapping uniqueness, fragment depth or sensitivity. Independent companion only.",
+  "interpretation": "Native GRCh38 nuclear chromosomes including reference gaps (no mitochondrion or alt contigs). Raw aligned read-base depth, not independent fragments or sensitivity to an SV. CIGAR counts are operations; primary records with SA are records, not events.",
+  "role_QC_counts": {
+    "N": {
+      "BAI_mapped_verified": 2339155847,
+      "CIGAR_ID_ge50_Q20_arms": 6909,
+      "CIGAR_ID_ge50_seen": 13912,
+      "HQ_primary": 2185570761,
+      "HQ_primary_with_SA": 4816221,
+      "HQ_read_bases": 321596591125,
+      "bases_at_least20": 2822925148,
+      "flag_excluded": 14098097,
+      "indexed_records": 2339945674,
+      "low_or_unknown_MAPQ": 140276816,
+      "missing_seq_or_quality": 0
+    },
+    "T": {
+      "BAI_mapped_verified": 1857352589,
+      "CIGAR_ID_ge50_Q20_arms": 5405,
+      "CIGAR_ID_ge50_seen": 11295,
+      "HQ_primary": 1720680241,
+      "HQ_primary_with_SA": 7299379,
+      "HQ_read_bases": 252875059450,
+      "bases_at_least20": 2801586615,
+      "flag_excluded": 17318899,
+      "indexed_records": 1858352818,
+      "low_or_unknown_MAPQ": 120353678,
+      "missing_seq_or_quality": 0
+    }
+  },
+  "role_depth_totals": {
+    "N": {
+      "bases_ge1": 2850080758,
+      "bases_ge20": 2822925148,
+      "bases_ge8": 2832802337,
+      "depth_sum": 321596591125
+    },
+    "T": {
+      "bases_ge1": 2844430166,
+      "bases_ge20": 2801586615,
+      "bases_ge8": 2819545066,
+      "depth_sum": 252875059450
+    }
+  },
+  "territory": {
+    "autosomal": {
+      "bases": 2875001522,
+      "both_ge20": 2664161507,
+      "chromosomes": 22
+    },
+    "nuclear": {
+      "bases": 3088269832,
+      "both_ge20": 2800568685,
+      "chromosomes": 24
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "caution": "Not a genome-wide copy-number analysis. Flank linkage in one library is not independent material. Do not estimate clone fractions from read counts in a focal pileup.",
+  "config": "9b2817122b9d41976c0f58231ba0a7760efa55bdfe46c16df025e7229d552907",
+  "groups": [
+    {
+      "chr": "chr18",
+      "eligible_unique_GRCh38_tiles": {
+        "L": 81,
+        "R": 81
+      },
+      "group": "D6155eef694be6a89c49355+Da87a072aaba8843af86521",
+      "modeled_union": [
+        65965330,
+        65965423
+      ],
+      "samples": {
+        "N": {
+          "HQ_primary_read_records": 8039,
+          "depth": {
+            "flank_median": 113.0,
+            "high_depth_runs_intersecting_interval": [],
+            "threshold_5x": 565.0,
+            "union_interval_median": 97,
+            "union_interval_minmax": [
+              93,
+              104
+            ]
+          },
+          "linked_template_counts": {
+            "full:D6155eef694be6a89c49355": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            },
+            "full:Da87a072aaba8843af86521": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            },
+            "full:delete_entire_interval_control": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            },
+            "full:reference": {
+              "counts": {
+                "both_HQ_local_mates_observed": 10,
+                "both_HQ_primaries_reciprocal": 10,
+                "reciprocal_inward_ref_span_at_most_1200": 10,
+                "template_names": 10
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 10,
+              "median_inward_reference_span": 305.0,
+              "other_mate_reaches_unique_tile": {
+                "100:L": 4,
+                "100:R": 6,
+                "100:any": 10,
+                "250:L": 1,
+                "250:any": 1
+              }
+            },
+            "word:D6155eef694be6a89c49355": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            },
+            "word:Da87a072aaba8843af86521": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            }
+          },
+          "reference_interval_half_open": [
+            65960330,
+            65970423
+          ]
+        },
+        "T": {
+          "HQ_primary_read_records": 32585,
+          "depth": {
+            "flank_median": 60.0,
+            "high_depth_runs_intersecting_interval": [
+              [
+                65965137,
+                65965636
+              ]
+            ],
+            "threshold_5x": 300.0,
+            "union_interval_median": 5694,
+            "union_interval_minmax": [
+              4711,
+              7520
+            ]
+          },
+          "linked_template_counts": {
+            "full:D6155eef694be6a89c49355": {
+              "counts": {
+                "both_HQ_local_mates_observed": 48,
+                "both_HQ_primaries_reciprocal": 48,
+                "reciprocal_inward_ref_span_at_most_1200": 36,
+                "template_names": 48
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 36,
+              "median_inward_reference_span": 226.0,
+              "other_mate_reaches_unique_tile": {
+                "100:R": 21,
+                "100:any": 21
+              }
+            },
+            "full:Da87a072aaba8843af86521": {
+              "counts": {
+                "both_HQ_local_mates_observed": 14,
+                "both_HQ_primaries_reciprocal": 14,
+                "reciprocal_inward_ref_span_at_most_1200": 11,
+                "template_names": 15
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 11,
+              "median_inward_reference_span": 347,
+              "other_mate_reaches_unique_tile": {
+                "100:R": 7,
+                "100:any": 7
+              }
+            },
+            "full:delete_entire_interval_control": {
+              "counts": {},
+              "distinct_ref_span_endpoint_strand_proxies": 0,
+              "median_inward_reference_span": null,
+              "other_mate_reaches_unique_tile": {}
+            },
+            "full:reference": {
+              "counts": {
+                "both_HQ_local_mates_observed": 182,
+                "both_HQ_primaries_reciprocal": 182,
+                "reciprocal_inward_ref_span_at_most_1200": 148,
+                "template_names": 212
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 148,
+              "median_inward_reference_span": 266.5,
+              "other_mate_reaches_unique_tile": {
+                "100:L": 9,
+                "100:R": 64,
+                "100:any": 73,
+                "past_high_depth_run:R": 1,
+                "past_high_depth_run:any": 1
+              }
+            },
+            "word:D6155eef694be6a89c49355": {
+              "counts": {
+                "both_HQ_local_mates_observed": 86,
+                "both_HQ_primaries_reciprocal": 86,
+                "reciprocal_inward_ref_span_at_most_1200": 63,
+                "template_names": 87
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 63,
+              "median_inward_reference_span": 226,
+              "other_mate_reaches_unique_tile": {
+                "100:R": 36,
+                "100:any": 36
+              }
+            },
+            "word:Da87a072aaba8843af86521": {
+              "counts": {
+                "both_HQ_local_mates_observed": 18,
+                "both_HQ_primaries_reciprocal": 18,
+                "reciprocal_inward_ref_span_at_most_1200": 15,
+                "template_names": 19
+              },
+              "distinct_ref_span_endpoint_strand_proxies": 15,
+              "median_inward_reference_span": 313,
+              "other_mate_reaches_unique_tile": {
+                "100:R": 9,
+                "100:any": 9
+              }
+            }
+          },
+          "reference_interval_half_open": [
+            65960330,
+            65970423
+          ]
+        }
+      }
+    }
+  ]
+}

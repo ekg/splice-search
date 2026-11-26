@@ -1,0 +1,431 @@
+{
+  "audited_groups": [
+    {
+      "chr": "chr18",
+      "group": "D6155eef694be6a89c49355+Da87a072aaba8843af86521",
+      "interval_union_start0_end0": [
+        65965330,
+        65965423
+      ],
+      "members": [
+        "D6155eef694be6a89c49355",
+        "Da87a072aaba8843af86521"
+      ],
+      "private_spelling_counts_sha256": "1896c5e6250cd4d856f1c558de7f918036d529700169cdbb4548c9cc17df6560",
+      "public_reference_checks": {
+        "20": {
+          "full_spelling_lengths": {
+            "D6155eef694be6a89c49355": 73,
+            "Da87a072aaba8843af86521": 70,
+            "delete_entire_interval_control": 40,
+            "reference": 133
+          },
+          "full_spelling_panel_counts": {
+            "D6155eef694be6a89c49355": {},
+            "Da87a072aaba8843af86521": {},
+            "delete_entire_interval_control": {},
+            "reference": {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          },
+          "outer_anchor_panel_counts": [
+            {
+              "CHM13#0": 6,
+              "GRCh38#0": 6,
+              "HG00097#1": 5,
+              "HG00097#2": 5
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "which_short_words_each_model_contains": {
+            "D6155eef694be6a89c49355": [
+              "D6155eef694be6a89c49355"
+            ],
+            "Da87a072aaba8843af86521": [
+              "Da87a072aaba8843af86521"
+            ],
+            "delete_entire_interval_control": [],
+            "reference": []
+          }
+        },
+        "24": {
+          "full_spelling_lengths": {
+            "D6155eef694be6a89c49355": 81,
+            "Da87a072aaba8843af86521": 78,
+            "delete_entire_interval_control": 48,
+            "reference": 141
+          },
+          "full_spelling_panel_counts": {
+            "D6155eef694be6a89c49355": {},
+            "Da87a072aaba8843af86521": {},
+            "delete_entire_interval_control": {},
+            "reference": {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          },
+          "outer_anchor_panel_counts": [
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            },
+            {
+              "CHM13#0": 1,
+              "GRCh38#0": 1,
+              "HG00097#1": 1,
+              "HG00097#2": 1
+            }
+          ],
+          "which_short_words_each_model_contains": {
+            "D6155eef694be6a89c49355": [
+              "D6155eef694be6a89c49355"
+            ],
+            "Da87a072aaba8843af86521": [
+              "Da87a072aaba8843af86521"
+            ],
+            "delete_entire_interval_control": [],
+            "reference": []
+          }
+        }
+      },
+      "samples": {
+        "N": {
+          "HQ_primary_mates": 1686,
+          "distinct_templates_any_short_word": 0,
+          "observed_HQ_mate_lengths": {
+            "85": 1,
+            "87": 1,
+            "136": 1,
+            "137": 2,
+            "141": 2,
+            "142": 3,
+            "143": 3,
+            "144": 9,
+            "145": 6,
+            "146": 26,
+            "147": 111,
+            "148": 2,
+            "149": 22,
+            "150": 1497
+          },
+          "outer_anchor_tests": {
+            "20": {
+              "distinct_other_spellings": 0,
+              "mate_fates": {
+                "ambiguous_bases_or_low_quality": 3,
+                "no_ordered_anchors": 1670,
+                "pass": 13
+              },
+              "other_spelling_templates": 0,
+              "other_spellings_on_two_templates": 0,
+              "start_proxies_by_modeled_spelling": {
+                "D6155eef694be6a89c49355": 0,
+                "Da87a072aaba8843af86521": 0,
+                "delete_entire_interval_control": 0,
+                "reference": 11
+              },
+              "templates_conflicting_between_mates": 0,
+              "templates_unique_spelling": {
+                "D6155eef694be6a89c49355": 0,
+                "Da87a072aaba8843af86521": 0,
+                "delete_entire_interval_control": 0,
+                "reference": 13
+              },
+              "templates_with_HQ_span": 13,
+              "word_templates_with_each_outer_model": {
+                "D6155eef694be6a89c49355": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                },
+                "Da87a072aaba8843af86521": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                }
+              }
+            },
+            "24": {
+              "distinct_other_spellings": 0,
+              "mate_fates": {
+                "ambiguous_bases_or_low_quality": 3,
+                "no_ordered_anchors": 1673,
+                "pass": 10
+              },
+              "other_spelling_templates": 0,
+              "other_spellings_on_two_templates": 0,
+              "start_proxies_by_modeled_spelling": {
+                "D6155eef694be6a89c49355": 0,
+                "Da87a072aaba8843af86521": 0,
+                "delete_entire_interval_control": 0,
+                "reference": 8
+              },
+              "templates_conflicting_between_mates": 0,
+              "templates_unique_spelling": {
+                "D6155eef694be6a89c49355": 0,
+                "Da87a072aaba8843af86521": 0,
+                "delete_entire_interval_control": 0,
+                "reference": 10
+              },
+              "templates_with_HQ_span": 10,
+              "word_templates_with_each_outer_model": {
+                "D6155eef694be6a89c49355": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                },
+                "Da87a072aaba8843af86521": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                }
+              }
+            }
+          },
+          "same_mate_short_word_patterns": {},
+          "short_word_pairwise_template_intersections": {
+            "D6155eef694be6a89c49355/Da87a072aaba8843af86521": 0
+          },
+          "short_word_templates": {
+            "D6155eef694be6a89c49355": 0,
+            "Da87a072aaba8843af86521": 0
+          }
+        },
+        "T": {
+          "HQ_primary_mates": 27793,
+          "distinct_templates_any_short_word": 106,
+          "observed_HQ_mate_lengths": {
+            "30": 1,
+            "31": 3,
+            "32": 2,
+            "33": 2,
+            "34": 3,
+            "35": 3,
+            "36": 2,
+            "37": 5,
+            "38": 2,
+            "39": 2,
+            "40": 3,
+            "41": 7,
+            "42": 3,
+            "43": 6,
+            "44": 2,
+            "45": 4,
+            "46": 4,
+            "47": 4,
+            "48": 3,
+            "49": 7,
+            "50": 8,
+            "51": 8,
+            "52": 5,
+            "53": 9,
+            "54": 12,
+            "55": 8,
+            "56": 8,
+            "57": 16,
+            "58": 7,
+            "59": 9,
+            "60": 12,
+            "61": 12,
+            "62": 13,
+            "63": 9,
+            "64": 10,
+            "65": 12,
+            "66": 8,
+            "67": 5,
+            "68": 12,
+            "69": 13,
+            "70": 13,
+            "71": 9,
+            "72": 11,
+            "73": 15,
+            "74": 13,
+            "75": 16,
+            "76": 14,
+            "77": 12,
+            "78": 17,
+            "79": 15,
+            "80": 20,
+            "81": 11,
+            "82": 7,
+            "83": 10,
+            "84": 12,
+            "85": 7,
+            "86": 14,
+            "87": 9,
+            "88": 10,
+            "89": 11,
+            "90": 11,
+            "91": 18,
+            "92": 5,
+            "93": 14,
+            "94": 16,
+            "95": 14,
+            "96": 10,
+            "97": 6,
+            "98": 12,
+            "99": 15,
+            "100": 12,
+            "101": 16,
+            "102": 12,
+            "103": 13,
+            "104": 12,
+            "105": 13,
+            "106": 14,
+            "107": 8,
+            "108": 5,
+            "109": 7,
+            "110": 13,
+            "111": 10,
+            "112": 15,
+            "113": 14,
+            "114": 7,
+            "115": 12,
+            "116": 16,
+            "117": 16,
+            "118": 9,
+            "119": 14,
+            "120": 15,
+            "121": 12,
+            "122": 15,
+            "123": 7,
+            "124": 16,
+            "125": 20,
+            "126": 20,
+            "127": 13,
+            "128": 26,
+            "129": 21,
+            "130": 14,
+            "131": 7,
+            "132": 13,
+            "133": 22,
+            "134": 22,
+            "135": 13,
+            "136": 18,
+            "137": 19,
+            "138": 19,
+            "139": 32,
+            "140": 36,
+            "141": 35,
+            "142": 26,
+            "143": 73,
+            "144": 176,
+            "145": 119,
+            "146": 424,
+            "147": 1816,
+            "148": 125,
+            "149": 674,
+            "150": 23076
+          },
+          "outer_anchor_tests": {
+            "20": {
+              "distinct_other_spellings": 9,
+              "mate_fates": {
+                "ambiguous_bases_or_low_quality": 131,
+                "no_ordered_anchors": 27251,
+                "pass": 411
+              },
+              "other_spelling_templates": 14,
+              "other_spellings_on_two_templates": 3,
+              "start_proxies_by_modeled_spelling": {
+                "D6155eef694be6a89c49355": 12,
+                "Da87a072aaba8843af86521": 10,
+                "delete_entire_interval_control": 0,
+                "reference": 34
+              },
+              "templates_conflicting_between_mates": 0,
+              "templates_unique_spelling": {
+                "D6155eef694be6a89c49355": 51,
+                "Da87a072aaba8843af86521": 15,
+                "delete_entire_interval_control": 0,
+                "reference": 331
+              },
+              "templates_with_HQ_span": 411,
+              "word_templates_with_each_outer_model": {
+                "D6155eef694be6a89c49355": {
+                  "D6155eef694be6a89c49355": 51,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                },
+                "Da87a072aaba8843af86521": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 15,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                }
+              }
+            },
+            "24": {
+              "distinct_other_spellings": 7,
+              "mate_fates": {
+                "ambiguous_bases_or_low_quality": 93,
+                "no_ordered_anchors": 27415,
+                "pass": 285
+              },
+              "other_spelling_templates": 10,
+              "other_spellings_on_two_templates": 1,
+              "start_proxies_by_modeled_spelling": {
+                "D6155eef694be6a89c49355": 12,
+                "Da87a072aaba8843af86521": 10,
+                "delete_entire_interval_control": 0,
+                "reference": 19
+              },
+              "templates_conflicting_between_mates": 0,
+              "templates_unique_spelling": {
+                "D6155eef694be6a89c49355": 48,
+                "Da87a072aaba8843af86521": 15,
+                "delete_entire_interval_control": 0,
+                "reference": 212
+              },
+              "templates_with_HQ_span": 285,
+              "word_templates_with_each_outer_model": {
+                "D6155eef694be6a89c49355": {
+                  "D6155eef694be6a89c49355": 48,
+                  "Da87a072aaba8843af86521": 0,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                },
+                "Da87a072aaba8843af86521": {
+                  "D6155eef694be6a89c49355": 0,
+                  "Da87a072aaba8843af86521": 15,
+                  "delete_entire_interval_control": 0,
+                  "reference": 0
+                }
+              }
+            }
+          },
+          "same_mate_short_word_patterns": {
+            "D6155eef694be6a89c49355": 91,
+            "Da87a072aaba8843af86521": 20
+          },
+          "short_word_pairwise_template_intersections": {
+            "D6155eef694be6a89c49355/Da87a072aaba8843af86521": 0
+          },
+          "short_word_templates": {
+            "D6155eef694be6a89c49355": 87,
+            "Da87a072aaba8843af86521": 19
+          }
+        }
+      }
+    }
+  ],
+  "config_sha256": "6bef7516c6853f59b5b7626155c37f122f88d9631fe8569de81f2c5f8c0532d3",
+  "interpretation": "Same local short-read DNA, no cell/long-range phasing, event history, germline exclusion or RNA inference. Unmodeled retained spellings are not assumed to be a particular allele. Reference and alternate intervals have different lengths and read opportunities."
+}

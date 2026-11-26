@@ -5,8 +5,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts' / 'dna_census'))
+import aligned_gaps
 import audit_all
+import gap_context
 import opportunity
+import overlap_spelling
 from test_reduction import exercise
 
 
@@ -14,6 +17,22 @@ class GenomeDNASV(unittest.TestCase):
     def test_joint_evidence_units_across_shards(self):
         with tempfile.TemporaryDirectory() as d:
             exercise(Path(d))
+
+    def test_origin_context_requires_actual_reciprocal_mate(self):
+        gap_context.fixture()
+
+    def test_outer_anchor_comparison_never_joins_mates(self):
+        overlap_spelling.fixture()
+
+    def test_equivalent_alignment_gap_representations(self):
+        aligned_gaps.fixture()  # motif rotations preserve the alternate sequence
+        class Ref:
+            d = {'chr': (5,)}
+            def get(self, path, a, b): return 'AANAA'[a:b]
+        r = Ref()
+        self.assertEqual(aligned_gaps.normalize(r, 'chr', 4, 'I', 1, 'A'), ('chr', 3, 'I', 1, 'A'))
+        self.assertEqual(aligned_gaps.key_for_words(('chr', 4, 'D', 1, '.')), (('chr', 4, 'L'), ('chr', 5, 'R'), ''))
+        self.assertEqual(aligned_gaps.key_for_words(('chr', 4, 'I', 2, 'AC')), (('chr', 4, 'L'), ('chr', 4, 'R'), 'AC'))
 
     def test_same_bases_not_smaller_breadth(self):
         width = opportunity.WIDTH
