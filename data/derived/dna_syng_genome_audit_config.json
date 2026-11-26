@@ -1,0 +1,17 @@
+{
+  "checkpoint_events": 32,
+  "code_sha256": {
+    "audit_all.py": "314262d0edefec80a39b1fc149b8448473357a016d4045529e93dabd8a25eab9",
+    "check_candidates.py": "f32bd710bd72a286f35c20c774045a71d4ec1c8955b02149fff6d45394eaa503",
+    "geometry.py": "13178a3d9947150a337c1c01b88374172f4ffae7662aef10053394c289de1a53",
+    "literal_panel.cpp": "0971ce6b022157b24a209e5bd9793c54db7eebf72a43c9a5bb0d710252ab2b11",
+    "paired_sv.py": "96cb5a81b2bc10e73ece5ff737e700aff55efdd05e171a665397f3c15649e921",
+    "refine.py": "741b6e428a47a3ef4c3750192f756ebab8a64b9a9e1ef8de449b74a476cc6829"
+  },
+  "events": 1423,
+  "genes": "ad58c411b78a113aba68509cf4cba569815d17617dc902d768c0f3283be2e9ad",
+  "joint_sha256": "838c308036b9758b571da0b3820fe5e2e19457c52baf20838b62f4d6474f2be0",
+  "literal_binary_sha256": "b411b9e3ab09456730618add91123a957867921f0f9737c395c15e51cbd7481a",
+  "order_sha256": "cc82216598ab0a7f4f29a853ca08b5c89c0429e134ec00a867da72bff94ac448",
+  "rule": "all primary, template/sequence/start recurrent graph splits with zero whole-library graph normal; retain N-supported and nonprimary separately in joint background; four assemblies, both local BAMs; same sequenced material"
+}

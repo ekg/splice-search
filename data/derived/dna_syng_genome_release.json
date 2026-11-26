@@ -1,0 +1,71 @@
+{
+  "audited_genome_sha256": "66889db04685d3bfb94080b560b2ef9caf7956d4cf93faf59e92216101a6ec38",
+  "breakend_rows": 1482,
+  "host_source_event_tsv_sha256": "843a88618f25f30e8b34cc0f656028157f487b3eaaf52acc22956bd87949509f",
+  "model_rows": 741,
+  "release_files": {
+    "dna_syng_genome_audit_config.json": "2552c2172e2508dd976e639adb7fc47e06a023a277d34f169911bfec5551e208",
+    "dna_syng_genome_breakends.tsv": "140a9b42dcbc67905325b976de4243202b7f7fc1ae99a6c63bb296c2676dba31",
+    "dna_syng_genome_depth_context.json": "96fa8184f9021ce2382ea83d2ebe4e436a281dee7a8279f1a68d51ade5c272a9",
+    "dna_syng_genome_depth_context_config.json": "4e7abb447c174fffde271d1ee6d9a6c9fd33f0b3c67e4b57b078e8765dee84ff",
+    "dna_syng_genome_events.tsv": "ca16a7884a0e8b5f96a2ac55fc402a31f6f8d4c3f16123d5cbd4970fb4a583be",
+    "dna_syng_genome_rna.json": "f1a05b521045f92def42e5710bffbccb99e49b0db931e36898f08abbd9b85a80",
+    "dna_syng_genome_rna.tsv": "4287fd0122cd901e46b9bd3627ce9ad045158a43af4a89537816d97f94d172aa",
+    "dna_syng_genome_rna_config.json": "9a71d4329db85b7bd12ba9dea38bd98256d7537eea64edb037c68595a0dc88fb",
+    "dna_syng_genome_support.json": "8107ad72448a3e1a06f40c3e37c0b0f30ae07c217cb302debd7cc3743fde8260"
+  },
+  "release_script_sha256": "4ec76bf24a573be9dce35db09a33a67efce7876d1ddaf28e5cb8915b77141234",
+  "scope": "April tumour/PBMC WGS model table, internal aggregate only. Pair fields are NA when geometry is inapplicable. Depth and RNA annotations are post-freeze; neither changes the DNA tier.",
+  "strict_nominees": 1423,
+  "support_margins": {
+    "paired_DNA_supported": {
+      "HQ_geometry_pairs_T": {
+        "max": 752,
+        "median": 21.0,
+        "min": 2
+      },
+      "HQ_split_T": {
+        "max": 326,
+        "median": 21.0,
+        "min": 2
+      },
+      "distinct_local_union_T": {
+        "max": 769,
+        "median": 39.0,
+        "min": 2
+      },
+      "graph_templates_T": {
+        "max": 108,
+        "median": 9.0,
+        "min": 3
+      },
+      "weaker_PBMC_min_depth": {
+        "max": 123,
+        "median": 97.0,
+        "min": 34
+      }
+    },
+    "split_supported_pair_geometry_not_testable": {
+      "HQ_split_T": {
+        "max": 352,
+        "median": 28,
+        "min": 3
+      },
+      "distinct_local_union_T": {
+        "max": 428,
+        "median": 33,
+        "min": 4
+      },
+      "graph_templates_T": {
+        "max": 47,
+        "median": 9,
+        "min": 3
+      },
+      "weaker_PBMC_min_depth": {
+        "max": 116,
+        "median": 93,
+        "min": 69
+      }
+    }
+  }
+}

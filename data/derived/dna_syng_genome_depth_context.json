@@ -1,0 +1,519 @@
+{
+  "T_N_peak_flags_per_model": {
+    "T_0_N_0_flagged_ends": 521,
+    "T_1_N_0_flagged_ends": 85,
+    "T_2_N_0_flagged_ends": 135
+  },
+  "all_groups_sha256": {
+    "chr1": {
+      "N": "5655f615867018a34eb3ee53680267e59d69870575f956291f937e6fee2a87fc",
+      "T": "a00a3f2ff3e75de1a1369d923468485d313b389c007cc552a7435cb01caa0203"
+    },
+    "chr10": {
+      "N": "f7849ec8e773e6203a0c5fff66d8c807b46ed1e376fdbc0cbac0006df97d0aa8",
+      "T": "5a42485f266642575cd00164cbb1b0b33523c99f8247dcbd227dbdcb230f0494"
+    },
+    "chr11": {
+      "N": "bc1665ab7a7087fb471abf4199a2d263c3056c577a6e37a3eab25363f68febd3",
+      "T": "de8e17ae404920019e2aee16ef4310e002715c78494911d326a309f456f626ce"
+    },
+    "chr12": {
+      "N": "92462639540ddcb4ebd4e8027927fd29810eb7653bc14efa4d6dd3b1e9fc23b7",
+      "T": "cd8e8233ad1e88fd0b62618064c069d688283fa8713c6f78ec59a4d7fe8c4b55"
+    },
+    "chr13": {
+      "N": "3809109b96b12f2e60893d7df473786b65c0abd6e31dcc93f590397f87faba8f",
+      "T": "ffded80c174292402833704f2045894fc116b1876895ce79fa02430a02b4d33d"
+    },
+    "chr14": {
+      "N": "6917243fd76a98e7c9bcd74061b22030fa95ef948ad617242f3d5759988b6711",
+      "T": "515384b0ed76e967246b0afdd41b7466b8cf9f081905de4de75113786f834897"
+    },
+    "chr15": {
+      "N": "609f30d1b85be5e539e9fdec967b71f1043189103381688956fbfe325bdcb9b6",
+      "T": "78c481b0361c8b070b3d8337f203b6dc769cbf13e68343277853b8e6362fd087"
+    },
+    "chr16": {
+      "N": "9c333750d90b3ff395cfdaf65953638aabe5c1579fabbbb4488d18891cab79b0",
+      "T": "751643d2a4e9c4f5bf1731da300b6133c883f5d808858fc87f4369aaa68c9291"
+    },
+    "chr17": {
+      "N": "2ac1f0894a6cc2f19020930b6acb2788ee6105912af7c48dedbabca8f66b969d",
+      "T": "1936ebb5df2288a7497bcaa198eed24609ed9cb2b17bd06bd459ea4c285a4d50"
+    },
+    "chr18": {
+      "N": "6189a3601a1269546520357306563e4354d2d3f4b9bb0a8e5dc4a7243d707b27",
+      "T": "5583e1830193e75bc498701876f37c0067c50c8d2338e03fe43fffdd9efb0307"
+    },
+    "chr19": {
+      "N": "2a590f160f5bc57c77124aba837cb005ef27deaa780402347db64ebb2a07d7a1",
+      "T": "238379911412eaf37a15532fc1b2e6e53655d0d9eef970beabc5578541ef8dd3"
+    },
+    "chr2": {
+      "N": "c3d5b79be335fcfa3e2c7c78523d90db8d4143e4027b212b59e5ae93b03e756f",
+      "T": "0f898cc374cb09926ee7e809fca40aa4afbac7139f1ec6930e0e26e7015a8dae"
+    },
+    "chr20": {
+      "N": "77465512f5abbc1113e960ab81011ffe1305a8c4659f64a6f262a18d4100fb0b",
+      "T": "67e9d24059a8b61a57537c869c01b242d6556e44939b23894f8bcd232687625c"
+    },
+    "chr21": {
+      "N": "99d8214b3a6459bc94d5628c1e2ccc5368e784d75f10384fb664ba9b3999790c",
+      "T": "8e4b214bf3533d309ec6225d358159ac940b99f0afb2c1998cd27d824ec8286e"
+    },
+    "chr22": {
+      "N": "2135d30832cf4e6397144e28f19e5226d88ebc00da27bf25fbbd01aeb8514e23",
+      "T": "9b92326ebdb6dff26d59b6a179b967ee89c5a315a5caddd92ee1e1fc6b258cbb"
+    },
+    "chr3": {
+      "N": "bd5f6fc0745aa9d224141529ecf92b77e0e0533eca03867f9272859e5c9b93ef",
+      "T": "e124a2d8c01047bd26a9d1bd179a6cabd46465c48ffbf508308136d98917ae44"
+    },
+    "chr4": {
+      "N": "87d60ae1bad4cb6ea72ddcf42665370ddc0a98dc15feb029f0cd9a1b17d33b21",
+      "T": "c62b369a96857a51e4d59e9436e27f9d0fed48eac173176293c168fb7b86113d"
+    },
+    "chr5": {
+      "N": "d68012e40ba78e18821c32501983405bc3c70507da32de142594986a3079d15a",
+      "T": "d023abba636f0c240e954b3a4763d8a8b2e9987d9c5ab86f611291eac8b63f18"
+    },
+    "chr6": {
+      "N": "ccfcc205d3a70a0e7b6d16ebab5a1a05ffbae500443ba9710765e34688623908",
+      "T": "fdea6a1d4219f68ec527d8540f58a5a56aa36ac1dbb11df32106d000067cceb9"
+    },
+    "chr7": {
+      "N": "524946ea251be7ae732d11eae931122067a0a50ced4d942670dd3a0aea009817",
+      "T": "9429a189c84bb2e0b1f3e5bf4be02a06a65c14ec022b779d451ea9017c2b776f"
+    },
+    "chr8": {
+      "N": "ea673e5a5f67f2723815899fd7e6702794a6bf870e91def8163bf4577fb663a0",
+      "T": "0d96b28f98f617969824f5b06936c5e1014ae52b3478e429b168e93ecf3596a1"
+    },
+    "chr9": {
+      "N": "46bd27ea11be5ccb0bf972bf75389129346f53bdd1e72211e114421ef1e17bf0",
+      "T": "7dd4e6b0d6dac54d46c27d4582be7be38e56c519eebf19ae74168bd5fa62150d"
+    },
+    "chrX": {
+      "N": "224bc143e71665c58271f119afa19335187e2938a0a9bae2cd952c42025a1f26",
+      "T": "d0336c9bfe5a6ce9ad544894d60c24a729fbed945866b0206b15100ae5482efd"
+    }
+  },
+  "cfg": "4e7abb447c174fffde271d1ee6d9a6c9fd33f0b3c67e4b57b078e8765dee84ff",
+  "chr6_partner_cut_range_for_chr18_fixed_peak": [
+    61593051,
+    61595291
+  ],
+  "existing_chr18_peak_incident_model_class": {
+    "cis_backtrack": 5,
+    "cis_flip": 62,
+    "cis_skip": 8,
+    "trans": 52
+  },
+  "interchromosomal_chromosome_pairs": {
+    "chr1 / chr12": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr1 / chr17": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr1 / chr19": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chr12": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chr2": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chr20": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chr21": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chr4": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr10 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr11 / chr17": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr11 / chr19": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr11 / chr4": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr11 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr11 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr13": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr17": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr3": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr4": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chr9": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr12 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr13 / chr2": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr13 / chr20": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr13 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr13 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr14 / chr16": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr14 / chr2": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr14 / chr20": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 2,
+      "premeasured_chr18_peak": 0
+    },
+    "chr14 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr14 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr15 / chr2": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr15 / chr21": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr17 / chr18": {
+      "T_any_narrow": 2,
+      "T_both_narrow": 0,
+      "models": 2,
+      "premeasured_chr18_peak": 2
+    },
+    "chr17 / chr22": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr17 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr17 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 5,
+      "premeasured_chr18_peak": 0
+    },
+    "chr17 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 2,
+      "premeasured_chr18_peak": 0
+    },
+    "chr18 / chr19": {
+      "T_any_narrow": 1,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 1
+    },
+    "chr18 / chr2": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr18 / chr6": {
+      "T_any_narrow": 54,
+      "T_both_narrow": 42,
+      "models": 64,
+      "premeasured_chr18_peak": 48
+    },
+    "chr18 / chr8": {
+      "T_any_narrow": 1,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 1
+    },
+    "chr18 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr19 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr19 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 2,
+      "premeasured_chr18_peak": 0
+    },
+    "chr2 / chr20": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr2 / chr4": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr2 / chr6": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 21,
+      "premeasured_chr18_peak": 0
+    },
+    "chr2 / chr7": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr2 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 16,
+      "premeasured_chr18_peak": 0
+    },
+    "chr20 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 3,
+      "premeasured_chr18_peak": 0
+    },
+    "chr21 / chr5": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr21 / chr6": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr3 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr4 / chr7": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr4 / chr9": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 6,
+      "premeasured_chr18_peak": 0
+    },
+    "chr5 / chr6": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr5 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 2,
+      "premeasured_chr18_peak": 0
+    },
+    "chr6 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr7 / chr8": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    },
+    "chr7 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 4,
+      "premeasured_chr18_peak": 0
+    },
+    "chr8 / chrX": {
+      "T_any_narrow": 0,
+      "T_both_narrow": 0,
+      "models": 1,
+      "premeasured_chr18_peak": 0
+    }
+  },
+  "interpretation": "Overlapping peaks, nearby oriented cuts and chromosome-pair counts are not phase, independent mutation counts or proof of chromothripsis. Merged local intervals, not a genome-wide CN segmentation. A short-template-rich peak may arise biologically or technically. A model outside flagged peaks is not thereby validated.",
+  "supported_models": 741,
+  "tier_counts_context": {
+    "paired_DNA_supported": {
+      "N_any_narrow_peak": 0,
+      "T_any_and_N_evaluable_neither": 168,
+      "T_any_narrow_peak": 168,
+      "T_two_narrow_peaks": 87,
+      "both_N_ends_evaluable": 671,
+      "both_T_ends_evaluable": 669,
+      "models": 672,
+      "premeasured_chr18_peak_any_end": 83,
+      "premeasured_chr18_peak_both_ends": 0
+    },
+    "split_supported_pair_geometry_not_testable": {
+      "N_any_narrow_peak": 0,
+      "T_any_and_N_evaluable_neither": 52,
+      "T_any_narrow_peak": 52,
+      "T_two_narrow_peaks": 48,
+      "both_N_ends_evaluable": 69,
+      "both_T_ends_evaluable": 69,
+      "models": 69,
+      "premeasured_chr18_peak_any_end": 44,
+      "premeasured_chr18_peak_both_ends": 43
+    }
+  },
+  "tsv_sha256": "140a9b42dcbc67905325b976de4243202b7f7fc1ae99a6c63bb296c2676dba31",
+  "wider_vs_short_window_depth_checks_not_new_evidence": {
+    "N:mean_changed_with_width": 0,
+    "N:min_changed_with_width": 0,
+    "T:mean_changed_with_width": 0,
+    "T:min_changed_with_width": 0
+  }
+}

@@ -11,6 +11,8 @@ import gap_context
 import nomination_summary
 import opportunity
 import overlap_spelling
+import rna_after_audit
+import sv_depth_context
 from test_reduction import exercise
 
 
@@ -27,6 +29,12 @@ class GenomeDNASV(unittest.TestCase):
         self.assertEqual(at(['A'], ['A']), 'same_gene_only')
         self.assertEqual(at(['A', 'B'], ['A']), 'different_labels_without_5to3_pair')
         self.assertEqual(at(['A', 'B'], ['A'], [('B', 'A')]), 'at_least_one_distinct_5to3_pair')
+
+    def test_coupled_cuts_and_one_transcript_per_RNA_arm(self):
+        rna_after_audit.fixture()
+
+    def test_narrow_peak_is_not_a_broad_gain_or_a_zero_opportunity_negative(self):
+        sv_depth_context.fixture()
 
     def test_origin_context_requires_actual_reciprocal_mate(self):
         gap_context.fixture()

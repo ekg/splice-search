@@ -1,0 +1,38 @@
+{
+  "DNA_audit_sha256": "66889db04685d3bfb94080b560b2ef9caf7956d4cf93faf59e92216101a6ec38",
+  "GENCODE_v37": "ad58c411b78a113aba68509cf4cba569815d17617dc902d768c0f3283be2e9ad",
+  "RNA_tables": {
+    "BG_F1": {
+      "retained_rows": 11,
+      "source_sha256": "709430740045dcdfee92c6e04ab4800200f1203b411d3d92cc2bae6885118b72"
+    },
+    "BG_F2": {
+      "retained_rows": 26,
+      "source_sha256": "775f4d5607f824d232da7fb4a47835d765605cddbc3c3fd0f9b9c5579b3165f0"
+    },
+    "BG_F3": {
+      "retained_rows": 191,
+      "source_sha256": "e70c9be3aeb6e4bd4515302b1c960d06f71ac16a175567cb3b8fd2d6fa749954"
+    },
+    "BG_F4": {
+      "retained_rows": 62,
+      "source_sha256": "16cd3e536c92116f0c74bd9e1b19f9c3812667d0a4ab2cd9a6458999c4703928"
+    },
+    "BG_L1": {
+      "retained_rows": 104,
+      "source_sha256": "3aa57ffabff4751f4c2471025650541ee23f625bc4b21ff129e29a0ae166eea8"
+    },
+    "PER_S10": {
+      "retained_rows": 292,
+      "source_sha256": "ee153571b4fe98a07508b74b50d26c908d1e3dc980ef605ce65d5284e3300653"
+    },
+    "PER_S11": {
+      "retained_rows": 395,
+      "source_sha256": "37aab8f6cdac9343678f37978e17f3d1a6a6d993edba0632a8c94f52e8b24f3c"
+    }
+  },
+  "code_sha256": "2a14a2f2447ca486305b7082a56b2f4e8eb2f15e57974a090a0b1fa2187a7e42",
+  "per_event_export_sha256": "843a88618f25f30e8b34cc0f656028157f487b3eaaf52acc22956bd87949509f",
+  "scope": "Only after accepted whole-WGS DNA tiers. Exact whole gene labels, simple sense/traversable retained sides with each DNA cut and RNA retained base spanned by a common parental transcript on that arm, OR both RNA retained bases at one coupled no-insert DNA cut pair. Do not treat nearest/parenthetical gene labels alone as matches. Reading frame from individual submitted RNA caller row only. No raw RNA read recount.",
+  "word_and_traversal_helpers": "1b233ef91792ebed7e9277821bcdfc38f5124aea9b08c30de3ac9afaec1ccff8"
+}

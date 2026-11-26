@@ -1,0 +1,6 @@
+{
+  "audit": "66889db04685d3bfb94080b560b2ef9caf7956d4cf93faf59e92216101a6ec38",
+  "existing_gap_peak_receipt": "074087aa823722a572022df5ef759d131cdfa89a29f828c4c835b5f823384387",
+  "scope": "Post-audit context on every supported GRCh38 retained end; no reselection or change to the frozen tiers. Per role, MQ/BQ20 overlap-suppressed depth. Core median on 20 bp across interbase cut vs pooled 1-5 kb flanks. Evaluable if both flanks contribute >=2kb and pooled median >=20. Flag if median core >=max(300,5x flank) and retained base lies in a contiguous depth run at least that high, bounded both sides and <=2 kb long. A descriptive flag, neither absolute CN, contamination, nor evidence of a particular mechanism.",
+  "source": "502bd481edfbbea7f6dffe73f6dd6693ec883dbc5b936d7f8f5a5a1a74214bed"
+}

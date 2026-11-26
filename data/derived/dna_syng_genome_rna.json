@@ -1,0 +1,396 @@
+{
+  "DNA_models_with_any_side_and_strand_traversal": 26,
+  "DNA_models_with_exact_label_row": 21,
+  "DNA_models_with_literal_RNA_consensus": 18,
+  "DNA_models_with_literal_reported_split_and_no_checked_ordinary_word": 18,
+  "DNA_models_with_matching_prior_blind_recurrent_IsoSeq_window": 1,
+  "DNA_models_with_transcript_consistent_or_direct_RNA": 19,
+  "available_retained_tables": {
+    "BG_F1": {
+      "retained_rows": 11,
+      "source_sha256": "709430740045dcdfee92c6e04ab4800200f1203b411d3d92cc2bae6885118b72"
+    },
+    "BG_F2": {
+      "retained_rows": 26,
+      "source_sha256": "775f4d5607f824d232da7fb4a47835d765605cddbc3c3fd0f9b9c5579b3165f0"
+    },
+    "BG_F3": {
+      "retained_rows": 191,
+      "source_sha256": "e70c9be3aeb6e4bd4515302b1c960d06f71ac16a175567cb3b8fd2d6fa749954"
+    },
+    "BG_F4": {
+      "retained_rows": 62,
+      "source_sha256": "16cd3e536c92116f0c74bd9e1b19f9c3812667d0a4ab2cd9a6458999c4703928"
+    },
+    "BG_L1": {
+      "retained_rows": 104,
+      "source_sha256": "3aa57ffabff4751f4c2471025650541ee23f625bc4b21ff129e29a0ae166eea8"
+    },
+    "PER_S10": {
+      "retained_rows": 292,
+      "source_sha256": "ee153571b4fe98a07508b74b50d26c908d1e3dc980ef605ce65d5284e3300653"
+    },
+    "PER_S11": {
+      "retained_rows": 395,
+      "source_sha256": "37aab8f6cdac9343678f37978e17f3d1a6a6d993edba0632a8c94f52e8b24f3c"
+    }
+  },
+  "compatible_RNA_TSV_sha256": "4287fd0122cd901e46b9bd3627ce9ad045158a43af4a89537816d97f94d172aa",
+  "compatible_RNA_signatures_assigned_to_multiple_supported_DNA": 0,
+  "events": {
+    "D0a236924e476edda8a26c6": {
+      "compatible_libraries": [
+        "BG_L1"
+      ],
+      "literal_libraries": [
+        "BG_L1"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_L1"
+      ]
+    },
+    "D0c9186b1f13b69c69db549": {
+      "compatible_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ]
+    },
+    "D230fe28385addf09eeb087": {
+      "compatible_libraries": [
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D32caff889cf829a4f19e54": {
+      "compatible_libraries": [
+        "BG_F4"
+      ],
+      "literal_libraries": [
+        "BG_F4"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F4"
+      ]
+    },
+    "D39b733721f63d3546c7615": {
+      "compatible_libraries": [
+        "BG_F1",
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F1",
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F1",
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D3ea83f588a70c80fb9f3a2": {
+      "compatible_libraries": [
+        "BG_F1",
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D6f540577295ddee76e7cc9": {
+      "compatible_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D77ecb23fd56f6d9087a3af": {
+      "compatible_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D8a5975f7a2ea42604c45ae": {
+      "compatible_libraries": [
+        "BG_F3",
+        "BG_L1"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "BG_L1"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "BG_L1"
+      ]
+    },
+    "D92e59a6b2f2f94aa60ec2c": {
+      "compatible_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "D9b4838595a1274730b1ae3": {
+      "compatible_libraries": [
+        "BG_L1"
+      ],
+      "literal_libraries": [
+        "BG_L1"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_L1"
+      ]
+    },
+    "Daf7dc97c6caf7c57fb0650": {
+      "compatible_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "Dc6f5cee42a2875dc3ecc21": {
+      "compatible_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "Dcd6efb23522fc604196a89": {
+      "compatible_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ],
+      "literal_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F2",
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10"
+      ]
+    },
+    "Dce8e19052cf02dbe0498f8": {
+      "compatible_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "Ddb651af73ae2b95c6ca251": {
+      "compatible_libraries": [
+        "PER_S10"
+      ],
+      "literal_libraries": [
+        "PER_S10"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "PER_S10"
+      ]
+    },
+    "Df080a382c4d901d14179b7": {
+      "compatible_libraries": [
+        "BG_F3",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [],
+      "literal_split_no_ordinary_word_libraries": []
+    },
+    "Dfce94d15576e40af1d33dc": {
+      "compatible_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "BG_F3",
+        "BG_F4",
+        "BG_L1",
+        "PER_S10",
+        "PER_S11"
+      ]
+    },
+    "Dfd4662ae78c2f4386244ac": {
+      "compatible_libraries": [
+        "PER_S10"
+      ],
+      "literal_libraries": [
+        "PER_S10"
+      ],
+      "literal_split_no_ordinary_word_libraries": [
+        "PER_S10"
+      ]
+    }
+  },
+  "interpretation": "Different RNA coordinates can represent processing of one DNA junction. Same-splice agreement between a deposited consensus and reference flanks, plus reported split fields, is not a new raw RNA read count. No retained row/word is not a biological negative. A match in another lesion is RNA context, not DNA proof in that lesion. No identified protein or treatment conclusion.",
+  "pc_transcript_fasta_sha256": "6796fe16678cbe05b2014e31e37fb4c97e96d38d4b36ce4437ae69a486527e8d",
+  "prior_blind_1pct_IsoSeq_ledger_sha256": {
+    "ledger": "6bbbb592a6da4794cb28cbda396321db7b5d38a034ee6ea01db5a39894e89284",
+    "windows": "3d746ba0099abe65a3e9822d9fb903a28a7f93004193f3df60a39ecee41f5b33"
+  },
+  "scope": "Only after accepted whole-WGS DNA tiers. Exact whole gene labels, simple sense/traversable retained sides with each DNA cut and RNA retained base spanned by a common parental transcript on that arm, OR both RNA retained bases at one coupled no-insert DNA cut pair. Do not treat nearest/parenthetical gene labels alone as matches. Reading frame from individual submitted RNA caller row only. No raw RNA read recount.",
+  "source_config_sha256": "9a71d4329db85b7bd12ba9dea38bd98256d7537eea64edb037c68595a0dc88fb",
+  "supported_DNA_models_checked": 741,
+  "those_with_at_least_two_reporting_libraries": 13,
+  "unavailable": [
+    "BG_L2"
+  ],
+  "unique_compatible_RNA_signatures": 42
+}
