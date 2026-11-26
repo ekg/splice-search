@@ -10,7 +10,7 @@ In the [bounded pilot](dna-syng-breakend-pilot.md), 12 Mb in two RNA-informed wi
 
 Those windows were not random, and their yields cannot be multiplied up to estimate a genome-wide SV burden. The requested census therefore **changes which molecules enter the search**, not just which gene names are reported.
 
-## Whole-library DNA scan complete; joint event census underway (2026-11-26)
+## Whole-library scan and genome-wide junction nomination complete (2026-11-26)
 
 - **Both original April WGS FASTQ mate pairs, in their entirety:** tumour and matched PBMC, four gzip files, approximately 319 GB compressed in total. Every intact fragment enters in sequenced orientation. No window, transcript, candidate list, MAPQ, mate-location or requirement that the read aligned to GRCh38. No August duplicate delivery. This is not just passing a chromosome whitelist to a BAM caller. Identity/consistency and source receipts are inherited from the [paired intake](longitudinal-first-checkpoint.md); no new patient diplotype is assumed.
 - **Same frozen SYNG scanner and four-assembly reference:** GRCh38, CHM13 and HG00097 haplotypes 1 and 2. Genome-wide refers to the **patient data searched**, not use of every HPRC donor. No sequence is appended. On each sequenced mate separately, the scanner looks for two ordered uniquely addressed arms made of signed graph nodes and tests for an ordinary single-path explanation on all four axes. The strict thresholds and original-base refinement are [specified here](dna-syng-breakend-pilot.md#how-the-pilot-works). The first 250,000 pairs *per role* must reproduce the previously accepted byte stream, observation file and graph counters exactly; that is a handoff test, **not the stopping point**.
@@ -28,7 +28,24 @@ Those windows were not random, and their yields cannot be multiplied up to estim
 | Single-mate split observations for base-level review | 3,983,575 | 3,579,458 |
 | Discordant mate-pair observations for review | 4,469,243 | 3,414,162 |
 
-The last two rows are observations **after removing ordinary-path alternatives**, not distinct rearrangements, somatic calls or genes. They must not be added, nor the PBMC totals subtracted from the tumour totals. The two libraries have different denominators and many fragments can report the same allele. The follow-up has accepted both full input receipts and is reconciling exact sequences, equivalent cuts and distinct templates across all shards before comparing tumour and PBMC **at the same junction**. The genome-wide event totals await that comparison and the per-candidate checks.
+The last two rows are observations **after removing ordinary-path alternatives**, not distinct rearrangements, somatic calls or genes. They must not be added, nor the PBMC totals subtracted from the tumour totals. The two libraries have different denominators and many fragments can report the same allele. Joint reconciliation used both complete inputs to compare tumour and PBMC **at the same DNA junction**.
+
+### Which structural junctions did the whole-genome graph search nominate?
+
+**1,423 distinct exact junction models on the primary chromosomes met the tumour recurrence gate and had zero matching PBMC graph-split templates. All 1,423 entered the specificity and matched-DNA audit.** Each required ≥3 tumour template names, ≥2 different mate sequences and ≥2 alignment-start proxies, with joint treatment of equivalent cuts. The breakends collectively touched all 24 nuclear chromosomes. These are nominated local adjacencies, **not 1,423 confirmed somatic SVs, fusion transcripts, or independent rearrangement events**. [Frozen counts, thresholds and post-nomination annotation](../data/derived/dna_syng_genome_nominations.json) · [joint background and control comparison](../data/derived/dna_syng_genome_joint.json).
+
+| Signature on the sequenced mate | Nominated models |
+|---|---:|
+| Same-chromosome strand flip (inversion-like) | 632 |
+| Cross-chromosome join | 480 |
+| Same-chromosome backtrack (duplication-like) | 161 |
+| Same-chromosome forward skip (deletion-like) | 150 |
+
+**A gene-fusion filter would discard most of this census.** With GENCODE v37 transcript spans annotated *after* nomination, 495 had neither retained end in an annotated transcript and 540 had only one. Of the remaining 388, 53 connected only the same annotated gene, 115 had different gene labels without a compatible 5′→3′ pair, and 220 had at least one such compatible pair. None of these labels is evidence of expression. These categories describe the representative DNA cuts, not every possible isoform.
+
+**Background matters:** 18,464 other recurrent primary-axis tumour split models also had a matching PBMC split, so they did not enter the strict tumour-only audit. Another 41 recurrent tumour-only split models had at least one nonprimary end. For the 1,423 nominees, 477 had exactly three tumour templates; 386 had ten or more. There were also 991 recurrent primary-axis tumour-only *discordant-mate neighbourhoods* (1-kb bins at both ends). Bins can split or combine events and can point to a junction already seen on a split mate; do not add 991 to 1,423.
+
+**Calibration:** the whole-genome scan recovered the known FGFR3–TACC3 backtrack on five tumour templates with five different mate sequences and five start proxies, versus zero in PBMC; the same five equivalent cut placements were preserved. All 28 noncontrol pilot models were rediscovered. One earlier nomination had matching PBMC graph evidence in the full stream, leaving 27 in the strict list, including all nine previously supported pilot joins. Thus **1,395** of the 1,423 nominations are outside the 28 pilot models and the FGFR3 control. This is rediscovery in the same WGS, not independent validation. The frozen four-assembly sequence check has run; local split alignments, observed mate pairs, exact alternate words, and depth at both breakends determine the final support tiers.
 
 ### Where do both DNA samples have depth?
 
@@ -77,4 +94,4 @@ These molecules do **not** establish two chromosomal SVs, focal copy number, or 
 
 ### Host handoff
 
-`R=/moosefs/erikg/fgfr3-tacc3`. Public reference remains under `$R/indexes/syng/hprc-r2-four-k31-v1`; aggregate receipts and `BOARD.md` under `$R/results/dna-syng-genome-v1/`; template evidence and sample checkpoints under `$R/scratch/longitudinal-v1/host-private/dna-syng-v1/whole-genome-v1/` (`0700`). New scripts in `scripts/dna_census/`. No external release. Managed processes without a wall-clock kill timer; joint ceiling 32 CPUs including native pools. `finish_after_scan.py` has verified both whole-role EOF receipts and released `reconcile.py finish`. It checks the positive control before `audit_all.py` runs on the entire eligible list. A producer exit without the two hashed whole-role receipts would have held the handoff. The read scan and the complementary aligned-gap survey are complete; genome-wide **graph event counts** are not the raw scan counts.
+`R=/moosefs/erikg/fgfr3-tacc3`. Public reference remains under `$R/indexes/syng/hprc-r2-four-k31-v1`; aggregate receipts and `BOARD.md` under `$R/results/dna-syng-genome-v1/`; template evidence and sample checkpoints under `$R/scratch/longitudinal-v1/host-private/dna-syng-v1/whole-genome-v1/` (`0700`). New scripts in `scripts/dna_census/`. No external release. Managed processes without a wall-clock kill timer; joint ceiling 32 CPUs including native pools. `finish_after_scan.py` verified both whole-role EOF receipts. `reconcile.py finish` passed its positive control and sealed `joint-background.json`; `audit_all.py` is checking the entire frozen eligible list (1,423, including the control). The read scan, graph nomination, and complementary aligned-gap survey are complete; the graph **support tiers** are a separate result.

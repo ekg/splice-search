@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts' / 'dna_ce
 import aligned_gaps
 import audit_all
 import gap_context
+import nomination_summary
 import opportunity
 import overlap_spelling
 from test_reduction import exercise
@@ -17,6 +18,15 @@ class GenomeDNASV(unittest.TestCase):
     def test_joint_evidence_units_across_shards(self):
         with tempfile.TemporaryDirectory() as d:
             exercise(Path(d))
+
+    def test_nomination_annotation_is_one_partition_per_event(self):
+        def at(left, right, compatible=()):
+            return nomination_summary.context({'genes1':left, 'genes2':right, 'orientation_compatible_5prime_3prime_gene_pairs':compatible})
+        self.assertEqual(at([], []), 'neither_end_in_transcript')
+        self.assertEqual(at([], ['A']), 'one_end_in_transcript')
+        self.assertEqual(at(['A'], ['A']), 'same_gene_only')
+        self.assertEqual(at(['A', 'B'], ['A']), 'different_labels_without_5to3_pair')
+        self.assertEqual(at(['A', 'B'], ['A'], [('B', 'A')]), 'at_least_one_distinct_5to3_pair')
 
     def test_origin_context_requires_actual_reciprocal_mate(self):
         gap_context.fixture()

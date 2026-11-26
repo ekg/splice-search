@@ -1,0 +1,947 @@
+{
+  "bindings": [
+    "f2073d02068f901df7bd6854cf22fa53c0960c8bb7d68be42c3f8fcf1f5914d3",
+    "543395189c7af74b57cdc401b6a51df72b812c719c37c244e78a2a071b305753"
+  ],
+  "fates": {
+    "N": {
+      "base_resolved_rows": 1450936,
+      "not_base_resolved": 2128522,
+      "pair_rows": 3434936,
+      "panel_alternative": 617195,
+      "rows": 7631589
+    },
+    "T": {
+      "base_resolved_rows": 2200603,
+      "not_base_resolved": 1782972,
+      "pair_rows": 4483785,
+      "panel_alternative": 534988,
+      "rows": 9002348
+    }
+  },
+  "input_role_pairs": {
+    "N": 1276345458,
+    "T": 1025285993
+  },
+  "joint_counts": {
+    "P:N_only": 3011571,
+    "P:T_only": 3946106,
+    "P:both": 9716,
+    "P:primary_False": 19936,
+    "P:primary_True": 6947457,
+    "P:recurrent_T_T_only:primary_False": 25,
+    "P:recurrent_T_T_only:primary_True": 991,
+    "P:recurrent_T_both:primary_False": 412,
+    "P:recurrent_T_both:primary_True": 5363,
+    "P:templates_T_0_N_1": 2711156,
+    "P:templates_T_0_N_10+": 31,
+    "P:templates_T_0_N_2": 271226,
+    "P:templates_T_0_N_3-4": 28651,
+    "P:templates_T_0_N_5-9": 507,
+    "P:templates_T_10+_N_0": 251,
+    "P:templates_T_10+_N_1": 9,
+    "P:templates_T_10+_N_10+": 1074,
+    "P:templates_T_10+_N_2": 26,
+    "P:templates_T_10+_N_3-4": 70,
+    "P:templates_T_10+_N_5-9": 396,
+    "P:templates_T_1_N_0": 3529973,
+    "P:templates_T_1_N_1": 986,
+    "P:templates_T_1_N_10+": 54,
+    "P:templates_T_1_N_2": 487,
+    "P:templates_T_1_N_3-4": 491,
+    "P:templates_T_1_N_5-9": 343,
+    "P:templates_T_2_N_0": 377619,
+    "P:templates_T_2_N_1": 384,
+    "P:templates_T_2_N_10+": 79,
+    "P:templates_T_2_N_2": 283,
+    "P:templates_T_2_N_3-4": 444,
+    "P:templates_T_2_N_5-9": 377,
+    "P:templates_T_3-4_N_0": 37705,
+    "P:templates_T_3-4_N_1": 304,
+    "P:templates_T_3-4_N_10+": 205,
+    "P:templates_T_3-4_N_2": 300,
+    "P:templates_T_3-4_N_3-4": 535,
+    "P:templates_T_3-4_N_5-9": 600,
+    "P:templates_T_5-9_N_0": 558,
+    "P:templates_T_5-9_N_1": 128,
+    "P:templates_T_5-9_N_10+": 606,
+    "P:templates_T_5-9_N_2": 182,
+    "P:templates_T_5-9_N_3-4": 455,
+    "P:templates_T_5-9_N_5-9": 898,
+    "S:N_only": 760669,
+    "S:T_only": 1469992,
+    "S:both": 28451,
+    "S:primary_False": 20047,
+    "S:primary_True": 2239065,
+    "S:recurrent_T_T_only:primary_False": 41,
+    "S:recurrent_T_T_only:primary_True": 1423,
+    "S:recurrent_T_both:primary_False": 2513,
+    "S:recurrent_T_both:primary_True": 18464,
+    "S:templates_T_0_N_1": 704469,
+    "S:templates_T_0_N_10+": 476,
+    "S:templates_T_0_N_2": 50296,
+    "S:templates_T_0_N_3-4": 4850,
+    "S:templates_T_0_N_5-9": 578,
+    "S:templates_T_10+_N_0": 386,
+    "S:templates_T_10+_N_1": 21,
+    "S:templates_T_10+_N_10+": 11616,
+    "S:templates_T_10+_N_2": 30,
+    "S:templates_T_10+_N_3-4": 190,
+    "S:templates_T_10+_N_5-9": 1543,
+    "S:templates_T_1_N_0": 1347918,
+    "S:templates_T_1_N_1": 2514,
+    "S:templates_T_1_N_10+": 447,
+    "S:templates_T_1_N_2": 916,
+    "S:templates_T_1_N_3-4": 633,
+    "S:templates_T_1_N_5-9": 438,
+    "S:templates_T_2_N_0": 111664,
+    "S:templates_T_2_N_1": 858,
+    "S:templates_T_2_N_10+": 306,
+    "S:templates_T_2_N_2": 437,
+    "S:templates_T_2_N_3-4": 427,
+    "S:templates_T_2_N_5-9": 389,
+    "S:templates_T_3-4_N_0": 9581,
+    "S:templates_T_3-4_N_1": 441,
+    "S:templates_T_3-4_N_10+": 580,
+    "S:templates_T_3-4_N_2": 380,
+    "S:templates_T_3-4_N_3-4": 548,
+    "S:templates_T_3-4_N_5-9": 792,
+    "S:templates_T_5-9_N_0": 443,
+    "S:templates_T_5-9_N_1": 151,
+    "S:templates_T_5-9_N_10+": 2189,
+    "S:templates_T_5-9_N_2": 209,
+    "S:templates_T_5-9_N_3-4": 563,
+    "S:templates_T_5-9_N_5-9": 1833
+  },
+  "pair_fates": {
+    "N": {
+      "ordinary_panel_alternative": 20774,
+      "review": 3414162
+    },
+    "T": {
+      "ordinary_panel_alternative": 14542,
+      "review": 4469243
+    }
+  },
+  "pair_warning": "1-kb cells on both breakends are not nucleotide joins; cells can split one SV or contain several; never add pair-cell totals to split models",
+  "pilot_ids_not_recovered_as_exact_model": [],
+  "pilot_recovered_after_unrestricted_nominations": {
+    "D02da3a2afa964b06e0daf1": {
+      "id": "D02da3a2afa964b06e0daf1",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 7,
+          "reps": [
+            3
+          ],
+          "rows": 7,
+          "seqs": 5,
+          "starts": 5
+        }
+      }
+    },
+    "D0a236924e476edda8a26c6": {
+      "id": "D0a236924e476edda8a26c6",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 16,
+          "reps": [
+            2
+          ],
+          "rows": 16,
+          "seqs": 9,
+          "starts": 10
+        }
+      }
+    },
+    "D0bd879ca61fd1ece79de16": {
+      "id": "D0bd879ca61fd1ece79de16",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 14,
+          "reps": [
+            1
+          ],
+          "rows": 14,
+          "seqs": 10,
+          "starts": 10
+        }
+      }
+    },
+    "D1165797337742795bbe840": {
+      "id": "D1165797337742795bbe840",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "trans"
+          ],
+          "names": 6,
+          "reps": [
+            6
+          ],
+          "rows": 6,
+          "seqs": 6,
+          "starts": 6
+        }
+      }
+    },
+    "D16667aad81cb6e09ab60ea": {
+      "id": "D16667aad81cb6e09ab60ea",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 1,
+          "reps": [
+            1
+          ],
+          "rows": 1,
+          "seqs": 1,
+          "starts": 1
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 8,
+          "reps": [
+            1
+          ],
+          "rows": 8,
+          "seqs": 6,
+          "starts": 7
+        }
+      }
+    },
+    "D178832989342341939b3c8": {
+      "id": "D178832989342341939b3c8",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "trans"
+          ],
+          "names": 15,
+          "reps": [
+            5
+          ],
+          "rows": 16,
+          "seqs": 15,
+          "starts": 15
+        }
+      }
+    },
+    "D2907f807d20180db9af36b": {
+      "id": "D2907f807d20180db9af36b",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_skip"
+          ],
+          "names": 19,
+          "reps": [
+            35
+          ],
+          "rows": 19,
+          "seqs": 14,
+          "starts": 14
+        }
+      }
+    },
+    "D32caff889cf829a4f19e54": {
+      "id": "D32caff889cf829a4f19e54",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 34,
+          "reps": [
+            4
+          ],
+          "rows": 34,
+          "seqs": 23,
+          "starts": 24
+        }
+      }
+    },
+    "D3ea83f588a70c80fb9f3a2": {
+      "id": "D3ea83f588a70c80fb9f3a2",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 33,
+          "reps": [
+            1
+          ],
+          "rows": 33,
+          "seqs": 25,
+          "starts": 26
+        }
+      }
+    },
+    "D40f1098920a8a5ab9d71e3": {
+      "id": "D40f1098920a8a5ab9d71e3",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 13,
+          "reps": [
+            1
+          ],
+          "rows": 14,
+          "seqs": 11,
+          "starts": 11
+        }
+      }
+    },
+    "D431a0d6b54b0527a8bb584": {
+      "id": "D431a0d6b54b0527a8bb584",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_skip"
+          ],
+          "names": 12,
+          "reps": [
+            2
+          ],
+          "rows": 12,
+          "seqs": 7,
+          "starts": 8
+        }
+      }
+    },
+    "D4e449a9fe07d03ad801f37": {
+      "id": "D4e449a9fe07d03ad801f37",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 12,
+          "reps": [
+            1
+          ],
+          "rows": 12,
+          "seqs": 10,
+          "starts": 10
+        }
+      }
+    },
+    "D5db4e77b2b1c27a64a6290": {
+      "id": "D5db4e77b2b1c27a64a6290",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 17,
+          "reps": [
+            1
+          ],
+          "rows": 17,
+          "seqs": 12,
+          "starts": 13
+        }
+      }
+    },
+    "D5f03c95154a27fa588142c": {
+      "id": "D5f03c95154a27fa588142c",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 21,
+          "reps": [
+            1
+          ],
+          "rows": 21,
+          "seqs": 16,
+          "starts": 18
+        }
+      }
+    },
+    "D5f5eb3673f8090b49a0ad9": {
+      "id": "D5f5eb3673f8090b49a0ad9",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_skip"
+          ],
+          "names": 4,
+          "reps": [
+            4
+          ],
+          "rows": 4,
+          "seqs": 4,
+          "starts": 4
+        }
+      }
+    },
+    "D6d788f24222a5c585c30a0": {
+      "id": "D6d788f24222a5c585c30a0",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 13,
+          "reps": [
+            2
+          ],
+          "rows": 13,
+          "seqs": 12,
+          "starts": 10
+        }
+      }
+    },
+    "D6f540577295ddee76e7cc9": {
+      "id": "D6f540577295ddee76e7cc9",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 25,
+          "reps": [
+            5
+          ],
+          "rows": 25,
+          "seqs": 17,
+          "starts": 20
+        }
+      }
+    },
+    "D845c135fc7984d5a4aa071": {
+      "id": "D845c135fc7984d5a4aa071",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_skip"
+          ],
+          "names": 55,
+          "reps": [
+            1
+          ],
+          "rows": 55,
+          "seqs": 41,
+          "starts": 38
+        }
+      }
+    },
+    "D9751a2e12688729fd89044": {
+      "id": "D9751a2e12688729fd89044",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "trans"
+          ],
+          "names": 14,
+          "reps": [
+            2
+          ],
+          "rows": 14,
+          "seqs": 12,
+          "starts": 13
+        }
+      }
+    },
+    "Dab69b60aad40ec235a6f4a": {
+      "id": "Dab69b60aad40ec235a6f4a",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 21,
+          "reps": [
+            2
+          ],
+          "rows": 21,
+          "seqs": 19,
+          "starts": 19
+        }
+      }
+    },
+    "Daf7dc97c6caf7c57fb0650": {
+      "id": "Daf7dc97c6caf7c57fb0650",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 33,
+          "reps": [
+            1
+          ],
+          "rows": 33,
+          "seqs": 22,
+          "starts": 22
+        }
+      }
+    },
+    "Db1705e5638b6c94bb80371": {
+      "id": "Db1705e5638b6c94bb80371",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 8,
+          "reps": [
+            1
+          ],
+          "rows": 8,
+          "seqs": 6,
+          "starts": 6
+        }
+      }
+    },
+    "Ddb8ab653c12c38a185890e": {
+      "id": "Ddb8ab653c12c38a185890e",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 22,
+          "reps": [
+            1
+          ],
+          "rows": 22,
+          "seqs": 19,
+          "starts": 22
+        }
+      }
+    },
+    "Ddf08d3acda6812c2d7060b": {
+      "id": "Ddf08d3acda6812c2d7060b",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_skip"
+          ],
+          "names": 18,
+          "reps": [
+            1
+          ],
+          "rows": 18,
+          "seqs": 15,
+          "starts": 15
+        }
+      }
+    },
+    "Df47397d09544ae503c356e": {
+      "id": "Df47397d09544ae503c356e",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "paired_DNA_supported",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 20,
+          "reps": [
+            1
+          ],
+          "rows": 20,
+          "seqs": 15,
+          "starts": 16
+        }
+      }
+    },
+    "Df79c9330c25940948abc20": {
+      "id": "Df79c9330c25940948abc20",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_flip"
+          ],
+          "names": 16,
+          "reps": [
+            3
+          ],
+          "rows": 17,
+          "seqs": 14,
+          "starts": 13
+        }
+      }
+    },
+    "Dfc33f3ec8161077c984f51": {
+      "id": "Dfc33f3ec8161077c984f51",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "specificity_or_normal_opportunity_unresolved",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "trans"
+          ],
+          "names": 30,
+          "reps": [
+            3
+          ],
+          "rows": 30,
+          "seqs": 24,
+          "starts": 25
+        }
+      }
+    },
+    "Dfd4662ae78c2f4386244ac": {
+      "id": "Dfd4662ae78c2f4386244ac",
+      "meets_T_recurrence": true,
+      "primary": true,
+      "prior_pilot_tier": "graph_nomination_only",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 16,
+          "reps": [
+            4
+          ],
+          "rows": 16,
+          "seqs": 10,
+          "starts": 11
+        }
+      }
+    }
+  },
+  "positive_control": [
+    {
+      "id": "Dfce94d15576e40af1d33dc",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 5,
+          "reps": [
+            5
+          ],
+          "rows": 5,
+          "seqs": 5,
+          "starts": 5
+        }
+      }
+    }
+  ],
+  "positive_control_passed": true,
+  "stage": "joint graph nomination, not somatic or clinical calls"
+}

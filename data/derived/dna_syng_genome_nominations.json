@@ -1,0 +1,111 @@
+{
+  "all_exact_models_including_singletons_shared_Tonly_Nonly": [
+    28451,
+    1469992,
+    760669
+  ],
+  "annotation_by_signature": {
+    "cis_backtrack": {
+      "at_least_one_distinct_5to3_pair": 32,
+      "different_labels_without_5to3_pair": 22,
+      "neither_end_in_transcript": 36,
+      "one_end_in_transcript": 66,
+      "same_gene_only": 5
+    },
+    "cis_flip": {
+      "at_least_one_distinct_5to3_pair": 100,
+      "different_labels_without_5to3_pair": 30,
+      "neither_end_in_transcript": 257,
+      "one_end_in_transcript": 205,
+      "same_gene_only": 40
+    },
+    "cis_skip": {
+      "at_least_one_distinct_5to3_pair": 24,
+      "different_labels_without_5to3_pair": 14,
+      "neither_end_in_transcript": 29,
+      "one_end_in_transcript": 75,
+      "same_gene_only": 8
+    },
+    "trans": {
+      "at_least_one_distinct_5to3_pair": 64,
+      "different_labels_without_5to3_pair": 49,
+      "neither_end_in_transcript": 173,
+      "one_end_in_transcript": 194
+    }
+  },
+  "annotation_definition": "one partition per exact model at the representative pair of cuts. Each retained base must lie in an actual GENCODE v37 transcript span. An orientation-compatible pair requires different gene labels and complementary 5-prime/3-prime retained sides on their strands; it is not transcript, ORF or protein evidence.",
+  "coarse_1kb_pair_cell_strata": {
+    "P:recurrent_T_T_only:primary_False": 25,
+    "P:recurrent_T_T_only:primary_True": 991,
+    "P:recurrent_T_both:primary_False": 412,
+    "P:recurrent_T_both:primary_True": 5363
+  },
+  "distinct_oriented_cut_pairs_ignoring_intervening_bases": 1421,
+  "has_intervening_bases": 360,
+  "pair_caution": "1-kb cells on both breakends are not nucleotide joins; cells can split one SV or contain several; never add pair-cell totals to split models",
+  "positive_control": [
+    {
+      "id": "Dfce94d15576e40af1d33dc",
+      "whole_graph": {
+        "N": {
+          "classes": [],
+          "names": 0,
+          "reps": [],
+          "rows": 0,
+          "seqs": 0,
+          "starts": 0
+        },
+        "T": {
+          "classes": [
+            "cis_backtrack"
+          ],
+          "names": 5,
+          "reps": [
+            5
+          ],
+          "rows": 5,
+          "seqs": 5,
+          "starts": 5
+        }
+      }
+    }
+  ],
+  "post_freeze_retained_base_annotation": {
+    "at_least_one_distinct_5to3_pair": 220,
+    "different_labels_without_5to3_pair": 115,
+    "neither_end_in_transcript": 495,
+    "one_end_in_transcript": 540,
+    "same_gene_only": 53
+  },
+  "primary_chromosomes_touched": 24,
+  "prior_noncontrol_models_recovered": 28,
+  "prior_noncontrol_still_strict": 27,
+  "prior_with_matching_whole_PBMC_split": 1,
+  "signature": {
+    "cis_backtrack": 161,
+    "cis_flip": 632,
+    "cis_skip": 150,
+    "trans": 480
+  },
+  "sources_sha256": {
+    "GENCODE_v37_transcripts": "ad58c411b78a113aba68509cf4cba569815d17617dc902d768c0f3283be2e9ad",
+    "audit_config": "2552c2172e2508dd976e639adb7fc47e06a023a277d34f169911bfec5551e208",
+    "code": "1eb6ce30e616421607e8c8e64bacd88fb78e28e99c4c1e34e31553a26ee6a5e1",
+    "joint_background": "43a5860a040be7bbceffef7f6ec7614c93f53b90a22386ccddbb4a93f7bd2830"
+  },
+  "stage": "graph nomination, not biological validation; a cut pair is not necessarily a simple SV or expressed fusion",
+  "strata_all_recurrent_splits": {
+    "S:recurrent_T_T_only:primary_False": 41,
+    "S:recurrent_T_T_only:primary_True": 1423,
+    "S:recurrent_T_both:primary_False": 2513,
+    "S:recurrent_T_both:primary_True": 18464
+  },
+  "strict_not_in_prior_28_or_control": 1395,
+  "strict_primary_axis_exact_splits": 1423,
+  "tumour_template_bucket": {
+    "10+": 386,
+    "3": 477,
+    "4": 172,
+    "5-9": 388
+  }
+}

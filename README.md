@@ -24,7 +24,7 @@ scripts below). No network access is needed to read it.
 |---|---|
 | Operating a long-running analysis (timeouts, checkpoints, resource limits) | [`AGENTS.md`](AGENTS.md) |
 | **Targeted RNA timeline, April DNA rearrangement and an additional deposited RNA isoform** | [`notes/longitudinal-targeted-timeline.md`](notes/longitudinal-targeted-timeline.md) · [per-library counts](data/derived/longitudinal_targeted_v1.tsv) |
-| **Genome-wide DNA / structural-variant census:** all 2.302 billion original tumour/PBMC pairs scanned; joint event comparison in progress | [SV census and coverage](notes/genome-wide-dna-sv-census.md) · [complete read counts](data/derived/dna_syng_genome_read_scan.json) · [nuclear coverage counts](data/derived/dna_syng_genome_opportunity.json) |
+| **Genome-wide DNA / structural-variant census:** 1,423 recurrent tumour junction candidates with no matching PBMC graph split; all undergoing audit | [SV census and coverage](notes/genome-wide-dna-sv-census.md) · [nomination counts](data/derived/dna_syng_genome_nominations.json) · [complete read counts](data/derived/dna_syng_genome_read_scan.json) |
 | **DNA-first SYNG pilot:** 28 non-FGFR3 junction nominees; 9 of 10 audited supported by paired tumour/PBMC WGS | [Results and scope](notes/dna-syng-breakend-pilot.md) · [candidate table](data/derived/dna_syng_pilot_v1.tsv) |
 | Longitudinal intake and normal-panel readiness | [`notes/longitudinal-first-checkpoint.md`](notes/longitudinal-first-checkpoint.md) |
 | **Analysis plan: a specimen-by-specimen tumour history and HPRCv2 matched-normal diplotype** | [`notes/longitudinal-tumour-and-normal-genome-plan.md`](notes/longitudinal-tumour-and-normal-genome-plan.md) |
