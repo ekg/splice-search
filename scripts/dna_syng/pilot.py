@@ -15,6 +15,7 @@ def check_sources():
     sp.run(['sha256sum','--quiet','-c',str(W/'atlas/binding.sha256')],check=True,cwd=W)
     p=st.PUBLIC/'public-gencode37/genes.tsv';assert st.sha(p)==GPIN
     cfg={'input_graph_manifest':st.sha(W/'graph/files.sha256'),'atlas_manifest':st.sha(W/'atlas/files.sha256'),'scanner':st.sha(binary),'fixture':st.sha(M/'fixture.json'),'stream_code':st.sha(st.__file__),'control_gate':'two T base-resolved templates, two different mate sequences, no matched N at known coupled DNA cuts','prefix_pairs':st.N_PAIRS,'regions_GRCh38':st.REGIONS}
+    cfg['mapped_native_regions_per_BAM']={role:st.regional_bindings(st.sources(role)[0]) for role in ('T','N')}
     return binary,cfg
 
 def scan_sample(binary,cfg,role,unit):
