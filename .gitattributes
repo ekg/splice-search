@@ -1,0 +1,2 @@
+# Mail patches use a space prefix on empty context lines. Check the applied source diff instead.
+patches/*.patch -whitespace

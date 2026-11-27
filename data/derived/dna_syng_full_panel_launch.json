@@ -1,0 +1,13 @@
+{
+  "audited_genome_sha256": "66889db04685d3bfb94080b560b2ef9caf7956d4cf93faf59e92216101a6ec38",
+  "controller_sha256": "93c2094ab3fed6c55bcfc0edf65ba58d514cabf731443895483399653105ff87",
+  "executable_sha256": "4e3b017cdbbfe034f8f2e51d2102a38f1f942b0bc3c104affceacfc6ef367fa6",
+  "freeze_sha256": "2552c2172e2508dd976e639adb7fc47e06a023a277d34f169911bfec5551e208",
+  "full_staged_panel_manifest_sha256": "8dc0edac422dfc933f7d358e0b3b4f14c7e22b4788f3698813231df4ab90bfaf",
+  "input_models": 1423,
+  "known_insert_models": 360,
+  "models_sha256": "da058536166f267996538dfc03af425bc4f5a911d56244d6023608c98de5ce2f",
+  "public_benchmark_receipt_sha256": "c72581964810d5fb0b51b4f1e9a04fef817ad38e14e5044d16dcf0974c850a35",
+  "public_fixture_sha256": "b0f836b49f4dc60d33857d572a43168203211a599ef903611e5dd008aad59ed2",
+  "scope": "read-only assembly lookup, native PanelIdentity override not used; no WGS or patient inference"
+}

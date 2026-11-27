@@ -1,0 +1,1064 @@
+From c35375516941dfdc1bb748bfd267b1af2b2149fc Mon Sep 17 00:00:00 2001
+From: Erik Garrison <erik.garrison@gmail.com>
+Date: Fri, 27 Nov 2026 19:29:36 +0000
+Subject: [PATCH] Add batched, source-backed SYNG junction queries over
+ complete assembly sets
+
+Keep exact word counts distinct from same-path oriented placements and within-haplotype flank uniqueness. Bind immutable panel and AGC sources, check signed steps, recover seedless words exhaustively, and seal resumable per-set counts.
+---
+ Cargo.lock                     |   2 +
+ Cargo.toml                     |   2 +
+ docs/syng-junction-query.md    |  35 ++
+ src/commands/junction_query.rs | 801 +++++++++++++++++++++++++++++++++
+ src/commands/mod.rs            |   1 +
+ src/main.rs                    |  28 ++
+ src/syng.rs                    |   5 +
+ tests/junction_query_cli.py    |  82 ++++
+ 8 files changed, 956 insertions(+)
+ create mode 100644 docs/syng-junction-query.md
+ create mode 100644 src/commands/junction_query.rs
+ create mode 100644 tests/junction_query_cli.py
+
+diff --git a/Cargo.lock b/Cargo.lock
+index c2d406b..3b6bc52 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -1526,6 +1526,7 @@ name = "impg"
+ version = "0.5.0"
+ dependencies = [
+  "ahash",
++ "aho-corasick",
+  "allwave",
+  "bincode 2.0.1",
+  "bitvec",
+@@ -1564,6 +1565,7 @@ dependencies = [
+  "seqwish",
+  "serde",
+  "serde_json",
++ "sha2",
+  "spoa_rs",
+  "sweepga",
+  "tempfile",
+diff --git a/Cargo.toml b/Cargo.toml
+index 72d3854..ad4ebbc 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -42,6 +42,8 @@ poasta = "0.1.0"
+ rust-htslib = { version = "1.0.0", default-features = false, features = ["libdeflate"] }
+ csv = "1.3"
+ serde_json = "1.0"
++aho-corasick = "1.1"
++sha2 = "0.10"
+ 
+ # Dependencies for AGC format (for sequences) support
+ ragc-core = { git = "https://github.com/AndreaGuarracino/ragc", rev = "ebfa5eb243541a3d7a5e2f4e3ccb8961283149a0" }
+diff --git a/docs/syng-junction-query.md b/docs/syng-junction-query.md
+new file mode 100644
+index 0000000..281a6f3
+--- /dev/null
++++ b/docs/syng-junction-query.md
+@@ -0,0 +1,35 @@
++# `impg junction-query`: junction words versus assembled haplotype paths
++
++`junction-query` is a read-only, batched **panel-context** query, not a variant caller. It distinguishes (a) an exact word somewhere in the selected source sequences, (b) a contiguous word containing both extended arms and the intervening sequence on one named path, and (c) whether the flanks of that occurrence identify unique positions within the reporting and target assemblies. It does not estimate a population frequency or a sample genotype.
++
++```sh
++impg junction-query --index /path/to/panel --assemblies /path/to/source.agc \
++    --models models.jsonl --out private-results --examples 3 -t 8
++```
++
++Supply an immutable `.1gbwt`/`.1khash` prefix with its `.names`, `.meta`, `.spos` and `.pstep`. PanSN `sample#haplotype#contig` names are required. Select complete named assembly sets with `--sets 'REF#0,donor#1'` (default: all in the index). A source archive can include additional sets. Every selected group must include all its named paths, and the reporting reference must be among them. This command does not append, repair or re-stamp an index. Reading old metadata here does **not** enable `genome-infer` on a legacy panel.
++
++## JSONL input
++
++```
++{"id":"example1","end1":["REF#0#chr1",5000,"L"],"end2":["REF#0#chr2",6500,"R"],"insert":"AC","coupled":[[5000,6500]]}
++```
++
++Cuts are 0-based interbase. `L` retains sequence below the cut; `R` retains sequence at/above the cut. Orient both arms in the declared end1 → end2 molecule direction; for end1 `R` or end2 `L`, the stored plus-reference arm is reverse-complemented. `insert` is in molecule order; `""` means no insertion; `null` is unknown (flanks assessable, junction words not assessable). Supply a unique opaque ID. `coupled` is an optional list of complete equivalent cut pairs including the representative. For a known empty insertion, the source bases transferred between the two arms must agree exactly; unrelated shifts are rejected. Count one model regardless of the number of placements. Do not infer an inserted sequence from its length.
++
++## What is measured
++
++The native command reads source sequence through the AGC library, checks names and lengths against SYNG, and compares signed `walk_path_range` step spellings to source bases at the reporting arms, a midpoint window per path, and displayed target witnesses. A missing legacy start, seedless interval or ambiguous base does not become a negative seed vote. Hard length/step inconsistencies fail the run. Sampled graph checks are not a claim that every graph step was checked.
++
++An overlapping multi-pattern search visits every selected source base on both strands (one forward scan with both word orientations), one contig at a time. It includes both individual 40-base flanks, 22+insert+22 and 33+insert+33 words, the joined 40+insert+40 word, and analogous 96-base individual and joined contexts. Reverse-complement-palindromic words count once per start. It never concatenates contigs, crosses ambiguous bases, or requires a SYNG seed in a short query. A model at a contig edge can have some assessable words and others unassessable. This is exact, not an alignment tolerant of mismatches in a divergent haplotype.
++
++For `verified_same_path_join`, at least one **entire** joined 40- or 96-base-arm word occurs on one target path in order, with both flanks at that width individually unique in both the reporting set and that target set. Multiplicity is per assembly, not across people. `ambiguous_locus` means a joined 40-base-arm word exists but neither width gives a uniquely anchored witness. A short exact word alone does not meet these conditions. `no_verified_join` means no joined 40-base-arm word on these assembled paths; not absence of all homologous structures. Unknown insert/insufficient flanks can produce `unassessable`.
++
++## Output and recovery
++
++- `summary.jsonl`: one row per model in input order; `literal` contains per-word exact status, reason if not assessed, total occurrences, path and set counts, and nonzero counts per set. `placement`, `unique_anchor_sets` and `ambiguous_only_sets` describe the longer-arm test. Display caps never affect these counts.
++- `hits.jsonl`: optional-size sample of same-path placements. Target coordinates are **0-based half-open**. `arm1` and `arm2` retain model order even on reverse-strand hits. For a palindrome the representative orientation is shown and labelled `+/-`. Coupled target cuts outside the verified extent are not projected. `arm_graph_evidence` distinguishes checked stored steps from shared signed steps at the same arm-relative offset; zero or null is not a failed literal match.
++- `config.json` binds the model file, AGC, six sidecars, program binary (SHA-256), selected sets, seed policy and output options. `units/` contains independently sealed per-set counts; `complete.json` binds them and both result files. Trust only a complete, hash-verified run. Resume by repeating the identical invocation; never combine different configurations. Use a new output directory if any bound input changes. The output root must be 0700. No query sequences are emitted, but coordinates/counts can still be private.
++- Scan memory scales with the AGC decompressor slots, active contigs and query automaton, not the product of nodes and haplotypes. `-t` bounds Rayon workers and `IMPG_AGC_DECOMPRESSOR_SLOTS` can bound the number of simultaneous archive readers further.
++
++`python3 tests/junction_query_cli.py /path/to/impg /path/to/agc /new/fixture-dir` exercises a synthetic five-set archive and compares every word/strand/set count against a naive overlapping search, including a held-out positive and corrupted checkpoint rejection.
+diff --git a/src/commands/junction_query.rs b/src/commands/junction_query.rs
+new file mode 100644
+index 0000000..bf3d649
+--- /dev/null
++++ b/src/commands/junction_query.rs
+@@ -0,0 +1,801 @@
++//! Source-backed junction queries on immutable assembly paths. An exact word and a uniquely
++//! anchored same-path adjacency are distinct results. SYNG steps annotate, never censor, the
++//! exhaustive search: absence of a syncmer (in particular on short arms) is not evidence of absence.
++use crate::agc_index::AgcIndex;
++use crate::syng::{existing_syng_sidecar_path, SyncmerParams, SyngIndex};
++use aho_corasick::{AhoCorasick, AhoCorasickKind};
++use rayon::prelude::*;
++use serde::{Deserialize, Serialize};
++use serde_json::{json, Value};
++use sha2::{Digest, Sha256};
++use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
++use std::fs::{self, File, OpenOptions};
++use std::io::{self, BufRead, BufReader, BufWriter, Read, Write};
++use std::os::unix::fs::{DirBuilderExt, MetadataExt, OpenOptionsExt};
++use std::path::{Path, PathBuf};
++use std::sync::atomic::{AtomicUsize, Ordering};
++use tempfile::NamedTempFile;
++
++type Result<T> = io::Result<T>;
++fn invalid(s: impl Into<String>) -> io::Error {
++    io::Error::new(io::ErrorKind::InvalidData, s.into())
++}
++fn ensure(ok: bool, msg: &str) -> Result<()> {
++    if ok {
++        Ok(())
++    } else {
++        Err(invalid(msg))
++    }
++}
++const ROLE: [&str; 8] = [
++    "flank1_40",
++    "flank2_40",
++    "join22",
++    "join33",
++    "joined40",
++    "flank1_96",
++    "flank2_96",
++    "joined96",
++];
++const W: usize = 96;
++
++#[derive(Deserialize)]
++#[serde(deny_unknown_fields)]
++struct Model {
++    id: String,
++    end1: (String, u64, char),
++    end2: (String, u64, char),
++    insert: Option<String>,
++    #[serde(default)]
++    coupled: Vec<[u64; 2]>,
++}
++struct Arm {
++    cut: u64,
++    reverse: bool,
++    left: bool,
++    lo: u64,
++    seq: Vec<u8>,
++    walk: Option<BTreeMap<i64, i32>>,
++}
++impl Arm {
++    fn at(&self, lo: u64, hi: u64) -> Option<&[u8]> {
++        self.seq
++            .get(lo.checked_sub(self.lo)? as usize..hi.checked_sub(self.lo)? as usize)
++    }
++    fn width(&self, w: usize) -> Option<Vec<u8>> {
++        let lo = if self.left != self.reverse {
++            self.cut.checked_sub(w as u64)?
++        } else {
++            self.cut
++        };
++        let s = self.at(lo, lo + w as u64)?;
++        clean(s).then(|| if self.reverse { rc(s) } else { s.to_vec() })
++    }
++}
++struct Query {
++    m: Model,
++    a: Arm,
++    b: Arm,
++    refset: String,
++    words: [Option<(usize, bool)>; 8],
++}
++fn clean(s: &[u8]) -> bool {
++    s.iter().all(|c| matches!(c, b'A' | b'C' | b'G' | b'T'))
++}
++fn rc(s: &[u8]) -> Vec<u8> {
++    s.iter()
++        .rev()
++        .map(|c| match c {
++            b'A' => b'T',
++            b'C' => b'G',
++            b'G' => b'C',
++            b'T' => b'A',
++            _ => b'N',
++        })
++        .collect()
++}
++fn axis(name: &str) -> Result<&str> {
++    let (a, c) = name
++        .rsplit_once('#')
++        .ok_or_else(|| invalid("expected PanSN path names"))?;
++    ensure(
++        !c.is_empty() && a.split('#').count() == 2 && a.split('#').all(|s| !s.is_empty()),
++        "invalid PanSN path",
++    )?;
++    Ok(a)
++}
++fn private_dir(p: &Path) -> Result<()> {
++    if !p.exists() {
++        fs::DirBuilder::new().mode(0o700).create(p)?;
++    }
++    let m = fs::symlink_metadata(p)?;
++    ensure(
++        m.is_dir() && m.mode() & 0o077 == 0,
++        "output directory must be private (0700)",
++    )
++}
++fn digest(p: &Path) -> Result<String> {
++    let mut f = File::open(p)?;
++    let mut h = Sha256::new();
++    let mut b = vec![0u8; 1 << 20];
++    loop {
++        let n = f.read(&mut b)?;
++        if n == 0 {
++            break;
++        }
++        h.update(&b[..n]);
++    }
++    Ok(format!("{:x}", h.finalize()))
++}
++fn stamp(p: &Path) -> Result<(u64, u64, u64, i64, i64)> {
++    let m = fs::metadata(p)?;
++    Ok((m.dev(), m.ino(), m.len(), m.mtime(), m.mtime_nsec()))
++}
++fn commit(mut t: NamedTempFile, p: &Path) -> Result<()> {
++    t.flush()?;
++    t.as_file().sync_all()?;
++    t.persist(p)?;
++    Ok(())
++}
++fn atom(p: &Path, b: &[u8]) -> Result<()> {
++    let mut t = NamedTempFile::new_in(p.parent().unwrap())?;
++    t.write_all(b)?;
++    commit(t, p)
++}
++fn hex(b: &[u8]) -> String {
++    format!("{:x}", Sha256::digest(b))
++}
++
++/// Inspect fully contained signed stored steps in a literal source interval. Unknown legacy
++/// starts are explicitly unavailable; ambiguous source bases are never certified as matches.
++fn steps(
++    ix: &SyngIndex,
++    p: usize,
++    lo: u64,
++    s: &[u8],
++    rev: bool,
++    cut: u64,
++) -> Result<Option<BTreeMap<i64, i32>>> {
++    if ix.name_map.path_starts[p].is_none() {
++        return Ok(None);
++    }
++    let k = ix.syncmer_length_bp() as u64;
++    let hi = lo + s.len() as u64;
++    let mut result = BTreeMap::new();
++    if s.len() >= k as usize {
++        for (node, pos) in ix.walk_path_range(p, lo, hi)? {
++            if pos < lo || pos + k > hi {
++                continue;
++            }
++            let a = (pos - lo) as usize;
++            let seq = &s[a..a + k as usize];
++            if !clean(seq) {
++                continue;
++            }
++            ensure(
++                ix.syncmer_seq(node).eq_ignore_ascii_case(seq),
++                "stored signed step disagrees with source assembly bases",
++            )?;
++            let (offset, id) = if rev {
++                (cut as i64 - (pos + k) as i64, -node)
++            } else {
++                (pos as i64 - cut as i64, node)
++            };
++            ensure(
++                result.insert(offset, id).is_none(),
++                "duplicate step coordinate",
++            )?;
++        }
++    }
++    Ok(Some(result))
++}
++struct Source {
++    agc: AgcIndex,
++    names: Vec<String>,
++}
++impl Source {
++    fn fetch(&self, p: usize, a: u64, b: u64) -> Result<Vec<u8>> {
++        let s = self.agc.fetch_sequence(
++            &self.names[p],
++            a.try_into().map_err(invalid_int)?,
++            b.try_into().map_err(invalid_int)?,
++        )?;
++        ensure(s.len() as u64 == b - a, "short assembly fetch")?;
++        Ok(s)
++    }
++}
++fn invalid_int(_: std::num::TryFromIntError) -> io::Error {
++    invalid("coordinate exceeds AGC range API")
++}
++fn arm(
++    ix: &SyngIndex,
++    src: &Source,
++    e: &(String, u64, char),
++    left: bool,
++    cuts: &[[u64; 2]],
++) -> Result<Arm> {
++    let p = *ix
++        .name_map
++        .name_to_path
++        .get(&e.0)
++        .ok_or_else(|| invalid("model reporting path missing from index"))? as usize;
++    let len = ix.name_map.path_to_length[p];
++    ensure(
++        e.1 <= len && matches!(e.2, 'L' | 'R'),
++        "invalid cut or retained side",
++    )?;
++    let rev = (e.2 == 'R') == left;
++    let mut lo = e.1.saturating_sub(W as u64);
++    let mut hi = (e.1 + W as u64).min(len);
++    for pair in cuts {
++        let t = pair[usize::from(!left)];
++        ensure(t <= len && t.abs_diff(e.1) <= 10000, "invalid coupled cut")?;
++        lo = lo.min(t);
++        hi = hi.max(t);
++    }
++    let seq = src.fetch(p, lo, hi)?;
++    let walk = steps(ix, p, lo, &seq, rev, e.1)?;
++    Ok(Arm {
++        cut: e.1,
++        reverse: rev,
++        left,
++        lo,
++        seq,
++        walk,
++    })
++}
++fn prepare(
++    ix: &SyngIndex,
++    src: &Source,
++    models: &str,
++    sets: &BTreeSet<String>,
++) -> Result<(Vec<Query>, Vec<Vec<u8>>)> {
++    let mut seen = HashSet::new();
++    let mut queries = Vec::new();
++    let mut ids = HashMap::new();
++    let mut canon = Vec::new();
++    for (i, l) in BufReader::new(File::open(models)?).lines().enumerate() {
++        let mut m: Model = serde_json::from_str(&l?)
++            .map_err(|_| invalid(format!("invalid model JSON at line {}", i + 1)))?;
++        ensure(
++            !m.id.is_empty()
++                && m.id
++                    .bytes()
++                    .all(|v| v.is_ascii_alphanumeric() || b"_.:-".contains(&v))
++                && seen.insert(m.id.clone()),
++            "missing, invalid or duplicate model ID",
++        )?;
++        let group = axis(&m.end1.0)?.to_string();
++        ensure(
++            axis(&m.end2.0)? == group && sets.contains(&group),
++            "select both reporting arms' reference assembly",
++        )?;
++        if let Some(v) = m.insert.as_mut() {
++            v.make_ascii_uppercase();
++            ensure(
++                clean(v.as_bytes()),
++                "insert must be ACGT, empty, or null (unknown)",
++            )?;
++        }
++        let rep = [m.end1.1, m.end2.1];
++        if m.coupled.is_empty() {
++            m.coupled.push(rep)
++        }
++        ensure(
++            m.coupled.contains(&rep),
++            "coupled list lacks representative cut pair",
++        )?;
++        let a = arm(ix, src, &m.end1, true, &m.coupled)?;
++        let b = arm(ix, src, &m.end2, false, &m.coupled)?;
++        let mut distinct = HashSet::new();
++        for &[x, y] in &m.coupled {
++            ensure(distinct.insert([x, y]), "duplicate equivalent pair")?;
++            if [x, y] == rep {
++                continue;
++            }
++            ensure(
++                m.insert.as_deref() == Some(""),
++                "nontrivial equivalent cuts require a known empty insert",
++            )?;
++            let d = |p: u64, q: u64, r: bool| (p as i64 - q as i64) * if r { -1 } else { 1 };
++            ensure(
++                d(x, a.cut, a.reverse) == d(y, b.cut, b.reverse),
++                "uncoupled shifts",
++            )?;
++            let aa = a.at(x.min(a.cut), x.max(a.cut)).unwrap();
++            let bb = b.at(y.min(b.cut), y.max(b.cut)).unwrap();
++            ensure(
++                clean(aa)
++                    && if a.reverse == b.reverse {
++                        aa == bb
++                    } else {
++                        aa == rc(bb)
++                    },
++                "microhomology shift changes literal allele",
++            )?;
++        }
++        let join = |w| -> Option<Vec<u8>> {
++            let mut s = a.width(w)?;
++            s.extend_from_slice(m.insert.as_ref()?.as_bytes());
++            s.extend(b.width(w)?);
++            Some(s)
++        };
++        let ws = [
++            a.width(40),
++            b.width(40),
++            join(22),
++            join(33),
++            join(40),
++            a.width(W),
++            b.width(W),
++            join(W),
++        ];
++        let words = ws.map(|v| {
++            v.map(|s| {
++                let rev = rc(&s);
++                let flipped = rev < s;
++                let key = if flipped { rev } else { s };
++                let id = *ids.entry(key.clone()).or_insert_with(|| {
++                    canon.push(key);
++                    canon.len() - 1
++                });
++                (id, flipped)
++            })
++        });
++        queries.push(Query {
++            m,
++            a,
++            b,
++            words,
++            refset: group,
++        });
++    }
++    ensure(!queries.is_empty(), "empty model ledger")?;
++    Ok((queries, canon))
++}
++
++#[derive(Default, Serialize, Deserialize)]
++struct Obs {
++    n: u64,
++    paths: u64,
++    examples: Vec<(usize, u64, bool)>,
++}
++#[derive(Serialize, Deserialize)]
++struct Unit {
++    bind: String,
++    group: String,
++    paths: usize,
++    bases: u64,
++    checked_steps: usize,
++    paths_without_checked_step: usize,
++    counts: BTreeMap<usize, Obs>,
++}
++struct Patterns {
++    ac: Option<AhoCorasick>,
++    mapping: Vec<(usize, bool)>,
++    collect: HashSet<usize>,
++}
++impl Patterns {
++    fn new(canon: &[Vec<u8>], qs: &[Query]) -> Result<Self> {
++        let mut strings = Vec::new();
++        let mut mapping = Vec::new();
++        for (i, w) in canon.iter().enumerate() {
++            strings.push(w.clone());
++            mapping.push((i, false));
++            let rev = rc(w);
++            if rev != *w {
++                strings.push(rev);
++                mapping.push((i, true));
++            }
++        }
++        let ac = if strings.is_empty() {
++            None
++        } else {
++            Some(
++                AhoCorasick::builder()
++                    .kind(Some(AhoCorasickKind::DFA))
++                    .build(strings)
++                    .map_err(io::Error::other)?,
++            )
++        };
++        Ok(Self {
++            ac,
++            mapping,
++            collect: qs
++                .iter()
++                .flat_map(|q| [q.words[4], q.words[7]])
++                .flatten()
++                .map(|v| v.0)
++                .collect(),
++        })
++    }
++}
++fn assess(
++    ix: &SyngIndex,
++    src: &Source,
++    pat: &Patterns,
++    group: &str,
++    paths: &[usize],
++    limit: usize,
++    bind: &str,
++) -> Result<Unit> {
++    let mut u = Unit {
++        bind: bind.into(),
++        group: group.into(),
++        paths: 0,
++        bases: 0,
++        checked_steps: 0,
++        paths_without_checked_step: 0,
++        counts: BTreeMap::new(),
++    };
++    for &p in paths {
++        let len = ix.name_map.path_to_length[p];
++        ensure(
++            src.agc.get_sequence_length(&src.names[p])? as u64 == len,
++            "SYNG/AGC length mismatch",
++        )?;
++        let seq = src.fetch(p, 0, len)?;
++        let width = seq.len().min(512);
++        let lo = (seq.len() - width) / 2;
++        let n =
++            steps(ix, p, lo as u64, &seq[lo..lo + width], false, lo as u64)?.map_or(0, |v| v.len());
++        u.checked_steps += n;
++        u.paths_without_checked_step += usize::from(n == 0);
++        let mut seen = HashSet::new();
++        if let Some(ac) = &pat.ac {
++            for m in ac.find_overlapping_iter(&seq) {
++                let (id, rev) = pat.mapping[m.pattern().as_usize()];
++                let o = u.counts.entry(id).or_default();
++                o.n += 1;
++                if seen.insert(id) {
++                    o.paths += 1
++                }
++                if o.examples.len() < limit && pat.collect.contains(&id) {
++                    o.examples.push((p, m.start() as u64, rev));
++                }
++            }
++        }
++        u.paths += 1;
++        u.bases += len;
++    }
++    Ok(u)
++}
++fn obs<'a>(q: &Query, u: &'a Unit, i: usize) -> Option<&'a Obs> {
++    q.words[i].and_then(|(k, _)| u.counts.get(&k))
++}
++fn write_result(
++    ix: &SyngIndex,
++    src: &Source,
++    qs: &[Query],
++    units: &[Unit],
++    limit: usize,
++    out: &Path,
++) -> Result<()> {
++    let mut summary = NamedTempFile::new_in(out)?;
++    let mut hits = NamedTempFile::new_in(out)?;
++    {
++        let mut sw = BufWriter::new(summary.as_file_mut());
++        let mut hw = BufWriter::new(hits.as_file_mut());
++        for q in qs {
++            let mut words = BTreeMap::new();
++            let mut verified = Vec::new();
++            let mut ambiguous = Vec::new();
++            let mut shown = 0usize;
++            let mut placements = 0u64;
++            let count = |u: &Unit, i: usize| obs(q, u, i).map_or(0, |o| o.n);
++            let reference = units
++                .iter()
++                .find(|u| u.group == q.refset)
++                .expect("reporting assembly selected");
++            for (i, label) in ROLE.iter().enumerate() {
++                let mut sums = [0u64; 2];
++                let mut by = BTreeMap::new();
++                for u in units {
++                    if let Some(o) = obs(q, u, i) {
++                        sums[0] += o.n;
++                        sums[1] += o.paths;
++                        by.insert(&u.group, o.n);
++                    }
++                }
++                let status = if q.words[i].is_none() {
++                    "not_assessed"
++                } else if sums[0] == 0 {
++                    "absent_after_exhaustive_search"
++                } else {
++                    "present"
++                };
++                let reason = if q.words[i].is_none() {
++                    Some(if q.m.insert.is_none() && matches!(i, 2 | 3 | 4 | 7) {
++                        "unknown_insert"
++                    } else {
++                        "arm_edge_or_ambiguous_source_base"
++                    })
++                } else {
++                    None
++                };
++                words.insert(*label,json!({"status":status,"reason":reason,"occurrences":if reason.is_none(){Some(sums[0])}else{None},"paths_with_hit":sums[1],"sets_with_hit":by.len(),"by_set":by}));
++            }
++            for u in units {
++                let n = count(u, 4);
++                if n == 0 {
++                    continue;
++                }
++                placements += n;
++                let unique = |i: usize, j: usize| {
++                    [u, reference]
++                        .iter()
++                        .all(|g| count(g, i) == 1 && count(g, j) == 1)
++                };
++                let (j, width, placed) = if count(u, 7) > 0 && unique(5, 6) {
++                    (7, W, true)
++                } else {
++                    (4, 40, unique(0, 1))
++                };
++                if placed {
++                    verified.push(&u.group)
++                } else {
++                    ambiguous.push(&u.group)
++                }
++                let ins = q.m.insert.as_ref().unwrap().len() as u64;
++                let width = width as u64;
++                for &(pid, lo, canon_rev) in &obs(q, u, j).unwrap().examples {
++                    if shown == limit {
++                        break;
++                    }
++                    let rev = q.words[j].unwrap().1 ^ canon_rev;
++                    let hi = lo + width * 2 + ins;
++                    let (r1, r2, c1, c2) = if rev {
++                        ([hi - width, hi], [lo, lo + width], hi - width, lo + width)
++                    } else {
++                        ([lo, lo + width], [hi - width, hi], lo + width, hi - width)
++                    };
++                    let target = src.fetch(pid, lo, hi)?;
++                    let mut spell = q.a.width(width as usize).unwrap();
++                    spell.extend_from_slice(q.m.insert.as_ref().unwrap().as_bytes());
++                    spell.extend(q.b.width(width as usize).unwrap());
++                    ensure(
++                        target == if rev { rc(&spell) } else { spell.clone() },
++                        "assembly range does not reproduce scanned join",
++                    )?;
++                    let strand = if spell == rc(&spell) {
++                        "+/-"
++                    } else if rev {
++                        "-"
++                    } else {
++                        "+"
++                    };
++                    let mut graph = Vec::new();
++                    for (r, c, arm) in [(r1, c1, &q.a), (r2, c2, &q.b)] {
++                        let seq = &target[(r[0] - lo) as usize..(r[1] - lo) as usize];
++                        let w = steps(ix, pid, r[0], seq, rev, c)?;
++                        let shared = w.as_ref().zip(arm.walk.as_ref()).map(|(obs, rf)| {
++                            obs.iter().filter(|(p, id)| rf.get(p) == Some(*id)).count()
++                        });
++                        graph.push(json!({"literal_checked_stored_steps":w.as_ref().map(|v|v.len()),"signed_steps_at_same_arm_offset_as_reference":shared}));
++                    }
++                    let coupled: Vec<[i64; 2]> =
++                        q.m.coupled
++                            .iter()
++                            .filter(|r| r[0].abs_diff(q.a.cut) <= width)
++                            .map(|r| {
++                                let d = (r[0] as i64 - q.a.cut as i64)
++                                    * if rev == q.a.reverse { 1 } else { -1 };
++                                [c1 as i64 + d, c2 as i64 + d]
++                            })
++                            .collect();
++                    serde_json::to_writer(
++                        &mut hw,
++                        &json!({"id":q.m.id,"set":u.group,"path":ix.name_map.path_to_name[pid],"strand":strand,"equivalents_outside_witness":q.m.coupled.len()-coupled.len(),"arm1":r1,"arm2":r2,"coupled_target_cuts0":coupled,"verified_arm_bases":width,"unique_flanks_in_reporting_and_target_set":placed,"arm_graph_evidence":graph}),
++                    )?;
++                    hw.write_all(b"\n")?;
++                    shown += 1;
++                }
++            }
++            let status = if !verified.is_empty() {
++                "verified_same_path_join"
++            } else if !ambiguous.is_empty() {
++                "ambiguous_locus"
++            } else if q.words[4].is_none() {
++                "unassessable"
++            } else {
++                "no_verified_join"
++            };
++            let line = json!({"id":q.m.id,"literal":words,"placement":status,"unique_anchor_sets":verified,"ambiguous_only_sets":ambiguous,"coupled_reference_placements":q.m.coupled.len(),"same_path_40_occurrences":placements,"examples_shown":shown,"occurrences_not_shown":placements-shown as u64});
++            serde_json::to_writer(&mut sw, &line)?;
++            sw.write_all(b"\n")?;
++        }
++        sw.flush()?;
++        hw.flush()?;
++    }
++    commit(summary, &out.join("summary.jsonl"))?;
++    commit(hits, &out.join("hits.jsonl"))?;
++    Ok(())
++}
++
++pub fn run(
++    prefix: &str,
++    agc: &str,
++    models: &str,
++    out: &Path,
++    selected: &[String],
++    limit: usize,
++) -> Result<()> {
++    private_dir(out)?;
++    let guard = OpenOptions::new()
++        .create(true)
++        .truncate(false)
++        .write(true)
++        .mode(0o600)
++        .open(out.join("owner.lock"))?;
++    guard.try_lock().map_err(io::Error::other)?;
++    let mut files = BTreeMap::from([
++        ("agc", PathBuf::from(agc)),
++        ("models", PathBuf::from(models)),
++        ("executable", std::env::current_exe()?),
++    ]);
++    for k in ["meta", "names", "pstep", "spos", "1gbwt", "1khash"] {
++        files.insert(
++            k,
++            if k.starts_with('1') {
++                format!("{prefix}.{k}").into()
++            } else {
++                existing_syng_sidecar_path(prefix, k).into()
++            },
++        );
++    }
++    let stamps = files
++        .values()
++        .map(|p| stamp(p))
++        .collect::<Result<Vec<_>>>()?;
++    let mut hashes = BTreeMap::new();
++    for (k, p) in &files {
++        hashes.insert(k, digest(p)?);
++    }
++    for (i, line) in BufReader::new(File::open(&files["names"])?)
++        .lines()
++        .enumerate()
++    {
++        ensure(
++            line?
++                .split('\t')
++                .next()
++                .and_then(|v| v.parse::<usize>().ok())
++                == Some(i),
++            "noncontiguous path numbers in SYNG names",
++        )?;
++    }
++    let ix = SyngIndex::load(prefix, SyncmerParams::default())?;
++    let source = AgcIndex::build_from_files(&[agc.into()])?;
++    let mut agc_paths = HashMap::new();
++    for name in source.sequence_names() {
++        let path = name
++            .split_whitespace()
++            .next()
++            .ok_or_else(|| invalid("empty archive path"))?
++            .to_owned();
++        ensure(
++            agc_paths.insert(path, name).is_none(),
++            "nonunique archive path name",
++        )?;
++    }
++    let mut groups = BTreeMap::<String, Vec<usize>>::new();
++    let mut fetch = Vec::new();
++    let mut indexed = HashSet::new();
++    for (i, n) in ix.name_map.path_to_name.iter().enumerate() {
++        ensure(indexed.insert(n.as_str()), "duplicate index path")?;
++        let group = axis(n)?;
++        let source = agc_paths
++            .get(n)
++            .ok_or_else(|| invalid("index path absent from AGC"))?;
++        fetch.push(source.clone());
++        if selected.is_empty() || selected.iter().any(|s| s == group) {
++            groups.entry(group.to_string()).or_default().push(i);
++        }
++    }
++    ensure(
++        !groups.is_empty() && selected.iter().all(|s| groups.contains_key(s)),
++        "unknown assembly set",
++    )?;
++    for n in agc_paths.keys() {
++        if axis(n).is_ok_and(|a| groups.contains_key(a)) {
++            ensure(
++                indexed.contains(n.as_str()),
++                "selected assembly has paths missing from graph",
++            )?;
++        }
++    }
++    let src = Source {
++        agc: source,
++        names: fetch,
++    };
++    let sets = groups.keys().cloned().collect();
++    let (qs, canon) = prepare(&ix, &src, models, &sets)?;
++    let pat = Patterns::new(&canon, &qs)?;
++    let expected_paths = groups.values().map(Vec::len).sum::<usize>();
++    let total_bases: u64 = groups
++        .values()
++        .flatten()
++        .map(|&p| ix.name_map.path_to_length[p])
++        .sum();
++    let cfg = json!({"schema":"impg.junction-query.v1","sha256":hashes,"sets":sets,"syng_metadata_version":ix.metadata_version(),"syncmer_length":ix.syncmer_length_bp(),"smer_length":ix.params.k,"seed":ix.params.seed,"models":qs.len(),"distinct_canonical_words":canon.len(),"paths_expected":expected_paths,"bases_expected":total_bases,"examples_limit":limit});
++    let cb = serde_json::to_vec_pretty(&cfg)?;
++    let bind = hex(&cb);
++    let cfg_path = out.join("config.json");
++    if cfg_path.exists() {
++        ensure(
++            fs::read(cfg_path)? == cb,
++            "configuration changed; use a new output directory",
++        )?;
++    } else {
++        ensure(
++            fs::read_dir(out)?.count() == 1,
++            "nonempty unbound output directory",
++        )?;
++        atom(&cfg_path, &cb)?;
++    }
++    let d = out.join("units");
++    private_dir(&d)?;
++    let done = AtomicUsize::new(0);
++    let all: Vec<_> = groups.iter().collect();
++    eprintln!(
++        "junction-query: {} models, {} words, {} complete sets, {} paths",
++        qs.len(),
++        canon.len(),
++        all.len(),
++        expected_paths
++    );
++    let units = all
++        .par_iter()
++        .enumerate()
++        .map(|(i, &(group, paths))| -> Result<(Unit, String)> {
++            let unit = d.join(format!("set-{i:04}.json"));
++            let seal = unit.with_extension("sha256");
++            let (u, sha) = if seal.exists() {
++                let bytes = fs::read(&unit)?;
++                let sha = hex(&bytes);
++                ensure(fs::read_to_string(seal)? == sha, "checkpoint hash mismatch")?;
++                (serde_json::from_slice::<Unit>(&bytes)?, sha)
++            } else {
++                let u = assess(&ix, &src, &pat, group, paths, limit, &bind)?;
++                let bytes = serde_json::to_vec(&u)?;
++                let sha = hex(&bytes);
++                atom(&unit, &bytes)?;
++                atom(&seal, sha.as_bytes())?;
++                (u, sha)
++            };
++            ensure(
++                u.bind == bind
++                    && u.group == *group
++                    && u.paths == paths.len()
++                    && u.bases
++                        == paths
++                            .iter()
++                            .map(|&p| ix.name_map.path_to_length[p])
++                            .sum::<u64>(),
++                "incompatible set checkpoint",
++            )?;
++            let n = done.fetch_add(1, Ordering::Relaxed) + 1;
++            if n == 1 || n % 20 == 0 || n == all.len() {
++                eprintln!("junction-query: {n}/{} sets sealed", all.len());
++            }
++            Ok((u, sha))
++        })
++        .collect::<Result<Vec<_>>>()?;
++    let (units, seals): (Vec<_>, Vec<_>) = units.into_iter().unzip();
++    write_result(&ix, &src, &qs, &units, limit, out)?;
++    ensure(
++        stamps
++            == files
++                .values()
++                .map(|p| stamp(p))
++                .collect::<Result<Vec<_>>>()?,
++        "input changed during scan",
++    )?;
++    let receipt = json!({"config_sha256":bind,"set_sha256_in_config_order":seals,"summary_sha256":digest(&out.join("summary.jsonl"))?,"hits_sha256":digest(&out.join("hits.jsonl"))?,"paths_assessed":units.iter().map(|u|u.paths).sum::<usize>(),"bases_assessed":units.iter().map(|u|u.bases).sum::<u64>(),"models":qs.len(),"signed_midpath_steps_compared_to_source":units.iter().map(|u|u.checked_steps).sum::<usize>(),"paths_without_informative_midpoint_step":units.iter().map(|u|u.paths_without_checked_step).sum::<usize>(),"semantics":"All literal positions/strands in the selected AGC paths, not all human alleles. Uniqueness is conditional on arm length and the reporting and target assemblies. Counts are never capped. No patient genotype inferred."});
++    atom(
++        &out.join("complete.json"),
++        &serde_json::to_vec_pretty(&receipt)?,
++    )?;
++    eprintln!("junction-query: complete");
++    Ok(())
++}
+diff --git a/src/commands/mod.rs b/src/commands/mod.rs
+index f3b1d32..3369da9 100644
+--- a/src/commands/mod.rs
++++ b/src/commands/mod.rs
+@@ -3,6 +3,7 @@ pub mod genome_infer;
+ pub mod genotype;
+ pub mod graph;
+ pub mod infer;
++pub mod junction_query;
+ pub mod lace;
+ pub mod partition;
+ pub mod refine;
+diff --git a/src/main.rs b/src/main.rs
+index 0d4daf8..f6193e0 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -5907,6 +5907,29 @@ GFA engine shorthand:
+         common: CommonOpts,
+     },
+ 
++    /// Audit exact junction words and longer same-path placements on assembled SYNG panel paths
++    JunctionQuery {
++        /// Immutable SYNG prefix; coordinate authority only (no patient inference)
++        #[arg(short = 'a', long)]
++        index: String,
++        /// Source AGC with the same named paths and lengths
++        #[arg(long)]
++        assemblies: String,
++        /// JSONL: id, end1/end2 [PanSN path, interbase cut, L/R], insert (null if unknown), coupled cut pairs
++        #[arg(long)]
++        models: String,
++        /// Private output directory; hash-bound, resumable haplotype checkpoints
++        #[arg(long)]
++        out: std::path::PathBuf,
++        /// Limit to complete PanSN sample#haplotype groups. Default: all groups in the index
++        #[arg(long, value_delimiter = ',')]
++        sets: Vec<String>,
++        /// Maximum displayed same-path examples per model (never limits search or counts)
++        #[arg(long, default_value_t = 4)]
++        examples: usize,
++        #[clap(flatten)]
++        common: CommonOpts,
++    },
+     /// (experimental) Map sequences to a syng index using exact shared syncmers
+     Map {
+         /// Syng index prefix or .1khash/.1gbwt/.spos/.pstep/.names/.meta path
+@@ -9464,6 +9487,11 @@ fn run() -> io::Result<()> {
+ 
+             impg::commands::align::run_align(fasta_files, &output_dir, config)?;
+         }
++        Args::JunctionQuery { index, assemblies, models, out, sets, examples, common } => {
++            initialize_threads_and_log(&common);
++            let prefix = detect_syng_prefix(&index).unwrap_or(index);
++            impg::commands::junction_query::run(&prefix, &assemblies, &models, &out, &sets, examples)?;
++        }
+         Args::Map {
+             index,
+             query,
+diff --git a/src/syng.rs b/src/syng.rs
+index e76dd01..b643149 100644
+--- a/src/syng.rs
++++ b/src/syng.rs
+@@ -3213,6 +3213,11 @@ impl SyngIndex {
+         unsafe { (*self.kmer_hash).max as usize }
+     }
+ 
++    /// On-disk seed-policy metadata version; reading a legacy index never upgrades it.
++    pub fn metadata_version(&self) -> u32 {
++        self.metadata_version
++    }
++
+     /// Syncmer node length in bp (= `w + k`).
+     pub fn syncmer_length_bp(&self) -> usize {
+         unsafe { (*self.kmer_hash).len as usize }
+diff --git a/tests/junction_query_cli.py b/tests/junction_query_cli.py
+new file mode 100644
+index 0000000..c6f7f4c
+--- /dev/null
++++ b/tests/junction_query_cli.py
+@@ -0,0 +1,82 @@
++#!/usr/bin/env python3
++"""Public five-assembly AGC + real SYNG + native junction-query integration gate. No specimen data."""
++import argparse
++import collections
++import hashlib
++import json
++import os
++from pathlib import Path
++import random
++import subprocess as sp
++import tempfile
++
++RC=str.maketrans('ACGT','TGCA')
++def rc(s): return s.translate(RC)[::-1]
++def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
++def dump(p,x): p.write_text(json.dumps(x,indent=2,sort_keys=True)+'\n')
++
++def fixture(impg, agc, root):
++    root.mkdir(exist_ok=False); rng=random.Random(59631)
++    seq=lambda n: ''.join(rng.choices('ACGT',k=n))
++    a,b=seq(36000),seq(34100); p,q=5400,9600; x,y=15400,17600
++    # Two transferable bases in a second (zero-insert) model.
++    b=b[:y]+a[x:x+2]+b[y+2:]; rep,rep2=21000,22000
++    a=a[:30000]+'AT'*110+a[30220:];a=a[:22700]+'N'*800+a[23500:]
++    c1='REF#0#one';c2='REF#0#two'; lib={}
++    for g in ('REF','B','C','D'):
++        # Both arms exist in this assembly, but on two contigs, not joined.
++        lib[g+'#0']={g+'#0#one':a,g+'#0#two':b}
++    e=(seq(13000)+a[p-200:p]+'AGC'+b[q:q+200]+seq(450)+rc(a[x-200:x]+b[y:y+200])+seq(450)
++       +a[rep-200:rep]+b[rep2:rep2+200]+seq(450)+a[rep-200:rep]+seq(15000))
++    lib['E#1']={'E#1#witness':e}
++    def m(id,c,k,s,d,h,t,ins,eq=None):return dict(id=id,end1=[c,k,s],end2=[d,h,t],insert=ins,coupled=eq or [[k,h]])
++    ms=[m('fifth',c1,p,'L',c2,q,'R','AGC'),m('reverse',c2,q,'R',c1,p,'L','GCT'),
++        m('micro',c1,x,'L',c2,y,'R','',[[x,y],[x+1,y+1],[x+2,y+2]]),
++        m('repeat',c1,rep,'L',c2,rep2,'R',''),m('wrong_orientation',c1,p,'L',c2,q,'L','AGC'),
++        m('wrong_insert',c1,p,'L',c2,q,'R','AAC'),m('unknown_insert',c1,p,'L',c2,q,'R',None),
++        m('edge',c1,3,'L',c2,q,'R',''),m('masked',c1,22900,'L',c2,q,'R',''),
++        m('overlap_palindrome',c1,30120,'L',c1,30120,'R','')]
++    combined=root/'panel.fa'; fas=[]
++    with combined.open('w') as out:
++        for group,paths in lib.items():
++            fp=root/(group.split('#')[0]+'.fa');fas.append(fp)
++            with fp.open('w') as f:
++                for name,s in paths.items():
++                    record='>'+name+'\n'+s+'\n';f.write(record);out.write(record)
++    archive=root/'panel.agc';prefix=root/'graph';ledger=root/'models.jsonl';ledger.write_text(''.join(json.dumps(z)+'\n' for z in ms))
++    sp.run([agc,'create','-t','2','-o',archive,*fas],check=True)
++    sp.run([impg,'syng','-t','2','-v','0','--syncmer-length','63','--smer-length','8','--syncmer-seed','7','--position-sample-rate','64','-f',combined,'-o',prefix],check=True)
++    def run(out,extra=(),check=True,models=None):
++        return sp.run([impg,'junction-query','--index',prefix,'--assemblies',archive,'--models',models or ledger,'--out',out,'-t','2','--examples','4',*extra],check=check)
++    roles={'flank1_40':(40,1),'flank2_40':(40,2),'join22':(22,0),'join33':(33,0),'joined40':(40,0),'flank1_96':(96,1),'flank2_96':(96,2),'joined96':(96,0)}
++    def literal(mod,w,side):
++        def arm(end,left):
++            c,k,t=end;ref=lib['REF#0'][c];z=ref[max(0,k-w):k] if t=='L' else ref[k:k+w];return z if (t=='L')==left else rc(z)
++        left=arm(mod['end1'],True);right=arm(mod['end2'],False)
++        if side==1:v=left if len(left)==w else None
++        elif side==2:v=right if len(right)==w else None
++        else:v=left+mod['insert']+right if mod['insert'] is not None and len(left)==len(right)==w else None
++        return v if v is not None and set(v)<=set('ACGT') else None
++    def count(sequence,pattern):
++        n=0;i=sequence.find(pattern)
++        while i>=0:n+=1;i=sequence.find(pattern,i+1)
++        return n
++    for name,sets in [('four',list(lib)[:-1]),('five',list(lib))]:
++        out=root/name;run(out,['--sets',','.join(sets)]);summ=[json.loads(l) for l in (out/'summary.jsonl').read_text().splitlines()];assert [z['id'] for z in summ]==[z['id'] for z in ms]
++        for z,mod in zip(summ,ms):
++            for k,(w,side) in roles.items():
++                v=z['literal'][k];word=literal(mod,w,side)
++                if word is None:assert v['status']=='not_assessed' and v['occurrences'] is None;continue
++                gold={g:sum(count(s,t) for s in lib[g].values() for t in {word,rc(word)}) for g in sets};gold={g:n for g,n in gold.items() if n}
++                assert v['by_set']==gold and v['occurrences']==sum(gold.values()) and v['status']==('present' if gold else 'absent_after_exhaustive_search'),(k,mod['id'])
++        by={z['id']:z for z in summ};assert by['fifth']['placement']==('verified_same_path_join' if name=='five' else 'no_verified_join');assert by['wrong_insert']['placement']==by['wrong_orientation']['placement']=='no_verified_join';assert by['unknown_insert']['placement']=='unassessable'
++        if name=='five':
++            assert by['repeat']['placement']=='ambiguous_locus' and by['micro']['unique_anchor_sets']==['E#1'];hits=[json.loads(l) for l in (out/'hits.jsonl').read_text().splitlines()];f,=[r for r in hits if r['id']=='fifth'];bck,=[r for r in hits if r['id']=='reverse'];mh,=[r for r in hits if r['id']=='micro'];assert f['strand']=='+' and bck['strand']=='-' and f['arm1']==bck['arm2'] and f['arm2']==bck['arm1'];assert mh['strand']=='-' and mh['coupled_target_cuts0'][2]==[x-2 for x in mh['coupled_target_cuts0'][0]]
++        c=json.loads((out/'complete.json').read_bytes());assert c['paths_assessed']==sum(len(lib[g]) for g in sets) and c['bases_assessed']==sum(len(s) for g in sets for s in lib[g].values()) and c['signed_midpath_steps_compared_to_source']>0 and c['summary_sha256']==sha(out/'summary.jsonl')
++    out=root/'five';before=sha(out/'summary.jsonl');run(out,['--sets',','.join(lib)]);assert sha(out/'summary.jsonl')==before
++    bad=root/'bad.jsonl';bad.write_text(json.dumps(dict(ms[2],coupled=[[x,y],[x+1,y]]))+'\n');assert run(root/'invalid',models=bad,check=False).returncode!=0 and not (root/'invalid/complete.json').exists()
++    unit=next((out/'units').glob('*.json'));unit.write_bytes(unit.read_bytes()+b' ');assert run(out,['--sets',','.join(lib)],check=False).returncode!=0;unit.write_bytes(unit.read_bytes()[:-1]);run(out,['--sets',','.join(lib)])
++    result={'case':'public synthetic; exact per-role/set naive overlap oracle; held-out fifth path, both orientations, wrong insert/strand, same hap different contigs, repeat, N, edge, unknown insert, palindrome, coupled shift and corrupt seal','passed':True,'model_count':len(ms),'input_sha256':sha(ledger),'AGC_sha256':sha(archive),'tool_sha256':sha(Path(impg)),'outputs':{k:sha(root/k/'complete.json') for k in ('four','five')}};dump(root/'fixture.json',result);return result
++
++if __name__=='__main__':
++    p=argparse.ArgumentParser();p.add_argument('impg');p.add_argument('agc');p.add_argument('output',type=Path);args=p.parse_args();fixture(args.impg,args.agc,args.output);print('PUBLIC_NATIVE_JUNCTION_FIXTURE_PASS',flush=True)
