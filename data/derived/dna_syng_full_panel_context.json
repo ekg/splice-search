@@ -1,0 +1,69 @@
+{
+  "FGFR3_TACC3_control": {
+    "id": "Dfce94d15576e40af1d33dc",
+    "long_word_occurrences": 0,
+    "placement": "no_verified_join",
+    "short_word_occurrences": 0
+  },
+  "audited_genome_sha256": "66889db04685d3bfb94080b560b2ef9caf7956d4cf93faf59e92216101a6ec38",
+  "bases": 1403221029691,
+  "by_original_stratum": {
+    "other_audited": {
+      "ambiguous_locus": 315,
+      "long_word_newly_found": 261,
+      "models": 682,
+      "no_either_test_word_on_assembled_panel": 291,
+      "no_verified_join": 354,
+      "short_word_anywhere": 391,
+      "short_word_newly_found": 251,
+      "verified_same_path_join": 13
+    },
+    "paired_DNA_supported": {
+      "long_word_newly_found": 0,
+      "models": 672,
+      "no_either_test_word_on_assembled_panel": 672,
+      "no_verified_join": 672,
+      "short_word_anywhere": 0,
+      "short_word_newly_found": 0
+    },
+    "split_supported_pair_geometry_not_testable": {
+      "long_word_newly_found": 0,
+      "models": 69,
+      "no_either_test_word_on_assembled_panel": 69,
+      "no_verified_join": 69,
+      "short_word_anywhere": 0,
+      "short_word_newly_found": 0
+    }
+  },
+  "four_set_parity_sha256": "7f18912ec6e3bc13bf3fa5c6d395f2788a6f82708fad27491a2a1fb634567511",
+  "full_complete_sha256": "006151230213e350cf8bfbfc83d54ddda01ef6f431dbea27e6c656d5d5fe735e",
+  "paths": 38790,
+  "placement_changes": {
+    "ambiguous_locus -> ambiguous_locus": 71,
+    "ambiguous_locus -> verified_same_path_join": 6,
+    "no_verified_join -> ambiguous_locus": 244,
+    "no_verified_join -> no_verified_join": 1095,
+    "no_verified_join -> verified_same_path_join": 7
+  },
+  "placement_status_counts": {
+    "ambiguous_locus": 315,
+    "no_verified_join": 1095,
+    "verified_same_path_join": 13
+  },
+  "preflight_sha256": "e64e4a9b7dd5a9a1a3080a9d9de74c5361dc4ff1ace962cdc454a7e163212d19",
+  "release_sha256": "2152c7c34dc32a2fe4af7787908a40d971d24a653677f7673994a014be0acf7f",
+  "semantics": "Exact contiguous public AGC sequence; no stitching across contigs. Unique 40- or 96-base flanks in both reporting and target haplotype for a verified join. Does not establish this patient carries a public allele. Per-model prior tumour/PBMC support is unchanged.",
+  "sets": 466,
+  "stage": "post-freeze source-backed full public assembly context; not de novo full-panel discovery, a germline genotype or a new tumour callset",
+  "whole_panel_sha256": {
+    "1gbwt": "010d4a9d5fda0738c185d8a7bee934f94dda3933f20aa532fd87c8d4e31a4898",
+    "1khash": "83d25a5bda8f850d553e325b98dfc6d43577cc24d376620e608a621d1c0672f7",
+    "agc": "e9b417e4ea49a18009d522e33444f57b7c09773ff9ec0d5ecb942e282f5eba56",
+    "executable": "4e3b017cdbbfe034f8f2e51d2102a38f1f942b0bc3c104affceacfc6ef367fa6",
+    "meta": "d2ce4a0484bed4f7a16b9411203a7dcfe023b96fd7143268af58e059b01dd6b8",
+    "models": "da058536166f267996538dfc03af425bc4f5a911d56244d6023608c98de5ce2f",
+    "names": "574fe2d2121663ee76fc290d326f41011e4e9062ab7dd22ce21f0f443ef8274c",
+    "pstep": "411eb64d2d17864fe83936b8b64b1e2b31b467e7d16ca2e6c6759c62e4799978",
+    "spos": "eb00a905d96a02b0c8ca0737920bcf75b7ad92c447279e99d65f4e4ca72aeb91"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "acceptance_sha256": "9ba0a9c8512b5c85cdc3df6350aab5abacd66d74bcdc7302f982b421497030dd",
+  "checker_sha256": "3143f26328ed21ab34b6b24c1d5046f850750dfa6389197ffae7dbc91854ac31",
+  "full_complete_sha256": "006151230213e350cf8bfbfc83d54ddda01ef6f431dbea27e6c656d5d5fe735e",
+  "models_with_unique_witness_in_original_capped_display": 2,
+  "private_witnesses_sha256": "c4a0cfa06fb7d460cdd78b294be531642d303a782d63d6c81dbe92aea96ed2fa",
+  "reader_binary_sha256": "956376c3f13f55b21d2b24edab188ba3322144b5bb42c638b46900b9e6bd97d5",
+  "semantics": "Target word and both arms re-extracted from the original AGC for every claimed unique model/set. Coordinates stay private; not new genotypes or a second full scan.",
+  "source_agc_sha256": "e9b417e4ea49a18009d522e33444f57b7c09773ff9ec0d5ecb942e282f5eba56",
+  "unique_reporting_ranges": 2738,
+  "unique_target_ranges": 152,
+  "verified_model_set_pairs": 152,
+  "verified_models": 13,
+  "widths_used": {
+    "40": 49,
+    "96": 103
+  }
+}

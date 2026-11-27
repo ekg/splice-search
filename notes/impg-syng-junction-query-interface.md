@@ -1,6 +1,6 @@
 # `impg` SYNG junction-query interface: requirements
 
-**Original requirements; implemented in the local `impg` feature branch on 2026-11-27.** See the [implementation, tests and panel-run status](impg-syng-junction-query-run.md). Given a frozen DNA junction model, answer two questions separately: **Does its exact sequence occur anywhere in the public panel? Does one assembled haplotype path contain the two proposed arms joined in the required order and orientation?** Hits for the two arms on different contigs—even from the same donor and haplotype—do not establish that join. A short exact hit at a paralog establishes a sequence occurrence, not the proposed locus.
+**Implemented and merged in [`pangenome/impg` PR #341](https://github.com/pangenome/impg/pull/341).** See the [completed full-panel comparison](impg-syng-junction-query-run.md) and [1,423-row table](../data/derived/dna_syng_full_panel_context.tsv). The original requirements follow. Given a frozen DNA junction model, answer two questions separately: **Does its exact sequence occur anywhere in the public panel? Does one assembled haplotype path contain the two proposed arms joined in the required order and orientation?** Hits for the two arms on different contigs—even from the same donor and haplotype—do not establish that join. A short exact hit at a paralog establishes a sequence occurrence, not the proposed locus.
 
 ## First use case
 

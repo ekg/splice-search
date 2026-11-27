@@ -1,0 +1,13 @@
+{
+  "checked_rows": 1423,
+  "checker_sha256": "81713b2bfd2002eff0592ee632536cce610407886e8db36723f68aa131a6296c",
+  "context_summary_sha256": "f0d4765619b77d5ae916993205efde2eadcffd4eabeaccdc0263dd2e4248634d",
+  "context_table_sha256": "2152c7c34dc32a2fe4af7787908a40d971d24a653677f7673994a014be0acf7f",
+  "full_run_sha256": "08cd32bff6875e116b6badc3ed0f6a7eadadc09cf2cc254a8b6f94ebbe79dee9",
+  "no_WGS_reread": true,
+  "original_supported_table_sha256": "ca16a7884a0e8b5f96a2ac55fc402a31f6f8d4c3f16123d5cbd4970fb4a583be",
+  "supported_models_panel_outcomes_not_new_DNA_tiers": {
+    "models": 741,
+    "no_checked_junction_word": 741
+  }
+}
