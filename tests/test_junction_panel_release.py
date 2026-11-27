@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts/dna_census'))
 import run_junction_panel as lane
+from accept_panel_context import tally
 
 
 class PanelContextRelease(unittest.TestCase):
@@ -37,6 +38,17 @@ class PanelContextRelease(unittest.TestCase):
         self.assertEqual(s['FGFR3_TACC3_control']['placement'],'no_verified_join')
         table=(self.base/'panel-context.tsv').read_text();self.assertNotIn('local_PBMC',table)
         rows=list(csv.DictReader(io.StringIO(table),delimiter='\t'));self.assertEqual([r['original_DNA_stratum'] for r in rows],[lane.SUPPORTED[0],'other_audited'])
+    def test_final_check_keeps_short_only_separate_from_unique_placement(self):
+        keys=[self.ctrl]+[f'synthetic{i}' for i in range(1422)]
+        supported=[dict(id=e,tier=lane.SUPPORTED[0 if i<672 else 1]) for i,e in enumerate(keys[:741])]
+        table=[]
+        for i,key in enumerate(keys):
+            t=supported[i]['tier'] if i<741 else 'other_audited'
+            table.append(dict(id=key,original_DNA_stratum=t,four_short_word=0,four_long_word=0,full_short_word=int(i==0),full_long_word=0,full_join40_placements=0,full_join96_placements=0,full_unique_anchor_sets=0,full_only_ambiguous_sets=0,full_sets_short_word=int(i==0),full_sets_long_word=0,four_placement_status='no_verified_join',full_placement_status='no_verified_join'))
+        _,_,status,control=tally(table,supported);self.assertEqual(status,{'models':741,'short_or_long_word_only':1,'no_checked_junction_word':740});self.assertEqual(control['placement'],'no_verified_join')
+        table[0]['full_unique_anchor_sets']=1
+        with self.assertRaises(AssertionError):tally(table,supported)
+
     def test_matching_totals_do_not_rescue_misbound_assembly_axes(self):
         self.emit();self.emit(full=True,mismatch=True)
         with patch.object(lane,'OUT',self.base),self.assertRaises(AssertionError):lane.release(self.rows,self.four,self.full)

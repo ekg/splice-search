@@ -1,0 +1,12 @@
+{
+  "decompressor_slots_cap": 4,
+  "executable_sha256": "4e3b017cdbbfe034f8f2e51d2102a38f1f942b0bc3c104affceacfc6ef367fa6",
+  "max_rayon_workers": 4,
+  "native_complete_sha256": "6368127afe505f0f4905bd53f22e4d72e8675613f744fc8c341a994f112ef7ba",
+  "native_config_sha256": "5497f46a1e0de016a166194ccd544acd3b7ddde84803b6b52b4836f3da239da1",
+  "native_wall_seconds": 207.19,
+  "no_wall_clock_cutoff": true,
+  "peak_RSS_KiB": 25839304,
+  "retained_result_bytes": 3006483,
+  "source_archive_sha256": "e9b417e4ea49a18009d522e33444f57b7c09773ff9ec0d5ecb942e282f5eba56"
+}
