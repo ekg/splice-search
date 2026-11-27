@@ -1,0 +1,13 @@
+{
+  "bucket_1_molecules": 151154,
+  "complete_library_discovery": false,
+  "full_reference_paths": 220,
+  "inputs_sha256": "2b8bf51e80c80750cbfd43711fda3f81138810cc65557a9f84f439788a5ea8ac",
+  "scope": "observations for blinded rescue test, not fusion counts",
+  "sealed_units": {
+    "b01-CHM13": "fd1b9faa83b1ac5656446d3ccad2376b547755fd68602b7221b0ce9c41fcd96a",
+    "b01-GRCh38": "54251fde4a95256f0ef575ce7aa8d262e01b01bc9e222a19e1887516933cedab",
+    "b01-graph": "9a19188907b30293e6a8fd73cbd43e4192aa28576a84f3fd191da4c0bfb3ab32",
+    "b01-walk": "a462af83287e2b6f1d40653f5ab4aaa80cc7b76e5a396c311238693b1c313a88"
+  }
+}

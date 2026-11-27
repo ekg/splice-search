@@ -1,0 +1,22 @@
+{
+  "additional_distinct_100_149_ZMW": 129,
+  "additional_distinct_models_with_2plus_new_ZMW": 2,
+  "all_expected_graph_model_ZMW": 2,
+  "baseline_local_seal_sha256": "94544fdb5bb6ef26f40f17ffebcf878f5e9e9df5c8f47550c8e5e0ef1df9baec",
+  "checker_sha256": "1587f6ff3fb03714daa5def0e5848e022046dd63020c6759011abb95f59d8fdb",
+  "control_recovered_on_heldout": true,
+  "exact_112_ZMW_in_heldout": 4,
+  "exact_with_blind_graph_base_model": 2,
+  "exact_with_clean_graph_split_and_second_axis": 2,
+  "exact_with_either_clean_route": 2,
+  "exact_with_qualified_alignment_route": 0,
+  "observations_sha256": "0053e4ffd0b7807ba2ef5ad6e0aec5804915228d7cd95e9a8f2a1d7ca1b90200",
+  "original_sample_molecules": 151154,
+  "rescue_sha256": "367d5934d21ecd6492773e06e0f3de7aa8d9a6ca90fceb0e33e10e765657fdc9",
+  "scope": "positive-control comparison on this blinded bucket only; not every junction has 112 nt of probe opportunity. Counts are overlapping; unknown expression, normal tissue and RT/PCR artefacts not excluded.",
+  "synthetic_and_increment_passed": true,
+  "targeted_control_sources_sha256": [
+    "9dc7199a015e272f328d55660fa7f6f8fba145a0cbb739aeb43ed29cbe35c376",
+    "da4ed28a8648b5b43d5b9a5c949d5c956406fa76becb9a888936bed4cabe9bbb"
+  ]
+}

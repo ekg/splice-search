@@ -1,0 +1,33 @@
+{
+  "assay": "RNA only; no gene/DNA recruitment",
+  "block_size": 150000,
+  "controls": "58c4047e7372c9779e9b7fe6adf3ecfc55aaf56559447a7d8ce2f739144774c1",
+  "deadline": null,
+  "method_sha256": {
+    "census_refine.py": "7d150747f6425727bb3dca56328e6c5ea79b1e389002d19fd9432b4a482c6316",
+    "census_splice_compare.py": "a6af37dc7e6ecfa448e3c22f73a247314ac04dbea59e11559c2c9d157b414b09",
+    "full_observations.py": "2f7d9a5e64c4f5706bf282e2cbdc94769b7352818ae1c508b0eaf6967b1bd7e0",
+    "heldout_inputs.py": "cbcc164d8b9a45e74a99152e72640acda75fa6dbc83a7e12265e4642d3b2cb07",
+    "mappy.cpython-312-x86_64-linux-gnu.so": "c61e34b085c1060d14b54c7dfcd90c36930c2ad8ed600daf4b6548dd44d5f4aa"
+  },
+  "mmi_manifest": "3bd9c8eeed96c479e4a9615b0e8cbd427810cedecf11c0055c3b6a58dc961f52",
+  "source_config": "2b8bf51e80c80750cbfd43711fda3f81138810cc65557a9f84f439788a5ea8ac",
+  "stage": "blind full April FLNC splice discovery observations, before junction classification",
+  "thread_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "threads": 12
+}

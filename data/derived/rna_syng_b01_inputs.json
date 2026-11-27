@@ -1,0 +1,48 @@
+{
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "input_sha256": {
+    "indexes/fusion-census-v1/splice-hq-v1/CHM13.mmi": "33ce59bd9beaa58d2dd02d61e4caa06269739a3e92526257a29004736db90ea4",
+    "indexes/fusion-census-v1/splice-hq-v1/GRCh38.mmi": "555ee26057181e2f42786ecf9487ecd446605c040a53374b532dd3419c38bc66",
+    "indexes/fusion-census-v1/splice-hq-v1/manifest.json": "3bd9c8eeed96c479e4a9615b0e8cbd427810cedecf11c0055c3b6a58dc961f52",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.1gbwt": "0976c5bddd98207f0bea253b47c8658cc85eec66e35b61aa3fb78a4035dda5b0",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.1khash": "caedbc7cd1febcaa8b4cb57786c22281ad8a1b4ac93fabc0c41f7965761ca47c",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.syng.meta": "f3a2bb65a8b73f6697cbed03a47afe2ca0072b7dc2801d53d75eda8a9f8ce804",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.syng.names": "9e95b0e2478fea23318fa424330db7d8e764878a7bede618b278dfbe67a7732d",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.syng.pstep": "18af7b7813f237bbeb9e8a8eee01e0c4de968bc3e40d4cfd584a5e5e61674dc9",
+    "indexes/syng/chm13-grch38-flnc-v1/graph/pan.syng.spos": "2bea6ebd4217a46dd699aebb93e3de15742ece0e3d0bec267ac2fdf18dc0d7b7",
+    "indexes/syng/chm13-grch38-flnc-v1/inputs/flnc.fa": "027278e762dcce79a325d45202366c9d986e89220818ed24c091681bd931d50e",
+    "indexes/syng/chm13-grch38-flnc-v1/inputs/references.fa": "852032a99b21ca929392f2e470759f4b583c9f5366e12a7aaa43e4ea4f8d4251",
+    "results/syng-flnc-v1/annotation/chm13.graph-path.gff3.gz": "7b57b34bbd48c0e703b8d997a580822b133386f172bed18f5d2d8b33e5829eb0",
+    "results/syng-flnc-v1/annotation/gencode.v37.pc_transcripts.fa.gz": "6796fe16678cbe05b2014e31e37fb4c97e96d38d4b36ce4437ae69a486527e8d",
+    "results/syng-flnc-v1/annotation/references.fa.fai": "49fd960f08e443ce0dba57b74333714b55b37d0f385bdd0e7bd8cf82322dcf3b",
+    "tools/fusion-census-v1/census-walk": "9664cf01e1d9b1996f799ad76de9dc62796d0f5d63018ac8d748cb8c3fe5f5a0"
+  },
+  "methods_sha256": {
+    "notes/rna-first-heldout.md": "1cee63833a0a023126fcc111c06e2fa72318c25b3010a1967cf3b756a80a727a",
+    "scripts/census_nominate.py": "6a9ff2bf8e9e7119c50ff24cabf00ac2c7e30dd9aa3fa3e54dfb8cccd5e5afb6",
+    "scripts/census_refine.py": "7d150747f6425727bb3dca56328e6c5ea79b1e389002d19fd9432b4a482c6316",
+    "scripts/census_splice_compare.py": "a6af37dc7e6ecfa448e3c22f73a247314ac04dbea59e11559c2c9d157b414b09",
+    "scripts/rna_census/heldout_inputs.py": "cbcc164d8b9a45e74a99152e72640acda75fa6dbc83a7e12265e4642d3b2cb07"
+  },
+  "phase_workers": 12,
+  "prior_pilot_bucket": 0,
+  "stage": "unselected long RNA reads, hash bucket 1/100, no known targets",
+  "wall_clock_deadline": null
+}

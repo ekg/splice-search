@@ -2,6 +2,8 @@
 
 **Proposed, 2026-11-24.** First scan the April femur PacBio FLNC paths without a gene list. Then test a filtered short-read RNA graph against an unfiltered baseline before scaling to other specimens. The unit of discovery is an **oriented RNA junction on an observed read**, not a gene pair, a graph edge or a DNA translocation. “All” means all detectable candidates in the assayed libraries, with exclusions and unassessable reads reported. Unexpressed rearrangements, absent specimens and indistinguishable paralogs are outside that claim.
 
+**2026-11-27 update:** The independent [held-out RNA test and full-library launch](rna-first-full.md) supersede the pilot-only status below. This is now blind RNA discovery on the full April input; it is not yet a completed event table or a genome-wide short-read count.
+
 **Implementation update, 2026-11-25:** the synthetic controls, [blind 1% pilot and independent splice-aware comparison](fusion-census-pilot.md) have now run. The known cis junction was recovered without supplying its sequence. Short arms account for many misses; neither a full de novo scan nor the short-read filter benchmark has run. The design below records the original plan.
 
 ## 1. Start from the graph we have

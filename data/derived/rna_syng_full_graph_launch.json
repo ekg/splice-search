@@ -1,0 +1,18 @@
+{
+  "adapter_sha256": "fb9265018cd01d96a12ee5222db42a956152db748043325ded0e306a8c8dc62f",
+  "code": {
+    "build_full_walk.sh": "d55a01f38ac90b926ae88b88de3c31eeb08bed8fb40e249167f8dbed9a0581a5",
+    "census_nominate.py": "6a9ff2bf8e9e7119c50ff24cabf00ac2c7e30dd9aa3fa3e54dfb8cccd5e5afb6",
+    "census_refine.py": "7d150747f6425727bb3dca56328e6c5ea79b1e389002d19fd9432b4a482c6316",
+    "full_graph.py": "64db7cfd690916bb519e9dd5468ecc0f7d3e12557146cff01c58dafec0d18f64",
+    "full_observations.py": "2f7d9a5e64c4f5706bf282e2cbdc94769b7352818ae1c508b0eaf6967b1bd7e0",
+    "full_walk.rs": "c7e90515b60db1f388bdba76fc56e8a098ff118e19ef9748d08b294149b36751",
+    "heldout_inputs.py": "cbcc164d8b9a45e74a99152e72640acda75fa6dbc83a7e12265e4642d3b2cb07"
+  },
+  "deadline": null,
+  "heldout_acceptance": "58c4047e7372c9779e9b7fe6adf3ecfc55aaf56559447a7d8ce2f739144774c1",
+  "input_sha256": "2b8bf51e80c80750cbfd43711fda3f81138810cc65557a9f84f439788a5ea8ac",
+  "native_atlas_threads": 12,
+  "scope": "RNA path graph nominations and base refinement only; verify single/multiple/absent placements by exhaustive matching on both reference assemblies",
+  "verified_build": "822886f835884e64d5af630093926a825a9df184bc24b27440909425701b18d7"
+}

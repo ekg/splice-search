@@ -1,0 +1,9 @@
+{
+  "bases": 16625394756,
+  "chunk_count": 101,
+  "config": "0983a308157f4f63835be0f5c8d633f349b8347f7ee9b814b2b28601278d5d01",
+  "input_manifest_sha256": "7346ab66dc96e29b980cf01def85a04493955ba2d82cf77508a5865963c3c2cf",
+  "input_sha256": "027278e762dcce79a325d45202366c9d986e89220818ed24c091681bd931d50e",
+  "paths": 15112246,
+  "zero_duplicate_movie_holes": true
+}

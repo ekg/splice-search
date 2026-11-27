@@ -1,0 +1,51 @@
+{
+  "bucket_1_molecules": 151154,
+  "fixture_sha256": "f0177ca0f0bb933f1e2db824b1e462fcf9b21e81ff759f4c24dda2e9298455cf",
+  "limits": "New observations may remain singletons or library chimeras. No full-library discovery or raw short-read recount here.",
+  "method_sha256": "b705064086030803190cb9af90e6f58fd514564504e436de1f61806c7116e898",
+  "observations": {
+    "additional_distinct_ZMW": 169,
+    "mapper_physical_paths": 1651,
+    "models_with_additional_qualified_observation": 167,
+    "qualified_exact_models": 1131,
+    "qualified_models_with_2plus_ZMW": 14,
+    "reference_path_counts": {
+      "CHM13": 25,
+      "GRCh38": 195
+    },
+    "reference_scope": "CHM13 and GRCh38 contiguous paths and supplied transcript entries, not all ordinary RNAs or cDNA artefact exclusion",
+    "shorter_mapped_arm_bins": {
+      "100-149": {
+        "additional_checked_pairs": 130,
+        "graph_compatible": 102,
+        "graph_or_checked_rescue": 232,
+        "mapper_pairs": 297
+      },
+      "150-249": {
+        "additional_checked_pairs": 37,
+        "graph_compatible": 398,
+        "graph_or_checked_rescue": 435,
+        "mapper_pairs": 490
+      },
+      "250+": {
+        "additional_checked_pairs": 3,
+        "graph_compatible": 883,
+        "graph_or_checked_rescue": 886,
+        "mapper_pairs": 919
+      }
+    },
+    "spliced_reference_entries": 104760,
+    "status_pairs": {
+      "no_close_exact_anchors": 97,
+      "no_other_axis_pair": 74,
+      "nonunique_genome_anchor": 74,
+      "single_template_covers_window": 2,
+      "source_checked_split_for_review": 1158,
+      "window_unassessable_or_long_insert": 301
+    },
+    "unit": "physical mapper pairs on individual RNA paths; baseline is graph nomination compatibility, not a validated call"
+  },
+  "observations_sha256": "0053e4ffd0b7807ba2ef5ad6e0aec5804915228d7cd95e9a8f2a1d7ca1b90200",
+  "result_seal_sha256": "2072d78aca15d7de9f9ca6e400249319e664fe905d2eedb5696295f2aaa69e15",
+  "short_arm_increment_gate": true
+}

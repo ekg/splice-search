@@ -1,0 +1,10 @@
+{
+  "method_sha256": "b705064086030803190cb9af90e6f58fd514564504e436de1f61806c7116e898",
+  "negative_or_not_testable_reads": 6,
+  "passed": true,
+  "planted_100_149_orientations": 2,
+  "planted_150_249_orientations": 2,
+  "reverse_complement_model_id_recovers": true,
+  "seal_sha256": "0b8811578b35dd7adea6ca2251c5b07d81b332a82adada7a7908a8cac3f1c679",
+  "spliced_reference_veto_exercised": true
+}

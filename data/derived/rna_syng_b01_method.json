@@ -1,0 +1,17 @@
+{
+  "cpu_cap": 16,
+  "exact_counter_sha256": "b411b9e3ab09456730618add91123a957867921f0f9737c395c15e51cbd7481a",
+  "method_sha256": {
+    "census_nominate.py": "6a9ff2bf8e9e7119c50ff24cabf00ac2c7e30dd9aa3fa3e54dfb8cccd5e5afb6",
+    "census_pilot_review.py": "483c017216f2eb089a23346013c3d9187c28eba3567163142468d83da5b4cda7",
+    "census_refine.py": "7d150747f6425727bb3dca56328e6c5ea79b1e389002d19fd9432b4a482c6316",
+    "census_splice_compare.py": "a6af37dc7e6ecfa448e3c22f73a247314ac04dbea59e11559c2c9d157b414b09",
+    "heldout_inputs.py": "cbcc164d8b9a45e74a99152e72640acda75fa6dbc83a7e12265e4642d3b2cb07",
+    "literal_panel.cpp": "0971ce6b022157b24a209e5bd9793c54db7eebf72a43c9a5bb0d710252ab2b11",
+    "qualify_heldout.py": "e99b594ba1df4e66e44c0638c204c8b06ebcc02906da29fd2b30f7532819527a",
+    "rescue.py": "f964c8e76b62ffb3d7c78fa66da4092009f6bfa4ba8c97a80a32df3726e7ca31",
+    "rna-first-heldout.md": "1cee63833a0a023126fcc111c06e2fa72318c25b3010a1967cf3b756a80a727a"
+  },
+  "qualification": "frozen procedure and controls before outcome inspection; only a held-out method gate, not a specimen callset",
+  "wall_clock_deadline": null
+}
