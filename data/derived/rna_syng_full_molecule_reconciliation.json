@@ -1,0 +1,42 @@
+{
+  "bases": 16625394756,
+  "checker_sha256": "57d136c52a8289d57adb9992154a6bb8cb9f9ed0aecd942a0f920bcee7b21c66",
+  "discovery_ZMW_bridge_pairs_refound": 130388,
+  "distinct_ZMW_originating_these_pairs": 126602,
+  "distinct_ZMW_with_any_countable_bridge": 158627,
+  "distinct_ZMW_with_any_specific_bridge": 122999,
+  "families": 109791,
+  "full_counts_equal_reduction_of_private_molecule_ledgers": true,
+  "fully_rehashed_blocks": 101,
+  "known_control": {
+    "any_stored_tile": 464,
+    "blind_base_model_dispositions": {
+      "ordinary_or_competing_signature": 1
+    },
+    "blind_base_model_provisional_ZMW": 293,
+    "blind_base_models": 1,
+    "both_short_and_full112_ZMW": 434,
+    "distinct_short_bridge_families_from_control_models": 1,
+    "families": [
+      {
+        "context_models_including_proposers": 27,
+        "directly_proposing_models": 1,
+        "exact_ZMW": 450,
+        "shared": true
+      }
+    ],
+    "full112_without_short": 0,
+    "full_112nt": 434,
+    "original_and_recount_control_IDs_and_tile_labels_identical": true,
+    "provisional_with_full112": 293,
+    "short_family_union_ZMW": 450,
+    "short_without_full112": 16,
+    "three_at_expected_orientation_and_spacing": 444
+  },
+  "limits": "One library. A molecule, a bridge sequence and a local model are different units. Shared bridge counts are not abundances for each possible source. The historical control is a replay, not independent replication.",
+  "old_control_ledger_sha256": "ea02165dea843e2599311f87873cc342ed703115ea4a9d6ddcf3bea4aa925b70",
+  "paths": 15112246,
+  "recount_sha256": "31896205bc0966ff1a0656c341ef116e3f88967138271ad7fbe56bd395a06df7",
+  "shared_families": 7038,
+  "specific_models": 102753
+}

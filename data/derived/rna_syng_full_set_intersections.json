@@ -1,0 +1,52 @@
+{
+  "control_bits_exact_short_exact112_three_stored_any_stored": {
+    "0000": 0,
+    "0001": 14,
+    "0010": 0,
+    "0011": 0,
+    "0100": 0,
+    "0101": 0,
+    "0110": 0,
+    "0111": 0,
+    "1000": 0,
+    "1001": 6,
+    "1010": 0,
+    "1011": 10,
+    "1100": 0,
+    "1101": 0,
+    "1110": 0,
+    "1111": 434
+  },
+  "control_provisional_distinct_ZMW_by_route_not_additive": {
+    "graph": 293
+  },
+  "control_short_family_word_lengths": [
+    71
+  ],
+  "inputs": {
+    "full-RNA-description": "32d9d5bca68f5f9258a17092c468d74a9070f40dace16ae6838ec3cedbeba3c6",
+    "full-RNA-molecule-reconciliation": "9a03f22a47b0c31b92019b81b2e3049305a03e8e3582e240055d34813fa178b1",
+    "full-RNA-recount": "31896205bc0966ff1a0656c341ef116e3f88967138271ad7fbe56bd395a06df7"
+  },
+  "method": "df70143a83db22233503377819e4b37685a7cd2f092e1dc2ed049a6cddcf3c42",
+  "models_with_exact_assay_but_no_scoreable_stored_tag": 29200,
+  "recurrent_physical_bits_diverse_screened_complete_sequences_single_oriented_exonic_pair_scoreable_stored_tile": {
+    "000": 508,
+    "001": 1308,
+    "010": 59,
+    "011": 165,
+    "100": 807,
+    "101": 2033,
+    "110": 86,
+    "111": 308
+  },
+  "recurrent_physical_unique_exonic_pair_with_different_gene_labels": 212,
+  "scope": "Sets compared by molecule or by local model within the explicitly named universe. A shared word is literal in multiple observed model contexts. Recurrence, annotation, genome mechanism, distinct extraction and protein are separate.",
+  "unique_different_labels_and_diverse_sequences": 86,
+  "within_all_exact_family_molecules_bits_originating_any_family_and_carrying_any_model_specific_bridge": {
+    "00": 20313,
+    "01": 11712,
+    "10": 15315,
+    "11": 111287
+  }
+}

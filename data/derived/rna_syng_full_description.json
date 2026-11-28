@@ -1,0 +1,78 @@
+{
+  "FLNC_molecules": 15112246,
+  "RNA_disposition": {
+    "no_qualified_bridge": 108010,
+    "one_colinear_chain": 4276,
+    "one_physical_split": 92274,
+    "ordinary_or_competing_signature": 9141,
+    "recurrent_colinear_chain": 929,
+    "recurrent_physical_split": 5274
+  },
+  "bases": 16625394756,
+  "binding": {
+    "code": "c77d28a1e67323f8768a953683f1dad0bba0834246dadd7a777b73dc91223abd",
+    "engineering_gate": "baedf354d53960d9863e493798a2f300fa6db00701058cd67f482a86aacbe56a",
+    "frozen_RNA": "efc8bc3844b69e1761880513d6696065ad7a6401cbca6d4e51fb51a626bd9d1a",
+    "recount": "31896205bc0966ff1a0656c341ef116e3f88967138271ad7fbe56bd395a06df7"
+  },
+  "family_rows": 109791,
+  "geometries_by_disposition": {
+    "no_qualified_bridge": {
+      "distant_forward_cis": 1945,
+      "distant_forward_cis,forward_cis": 3,
+      "forward_cis": 4634,
+      "forward_cis,reverse_order_cis": 77,
+      "reverse_order_cis": 50392,
+      "strand_switch_cis": 6582,
+      "trans": 44377
+    },
+    "one_colinear_chain": {
+      "forward_cis": 3308,
+      "forward_cis,reverse_order_cis": 210,
+      "reverse_order_cis": 758
+    },
+    "one_physical_split": {
+      "distant_forward_cis": 1921,
+      "distant_forward_cis,forward_cis": 9,
+      "forward_cis": 13,
+      "reverse_order_cis": 41004,
+      "strand_switch_cis": 4586,
+      "trans": 44741
+    },
+    "ordinary_or_competing_signature": {
+      "distant_forward_cis": 160,
+      "distant_forward_cis,forward_cis": 4,
+      "forward_cis": 1364,
+      "forward_cis,reverse_order_cis": 563,
+      "reverse_order_cis": 3580,
+      "strand_switch_cis": 403,
+      "trans": 3067
+    },
+    "recurrent_colinear_chain": {
+      "forward_cis": 765,
+      "forward_cis,reverse_order_cis": 82,
+      "reverse_order_cis": 82
+    },
+    "recurrent_physical_split": {
+      "distant_forward_cis": 84,
+      "distant_forward_cis,forward_cis": 1,
+      "distant_forward_cis,reverse_order_cis": 1,
+      "forward_cis": 1,
+      "reverse_order_cis": 3307,
+      "strand_switch_cis": 237,
+      "trans": 1643
+    }
+  },
+  "model_rows": 219904,
+  "private_unit_sha256": "8702ae83850308d302cb85ea8e1a0d1258bc9a5a8c11e2b1724bb38b7f729e3f",
+  "recurrent_physical_with_an_assessable_balanced_stored_63mer": 3814,
+  "recurrent_physical_with_at_least_two_distinct_full_length_sequences": 3234,
+  "recurrent_physical_with_one_unambiguous_exonic_sense_gene_pair_across_all_cuts": 618,
+  "scope": "Native exon and gene-span annotations after freeze; labels tied/unknown where appropriate. Counts are per distinct April movie/hole and include discovery molecules. Full-length sequence/end diversity is not independent extraction or proof against cDNA artefacts. Separate rank for actually stored nodes and local split evidence. No RNA fraction interpreted as tumour cell fraction.",
+  "tables": {
+    "model-context.tsv.gz": "57c36afc6c310323d14fd28e093d033e21f87175d70372871ac0d519ffc8384f",
+    "recurrent-colinear.tsv": "9b87b8e38948b9921fdf35d3d1a0e61f105cdee99339cd0f67c2303c39b07c9e",
+    "recurrent-physical.tsv": "dde8a40ceb977d1d3e1886ae9b31fdfce5e1ff827ab8816bde5b9b70fb052a61",
+    "sequence-family-context.tsv.gz": "fd82bbab97d5865b8ab4ee2212bbaf4e9f0ab336bedcbe12a610d7a610f92d84"
+  }
+}

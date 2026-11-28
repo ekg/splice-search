@@ -1,0 +1,27 @@
+{
+  "axes": {
+    "CHM13": {
+      "bases": 16625394756,
+      "heldout_reproduced": 151154,
+      "hits": 18119933,
+      "paths": 15112246,
+      "physical_pairs": 167287,
+      "physical_paths": 161893
+    },
+    "GRCh38": {
+      "bases": 16625394756,
+      "heldout_reproduced": 151154,
+      "hits": 18396744,
+      "paths": 15112246,
+      "physical_pairs": 169903,
+      "physical_paths": 164350
+    }
+  },
+  "axis_receipt_sha256": {
+    "CHM13": "76963ebda7972e6616bf393ca1d578ce0c125b6467ead0a3f86dae5396ec9536",
+    "GRCh38": "a3d98c32b0d45ff32091f2d13cb2763aa506ebacfcc55dd2aeac0a920b150b7c"
+  },
+  "config": "0983a308157f4f63835be0f5c8d633f349b8347f7ee9b814b2b28601278d5d01",
+  "semantics": "All molecules mapped, not a junction callset. Two axes are comparator references, not independent specimens.",
+  "source": "0b2573af374d9f2d621d87eb469b745c1a69555b5441b5cec4f458b8210c0812"
+}

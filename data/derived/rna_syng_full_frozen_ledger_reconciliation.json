@@ -1,0 +1,25 @@
+{
+  "all_local_models": 219904,
+  "disjoint_dispositions": {
+    "no_qualified_bridge": 108010,
+    "one_colinear_chain": 4276,
+    "one_physical_split": 92274,
+    "ordinary_or_competing_signature": 9141,
+    "recurrent_colinear_chain": 929,
+    "recurrent_physical_split": 5274
+  },
+  "freeze_receipt_sha256": "efc8bc3844b69e1761880513d6696065ad7a6401cbca6d4e51fb51a626bd9d1a",
+  "model_specific_assays": 102753,
+  "recurrent_physical_nonexclusive": {
+    "with_repeated_identical_bridge": 5274,
+    "with_scoreable_balanced_stored_node": 3814
+  },
+  "recurrent_physical_split_distinct_ZMW_histogram": {
+    "10+": 80,
+    "2": 4327,
+    "3-4": 647,
+    "5-9": 220
+  },
+  "scope": "Recomputed distinct molecule unions and exact model/word IDs on frozen RNA ledgers. Discovery support only, not total abundance, artefact exclusion or biological prevalence.",
+  "screened_observation_rows": 199093
+}

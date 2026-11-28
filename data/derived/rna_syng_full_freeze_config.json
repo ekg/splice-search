@@ -1,0 +1,13 @@
+{
+  "code_sha256": "4e96b949d85f2c64c9b47b37b931fedf73488691996557475e44a2ec294dff08",
+  "collector_sha256": "721cc19505730727a9711081d36d477cd1c8edf5ba654460131221ee36be8704",
+  "protocol": "physical and colinear groups separate; no DNA/caller/gene seeds; retain all local models, test all qualified 31+insert+31 observed bridges including singletons; diagnostic crossing nodes use >=15 bases per arm",
+  "sources": {
+    "annotated-rna-competitors": "aae58bd1e5c2ed36901286ea5b2f185ff9583f06dcb2dec916c3940bd7d2b400",
+    "b01-RNA-freeze": "82615fe24f3d4e6fea852ddb7173c950f0d43ef2b15fb8a702368a345a0afc3f",
+    "full-collected": "37c7bbc2f0c252ba47ef20efc1fb6ad47ca7d0122fb127436ad1f71b6c5a50aa",
+    "full-graph-parity": "814c3946f79eff1add6fec0936177d60147ec1a81709ad7539d7c322d8212616",
+    "signature-scan-fixture": "c89cda13d9a2ca95821f96bbad2b175bd26420e0f94c9772b802451142ae2de0"
+  },
+  "stage": "full"
+}

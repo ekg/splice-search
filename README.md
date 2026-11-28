@@ -29,7 +29,7 @@ scripts below). No network access is needed to read it.
 | **DNA-first SYNG pilot:** 28 non-FGFR3 junction nominees; 9 of 10 audited supported by paired tumour/PBMC WGS | [Results and scope](notes/dna-syng-breakend-pilot.md) · [candidate table](data/derived/dna_syng_pilot_v1.tsv) |
 | Longitudinal intake and normal-panel readiness | [`notes/longitudinal-first-checkpoint.md`](notes/longitudinal-first-checkpoint.md) |
 | **Analysis plan: a specimen-by-specimen tumour history and HPRCv2 matched-normal diplotype** | [`notes/longitudinal-tumour-and-normal-genome-plan.md`](notes/longitudinal-tumour-and-normal-genome-plan.md) |
-| **RNA-first full April library:** new short-arm route tested on 151,154 held-out molecules; blind discovery running on all 15.1 million | [Measured results, scope and run](notes/rna-first-full.md) · [held-out protocol](notes/rna-first-heldout.md) |
+| **Blind RNA-first discovery and recount on 15.1 million April molecules:** 5,274 recurrent split models in one library, not a count of independent fusions | [Long-read results and control](notes/rna-first-full.md#full-library-catalogue-and-recount) · [held-out protocol](notes/rna-first-heldout.md) |
 | **Blind 1% Iso-Seq fusion pilot: split-supported models, known-junction recovery and short-arm misses** (2026-11-25) | [`notes/fusion-census-pilot.md`](notes/fusion-census-pilot.md) |
 | **Plan: discover and rank genome-wide RNA fusions, then benchmark short-read filtering** | [`notes/genome-wide-fusion-analysis-plan.md`](notes/genome-wide-fusion-analysis-plan.md) |
 | **Public Iso-Seq junction evidence, HPRC2/CHM13 graph and exon projections** (2026-11-24) | [`notes/isoseq-syng.md`](notes/isoseq-syng.md) |
