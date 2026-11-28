@@ -1,0 +1,15 @@
+subset	width_bp	origin_offset_bp	models	occupied_windows	distinct_window_pairs	components	one_model_components	largest_component_models	models_with_bin_pair_dependent_on_coupled_cut
+all	1	0	741	1424	741	683	647	9	506
+all	1000	0	741	899	562	388	347	151	3
+all	1000	500	741	897	576	386	345	153	3
+all	10000	0	741	806	539	324	259	154	0
+all	10000	5000	741	805	539	323	262	158	0
+all	100000	0	741	683	528	236	167	166	0
+all	100000	50000	741	682	530	237	165	218	0
+not_flagged_at_either_end	1	0	521	1040	521	519	517	2	354
+not_flagged_at_either_end	1000	0	521	885	512	391	350	45	2
+not_flagged_at_either_end	1000	500	521	887	515	391	350	45	2
+not_flagged_at_either_end	10000	0	521	796	503	328	263	46	0
+not_flagged_at_either_end	10000	5000	521	795	502	327	264	48	0
+not_flagged_at_either_end	100000	0	521	677	492	242	169	51	0
+not_flagged_at_either_end	100000	50000	521	676	497	241	166	69	0

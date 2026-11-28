@@ -1,0 +1,7 @@
+disposition	models	with_specific_short_assay	any_library_exact	multiple_libraries_exact	diverse_in_multiple_libraries	with_supported_DNA_geometry
+no_qualified_bridge	108010	0	0	0	0	47
+one_colinear_chain	4276	4276	850	456	200	0
+one_physical_split	92274	92274	816	473	245	22
+ordinary_or_competing_signature	9141	0	0	0	0	28
+recurrent_colinear_chain	929	929	573	419	240	0
+recurrent_physical_split	5274	5274	440	330	227	28

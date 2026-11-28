@@ -1,22 +1,12 @@
-# FGFR3–TACC3 fusion inhibition research
+# Splice Search
 
-The goal is to **inhibit the FGFR3–TACC3 fusion itself**, ideally while preserving
-normal FGFR3 and TACC3 function. The inhibitor survey is the starting evidence base,
-not the endpoint. The programme covers **glioblastoma** and **urothelial carcinoma**,
-with other models used where they help test mechanism.
+**[Read the report: RNA junctions and the rearranged April tumour genome](reports/splice-search/README.md).** We searched 15,112,246 long RNA molecules from one femur specimen without starting from genes or DNA calls. Of 5,274 recurrent split models, 440 had a specific sequence hit in at least one of eight short-read libraries; 28 were compatible with 26 previously supported local DNA joins. These counts describe different kinds of evidence, not numbers of functional gene fusions.
 
-Start with the [research vision](VISION.md): establish fusion dependence, benchmark
-kinase inhibition, test fusion depletion, and investigate junction recognition and
-TACC3-dependent assembly. It separates published evidence from hypotheses and sets
-out experiments that could support or rule out each route. **FGFR3 isoform selectivity,
-fusion selectivity, and selective tumour dependence are different claims.**
+- [All candidates and how to look one up](scripts/splice_atlas/GUIDE.md): the complete row-level atlas, including singletons and failed screens, stays on the analysis host. The report and aggregate tables are readable offline from this private repository.
+- [How the search worked](reports/splice-search/methods.md): what was frozen, what was counted and what each test can miss.
+- [The original FGFR3–TACC3 research vision](VISION.md) and [inhibitor survey](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) are preserved. Their published disease cohorts and hypotheses are **not** treatment evidence for this specimen. The literature search date (2026-11-11) and `make all` reproduction instructions below apply to that archive, not to the sequencing analysis.
 
-The original candidate-inhibitor report is preserved as an archival record with its
-laboratory and clinical shortlists, evidence table, resistance analysis and validation
-plan. Read it alongside the corrections and qualifications linked below.
-
-**Search date: 2026-11-11.** Regenerating the record: `make all` (or the individual
-scripts below). No network access is needed to read it.
+The GitHub repository is now `ekg/splice-search`. Frozen analysis paths on the host still use `fgfr3-tacc3`; moving those inputs would break their provenance.
 
 ## Read this first
 
@@ -65,13 +55,13 @@ scripts below). No network access is needed to read it.
 
 ```
 VISION.md          research goal, modality hypotheses, causal tests and decision gates
-reports/            the deliverable, verbatim from the session log
+reports/            Splice Search report and archived inhibitor survey
 data/sources/       sources.csv (hand registry) -> resolved.csv (machine-verified)
                     abstracts/<key>.txt (one per source), gene_ids.json, url_checks.csv
 data/trials/        raw ClinicalTrials.gov v2 JSON + summary CSV (11 studies)
 data/labels/        openFDA label sections used for the exposure arithmetic
 data/compounds/     PubChem MW/formula for every compound in the tables
-data/derived/       unbound_exposure.csv
+data/derived/       sequencing evidence summaries and archived exposure calculations
 data/raw/           tool-calls.jsonl (full research log), session provenance + hash
 notes/              roadmap, design memo, variant architecture, search log, errata,
                     decision log, evidence gaps
@@ -79,7 +69,7 @@ notes/              roadmap, design memo, variant architecture, search log, erra
 scripts/            export, fetch, resolve, derive — all rerunnable
 ```
 
-## Reproduce
+## Reproduce the archived inhibitor survey
 
 ```bash
 python3 scripts/export_session_artifacts.py   # re-extract report + log from the pi session

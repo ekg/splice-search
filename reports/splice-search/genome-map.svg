@@ -1,0 +1,1470 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 685" role="img" aria-labelledby="title desc">
+<title id="title">April tumour DNA: how many local joins link each pair of chromosomes?</title>
+<desc id="desc">Left: all 741 supported models. Right: the same count excluding 220 that touch a bounded tumour depth peak. Rows and columns are chromosomes; each model is counted once, not an independent somatic event. Numbers are printed in every occupied cell. See the companion TSV for all cells.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#193147}.head{font-size:20px;font-weight:bold}.lab{font-size:13px}.num{font-size:11px;font-variant-numeric:tabular-nums}.note{font-size:15px}</style>
+<rect width="1220" height="685" fill="white"/>
+<text x="28" y="34" class="head">All supported local DNA joins (741)</text>
+<text x="45" y="101" class="lab" text-anchor="end">1</text>
+<text x="63" y="79" class="lab" text-anchor="middle">1</text>
+<g><title>chr1 / chr1: 5 local models</title><rect x="52" y="86" width="21" height="21" fill="#a0bac3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="62.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">5</text>
+</g>
+<g><title>chr1 / chr2: 0 local models</title><rect x="74" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr3: 0 local models</title><rect x="96" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr4: 0 local models</title><rect x="118" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr5: 0 local models</title><rect x="140" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr6: 0 local models</title><rect x="162" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr7: 0 local models</title><rect x="184" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr8: 0 local models</title><rect x="206" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr9: 0 local models</title><rect x="228" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr10: 0 local models</title><rect x="250" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr11: 0 local models</title><rect x="272" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr12: 3 local models</title><rect x="294" y="86" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr1 / chr13: 0 local models</title><rect x="316" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr14: 0 local models</title><rect x="338" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr15: 0 local models</title><rect x="360" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr16: 0 local models</title><rect x="382" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr17: 1 local models</title><rect x="404" y="86" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr1 / chr18: 0 local models</title><rect x="426" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr19: 1 local models</title><rect x="448" y="86" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr1 / chr20: 0 local models</title><rect x="470" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr21: 0 local models</title><rect x="492" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr22: 0 local models</title><rect x="514" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chrX: 0 local models</title><rect x="536" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chrY: 0 local models</title><rect x="558" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="123" class="lab" text-anchor="end">2</text>
+<text x="85" y="79" class="lab" text-anchor="middle">2</text>
+<g><title>chr2 / chr2: 114 local models</title><rect x="74" y="108" width="21" height="21" fill="#115068" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="84.5" y="122.5" text-anchor="middle" class="num" style="fill:white">114</text>
+</g>
+<g><title>chr2 / chr3: 0 local models</title><rect x="96" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr4: 1 local models</title><rect x="118" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="128.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr5: 0 local models</title><rect x="140" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr6: 21 local models</title><rect x="162" y="108" width="21" height="21" fill="#618b9b" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="172.5" y="122.5" text-anchor="middle" class="num" style="fill:white">21</text>
+</g>
+<g><title>chr2 / chr7: 1 local models</title><rect x="184" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="194.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr8: 0 local models</title><rect x="206" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr9: 0 local models</title><rect x="228" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr10: 3 local models</title><rect x="250" y="108" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="260.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr2 / chr11: 0 local models</title><rect x="272" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr12: 0 local models</title><rect x="294" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr13: 4 local models</title><rect x="316" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="326.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr14: 4 local models</title><rect x="338" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="348.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr15: 1 local models</title><rect x="360" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="370.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr16: 0 local models</title><rect x="382" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr17: 0 local models</title><rect x="404" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr18: 4 local models</title><rect x="426" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="436.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr19: 0 local models</title><rect x="448" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr20: 1 local models</title><rect x="470" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="480.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr21: 0 local models</title><rect x="492" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr22: 0 local models</title><rect x="514" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chrX: 16 local models</title><rect x="536" y="108" width="21" height="21" fill="#6e95a3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="122.5" text-anchor="middle" class="num" style="fill:white">16</text>
+</g>
+<g><title>chr2 / chrY: 0 local models</title><rect x="558" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="145" class="lab" text-anchor="end">3</text>
+<text x="107" y="79" class="lab" text-anchor="middle">3</text>
+<g><title>chr3 / chr3: 9 local models</title><rect x="96" y="130" width="21" height="21" fill="#88a8b3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="106.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">9</text>
+</g>
+<g><title>chr3 / chr4: 0 local models</title><rect x="118" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr5: 0 local models</title><rect x="140" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr6: 0 local models</title><rect x="162" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr7: 0 local models</title><rect x="184" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr8: 1 local models</title><rect x="206" y="130" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="216.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr3 / chr9: 0 local models</title><rect x="228" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr10: 0 local models</title><rect x="250" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr11: 0 local models</title><rect x="272" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr12: 1 local models</title><rect x="294" y="130" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr3 / chr13: 0 local models</title><rect x="316" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr14: 0 local models</title><rect x="338" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr15: 0 local models</title><rect x="360" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr16: 0 local models</title><rect x="382" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr17: 0 local models</title><rect x="404" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr18: 0 local models</title><rect x="426" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr19: 0 local models</title><rect x="448" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr20: 0 local models</title><rect x="470" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr21: 0 local models</title><rect x="492" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr22: 0 local models</title><rect x="514" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chrX: 0 local models</title><rect x="536" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chrY: 0 local models</title><rect x="558" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="167" class="lab" text-anchor="end">4</text>
+<text x="129" y="79" class="lab" text-anchor="middle">4</text>
+<g><title>chr4 / chr4: 11 local models</title><rect x="118" y="152" width="21" height="21" fill="#7fa1ae" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="128.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">11</text>
+</g>
+<g><title>chr4 / chr5: 0 local models</title><rect x="140" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr6: 0 local models</title><rect x="162" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr7: 1 local models</title><rect x="184" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="194.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr8: 0 local models</title><rect x="206" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr9: 6 local models</title><rect x="228" y="152" width="21" height="21" fill="#99b4be" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="238.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">6</text>
+</g>
+<g><title>chr4 / chr10: 1 local models</title><rect x="250" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="260.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr11: 1 local models</title><rect x="272" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="282.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr12: 1 local models</title><rect x="294" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr13: 0 local models</title><rect x="316" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr14: 0 local models</title><rect x="338" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr15: 0 local models</title><rect x="360" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr16: 0 local models</title><rect x="382" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr17: 0 local models</title><rect x="404" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr18: 0 local models</title><rect x="426" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr19: 0 local models</title><rect x="448" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr20: 0 local models</title><rect x="470" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr21: 0 local models</title><rect x="492" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr22: 0 local models</title><rect x="514" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chrX: 0 local models</title><rect x="536" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chrY: 0 local models</title><rect x="558" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="189" class="lab" text-anchor="end">5</text>
+<text x="151" y="79" class="lab" text-anchor="middle">5</text>
+<g><title>chr5 / chr5: 13 local models</title><rect x="140" y="174" width="21" height="21" fill="#779ca9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="150.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">13</text>
+</g>
+<g><title>chr5 / chr6: 1 local models</title><rect x="162" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="172.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr7: 0 local models</title><rect x="184" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr8: 0 local models</title><rect x="206" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr9: 0 local models</title><rect x="228" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr10: 0 local models</title><rect x="250" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr11: 1 local models</title><rect x="272" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="282.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr12: 1 local models</title><rect x="294" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr13: 1 local models</title><rect x="316" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="326.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr14: 1 local models</title><rect x="338" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="348.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr15: 0 local models</title><rect x="360" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr16: 0 local models</title><rect x="382" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr17: 1 local models</title><rect x="404" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr18: 0 local models</title><rect x="426" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr19: 4 local models</title><rect x="448" y="174" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr5 / chr20: 0 local models</title><rect x="470" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr21: 1 local models</title><rect x="492" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="502.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr22: 0 local models</title><rect x="514" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chrX: 2 local models</title><rect x="536" y="174" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr5 / chrY: 0 local models</title><rect x="558" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="211" class="lab" text-anchor="end">6</text>
+<text x="173" y="79" class="lab" text-anchor="middle">6</text>
+<g><title>chr6 / chr6: 16 local models</title><rect x="162" y="196" width="21" height="21" fill="#6e95a3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="172.5" y="210.5" text-anchor="middle" class="num" style="fill:white">16</text>
+</g>
+<g><title>chr6 / chr7: 0 local models</title><rect x="184" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr8: 0 local models</title><rect x="206" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr9: 0 local models</title><rect x="228" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr10: 0 local models</title><rect x="250" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr11: 0 local models</title><rect x="272" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr12: 0 local models</title><rect x="294" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr13: 0 local models</title><rect x="316" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr14: 0 local models</title><rect x="338" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr15: 0 local models</title><rect x="360" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr16: 0 local models</title><rect x="382" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr17: 0 local models</title><rect x="404" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr18: 64 local models</title><rect x="426" y="196" width="21" height="21" fill="#2d657a" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="436.5" y="210.5" text-anchor="middle" class="num" style="fill:white">64</text>
+</g>
+<g><title>chr6 / chr19: 0 local models</title><rect x="448" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr20: 0 local models</title><rect x="470" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr21: 1 local models</title><rect x="492" y="196" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="502.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr6 / chr22: 0 local models</title><rect x="514" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chrX: 4 local models</title><rect x="536" y="196" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr6 / chrY: 0 local models</title><rect x="558" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="233" class="lab" text-anchor="end">7</text>
+<text x="195" y="79" class="lab" text-anchor="middle">7</text>
+<g><title>chr7 / chr7: 1 local models</title><rect x="184" y="218" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="194.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr7 / chr8: 1 local models</title><rect x="206" y="218" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="216.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr7 / chr9: 0 local models</title><rect x="228" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr10: 0 local models</title><rect x="250" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr11: 0 local models</title><rect x="272" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr12: 0 local models</title><rect x="294" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr13: 0 local models</title><rect x="316" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr14: 0 local models</title><rect x="338" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr15: 0 local models</title><rect x="360" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr16: 0 local models</title><rect x="382" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr17: 0 local models</title><rect x="404" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr18: 0 local models</title><rect x="426" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr19: 0 local models</title><rect x="448" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr20: 0 local models</title><rect x="470" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr21: 0 local models</title><rect x="492" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr22: 0 local models</title><rect x="514" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chrX: 4 local models</title><rect x="536" y="218" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr7 / chrY: 0 local models</title><rect x="558" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="255" class="lab" text-anchor="end">8</text>
+<text x="217" y="79" class="lab" text-anchor="middle">8</text>
+<g><title>chr8 / chr8: 4 local models</title><rect x="206" y="240" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="216.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr8 / chr9: 0 local models</title><rect x="228" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr10: 0 local models</title><rect x="250" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr11: 0 local models</title><rect x="272" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr12: 1 local models</title><rect x="294" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chr13: 1 local models</title><rect x="316" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="326.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chr14: 0 local models</title><rect x="338" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr15: 0 local models</title><rect x="360" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr16: 0 local models</title><rect x="382" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr17: 5 local models</title><rect x="404" y="240" width="21" height="21" fill="#a0bac3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">5</text>
+</g>
+<g><title>chr8 / chr18: 1 local models</title><rect x="426" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="436.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chr19: 2 local models</title><rect x="448" y="240" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr8 / chr20: 0 local models</title><rect x="470" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr21: 0 local models</title><rect x="492" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr22: 0 local models</title><rect x="514" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chrX: 1 local models</title><rect x="536" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chrY: 0 local models</title><rect x="558" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="277" class="lab" text-anchor="end">9</text>
+<text x="239" y="79" class="lab" text-anchor="middle">9</text>
+<g><title>chr9 / chr9: 2 local models</title><rect x="228" y="262" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="238.5" y="276.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr9 / chr10: 0 local models</title><rect x="250" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr11: 0 local models</title><rect x="272" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr12: 1 local models</title><rect x="294" y="262" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="276.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr9 / chr13: 0 local models</title><rect x="316" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr14: 0 local models</title><rect x="338" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr15: 0 local models</title><rect x="360" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr16: 0 local models</title><rect x="382" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr17: 0 local models</title><rect x="404" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr18: 0 local models</title><rect x="426" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr19: 0 local models</title><rect x="448" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr20: 0 local models</title><rect x="470" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr21: 0 local models</title><rect x="492" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr22: 0 local models</title><rect x="514" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chrX: 0 local models</title><rect x="536" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chrY: 0 local models</title><rect x="558" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="299" class="lab" text-anchor="end">10</text>
+<text x="261" y="79" class="lab" text-anchor="middle">10</text>
+<g><title>chr10 / chr10: 34 local models</title><rect x="250" y="284" width="21" height="21" fill="#4b7b8d" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="260.5" y="298.5" text-anchor="middle" class="num" style="fill:white">34</text>
+</g>
+<g><title>chr10 / chr11: 0 local models</title><rect x="272" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr12: 4 local models</title><rect x="294" y="284" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr10 / chr13: 0 local models</title><rect x="316" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr14: 0 local models</title><rect x="338" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr15: 0 local models</title><rect x="360" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr16: 0 local models</title><rect x="382" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr17: 0 local models</title><rect x="404" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr18: 0 local models</title><rect x="426" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr19: 0 local models</title><rect x="448" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr20: 3 local models</title><rect x="470" y="284" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="480.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr10 / chr21: 1 local models</title><rect x="492" y="284" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="502.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr10 / chr22: 0 local models</title><rect x="514" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chrX: 4 local models</title><rect x="536" y="284" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr10 / chrY: 0 local models</title><rect x="558" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="321" class="lab" text-anchor="end">11</text>
+<text x="283" y="79" class="lab" text-anchor="middle">11</text>
+<g><title>chr11 / chr11: 3 local models</title><rect x="272" y="306" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="282.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr11 / chr12: 0 local models</title><rect x="294" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr13: 0 local models</title><rect x="316" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr14: 0 local models</title><rect x="338" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr15: 0 local models</title><rect x="360" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr16: 0 local models</title><rect x="382" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr17: 1 local models</title><rect x="404" y="306" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr11 / chr18: 0 local models</title><rect x="426" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr19: 3 local models</title><rect x="448" y="306" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr11 / chr20: 0 local models</title><rect x="470" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr21: 0 local models</title><rect x="492" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr22: 0 local models</title><rect x="514" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chrX: 1 local models</title><rect x="536" y="306" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr11 / chrY: 0 local models</title><rect x="558" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="343" class="lab" text-anchor="end">12</text>
+<text x="305" y="79" class="lab" text-anchor="middle">12</text>
+<g><title>chr12 / chr12: 136 local models</title><rect x="294" y="328" width="21" height="21" fill="#094a63" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="304.5" y="342.5" text-anchor="middle" class="num" style="fill:white">136</text>
+</g>
+<g><title>chr12 / chr13: 1 local models</title><rect x="316" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="326.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chr14: 0 local models</title><rect x="338" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr15: 0 local models</title><rect x="360" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr16: 0 local models</title><rect x="382" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr17: 1 local models</title><rect x="404" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chr18: 0 local models</title><rect x="426" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr19: 0 local models</title><rect x="448" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr20: 0 local models</title><rect x="470" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr21: 0 local models</title><rect x="492" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr22: 0 local models</title><rect x="514" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chrX: 1 local models</title><rect x="536" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chrY: 0 local models</title><rect x="558" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="365" class="lab" text-anchor="end">13</text>
+<text x="327" y="79" class="lab" text-anchor="middle">13</text>
+<g><title>chr13 / chr13: 10 local models</title><rect x="316" y="350" width="21" height="21" fill="#83a4b0" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="326.5" y="364.5" text-anchor="middle" class="num" style="fill:#172f37">10</text>
+</g>
+<g><title>chr13 / chr14: 0 local models</title><rect x="338" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr15: 0 local models</title><rect x="360" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr16: 0 local models</title><rect x="382" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr17: 0 local models</title><rect x="404" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr18: 0 local models</title><rect x="426" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr19: 0 local models</title><rect x="448" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr20: 3 local models</title><rect x="470" y="350" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="480.5" y="364.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr13 / chr21: 0 local models</title><rect x="492" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr22: 0 local models</title><rect x="514" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chrX: 0 local models</title><rect x="536" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chrY: 0 local models</title><rect x="558" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="387" class="lab" text-anchor="end">14</text>
+<text x="349" y="79" class="lab" text-anchor="middle">14</text>
+<g><title>chr14 / chr14: 4 local models</title><rect x="338" y="372" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="348.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr14 / chr15: 0 local models</title><rect x="360" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr16: 1 local models</title><rect x="382" y="372" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="392.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr14 / chr17: 0 local models</title><rect x="404" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr18: 0 local models</title><rect x="426" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr19: 0 local models</title><rect x="448" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr20: 2 local models</title><rect x="470" y="372" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="480.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr14 / chr21: 0 local models</title><rect x="492" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr22: 0 local models</title><rect x="514" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chrX: 1 local models</title><rect x="536" y="372" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr14 / chrY: 0 local models</title><rect x="558" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="409" class="lab" text-anchor="end">15</text>
+<text x="371" y="79" class="lab" text-anchor="middle">15</text>
+<g><title>chr15 / chr15: 4 local models</title><rect x="360" y="394" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="370.5" y="408.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr15 / chr16: 0 local models</title><rect x="382" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr17: 0 local models</title><rect x="404" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr18: 0 local models</title><rect x="426" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr19: 0 local models</title><rect x="448" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr20: 0 local models</title><rect x="470" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr21: 1 local models</title><rect x="492" y="394" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="502.5" y="408.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr15 / chr22: 0 local models</title><rect x="514" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chrX: 0 local models</title><rect x="536" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chrY: 0 local models</title><rect x="558" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="431" class="lab" text-anchor="end">16</text>
+<text x="393" y="79" class="lab" text-anchor="middle">16</text>
+<g><title>chr16 / chr16: 1 local models</title><rect x="382" y="416" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="392.5" y="430.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr16 / chr17: 0 local models</title><rect x="404" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr18: 0 local models</title><rect x="426" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr19: 0 local models</title><rect x="448" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr20: 0 local models</title><rect x="470" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr21: 0 local models</title><rect x="492" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr22: 0 local models</title><rect x="514" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chrX: 0 local models</title><rect x="536" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chrY: 0 local models</title><rect x="558" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="453" class="lab" text-anchor="end">17</text>
+<text x="415" y="79" class="lab" text-anchor="middle">17</text>
+<g><title>chr17 / chr17: 3 local models</title><rect x="404" y="438" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="414.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr17 / chr18: 2 local models</title><rect x="426" y="438" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="436.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr17 / chr19: 0 local models</title><rect x="448" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr20: 0 local models</title><rect x="470" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr21: 0 local models</title><rect x="492" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr22: 1 local models</title><rect x="514" y="438" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="524.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr17 / chrX: 2 local models</title><rect x="536" y="438" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr17 / chrY: 0 local models</title><rect x="558" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="475" class="lab" text-anchor="end">18</text>
+<text x="437" y="79" class="lab" text-anchor="middle">18</text>
+<g><title>chr18 / chr18: 85 local models</title><rect x="426" y="460" width="21" height="21" fill="#205b71" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="436.5" y="474.5" text-anchor="middle" class="num" style="fill:white">85</text>
+</g>
+<g><title>chr18 / chr19: 1 local models</title><rect x="448" y="460" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="474.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr18 / chr20: 0 local models</title><rect x="470" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chr21: 0 local models</title><rect x="492" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chr22: 0 local models</title><rect x="514" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chrX: 1 local models</title><rect x="536" y="460" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="474.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr18 / chrY: 0 local models</title><rect x="558" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="497" class="lab" text-anchor="end">19</text>
+<text x="459" y="79" class="lab" text-anchor="middle">19</text>
+<g><title>chr19 / chr19: 47 local models</title><rect x="448" y="482" width="21" height="21" fill="#3c7083" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="458.5" y="496.5" text-anchor="middle" class="num" style="fill:white">47</text>
+</g>
+<g><title>chr19 / chr20: 0 local models</title><rect x="470" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chr21: 0 local models</title><rect x="492" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chr22: 0 local models</title><rect x="514" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chrX: 0 local models</title><rect x="536" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chrY: 0 local models</title><rect x="558" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="519" class="lab" text-anchor="end">20</text>
+<text x="481" y="79" class="lab" text-anchor="middle">20</text>
+<g><title>chr20 / chr20: 11 local models</title><rect x="470" y="504" width="21" height="21" fill="#7fa1ae" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="480.5" y="518.5" text-anchor="middle" class="num" style="fill:#172f37">11</text>
+</g>
+<g><title>chr20 / chr21: 0 local models</title><rect x="492" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr20 / chr22: 0 local models</title><rect x="514" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr20 / chrX: 3 local models</title><rect x="536" y="504" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="518.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr20 / chrY: 0 local models</title><rect x="558" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="541" class="lab" text-anchor="end">21</text>
+<text x="503" y="79" class="lab" text-anchor="middle">21</text>
+<g><title>chr21 / chr21: 0 local models</title><rect x="492" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chr22: 0 local models</title><rect x="514" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chrX: 0 local models</title><rect x="536" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chrY: 0 local models</title><rect x="558" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="563" class="lab" text-anchor="end">22</text>
+<text x="525" y="79" class="lab" text-anchor="middle">22</text>
+<g><title>chr22 / chr22: 1 local models</title><rect x="514" y="548" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="524.5" y="562.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr22 / chrX: 0 local models</title><rect x="536" y="548" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr22 / chrY: 0 local models</title><rect x="558" y="548" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="585" class="lab" text-anchor="end">X</text>
+<text x="547" y="79" class="lab" text-anchor="middle">X</text>
+<g><title>chrX / chrX: 17 local models</title><rect x="536" y="570" width="21" height="21" fill="#6b93a1" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="546.5" y="584.5" text-anchor="middle" class="num" style="fill:white">17</text>
+</g>
+<g><title>chrX / chrY: 0 local models</title><rect x="558" y="570" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="45" y="607" class="lab" text-anchor="end">Y</text>
+<text x="569" y="79" class="lab" text-anchor="middle">Y</text>
+<g><title>chrY / chrY: 0 local models</title><rect x="558" y="592" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="638" y="34" class="head">Not touching a flagged tumour depth peak (521)</text>
+<text x="655" y="101" class="lab" text-anchor="end">1</text>
+<text x="673" y="79" class="lab" text-anchor="middle">1</text>
+<g><title>chr1 / chr1: 5 local models</title><rect x="662" y="86" width="21" height="21" fill="#a0bac3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="672.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">5</text>
+</g>
+<g><title>chr1 / chr2: 0 local models</title><rect x="684" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr3: 0 local models</title><rect x="706" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr4: 0 local models</title><rect x="728" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr5: 0 local models</title><rect x="750" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr6: 0 local models</title><rect x="772" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr7: 0 local models</title><rect x="794" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr8: 0 local models</title><rect x="816" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr9: 0 local models</title><rect x="838" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr10: 0 local models</title><rect x="860" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr11: 0 local models</title><rect x="882" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr12: 3 local models</title><rect x="904" y="86" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr1 / chr13: 0 local models</title><rect x="926" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr14: 0 local models</title><rect x="948" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr15: 0 local models</title><rect x="970" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr16: 0 local models</title><rect x="992" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr17: 1 local models</title><rect x="1014" y="86" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr1 / chr18: 0 local models</title><rect x="1036" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr19: 1 local models</title><rect x="1058" y="86" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1068.5" y="100.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr1 / chr20: 0 local models</title><rect x="1080" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr21: 0 local models</title><rect x="1102" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chr22: 0 local models</title><rect x="1124" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chrX: 0 local models</title><rect x="1146" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr1 / chrY: 0 local models</title><rect x="1168" y="86" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="123" class="lab" text-anchor="end">2</text>
+<text x="695" y="79" class="lab" text-anchor="middle">2</text>
+<g><title>chr2 / chr2: 111 local models</title><rect x="684" y="108" width="21" height="21" fill="#135169" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="694.5" y="122.5" text-anchor="middle" class="num" style="fill:white">111</text>
+</g>
+<g><title>chr2 / chr3: 0 local models</title><rect x="706" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr4: 1 local models</title><rect x="728" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="738.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr5: 0 local models</title><rect x="750" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr6: 21 local models</title><rect x="772" y="108" width="21" height="21" fill="#618b9b" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="782.5" y="122.5" text-anchor="middle" class="num" style="fill:white">21</text>
+</g>
+<g><title>chr2 / chr7: 1 local models</title><rect x="794" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="804.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr8: 0 local models</title><rect x="816" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr9: 0 local models</title><rect x="838" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr10: 3 local models</title><rect x="860" y="108" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="870.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr2 / chr11: 0 local models</title><rect x="882" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr12: 0 local models</title><rect x="904" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr13: 4 local models</title><rect x="926" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="936.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr14: 4 local models</title><rect x="948" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="958.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr15: 1 local models</title><rect x="970" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="980.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr16: 0 local models</title><rect x="992" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr17: 0 local models</title><rect x="1014" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr18: 4 local models</title><rect x="1036" y="108" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1046.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr2 / chr19: 0 local models</title><rect x="1058" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr20: 1 local models</title><rect x="1080" y="108" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1090.5" y="122.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr2 / chr21: 0 local models</title><rect x="1102" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chr22: 0 local models</title><rect x="1124" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr2 / chrX: 16 local models</title><rect x="1146" y="108" width="21" height="21" fill="#6e95a3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="122.5" text-anchor="middle" class="num" style="fill:white">16</text>
+</g>
+<g><title>chr2 / chrY: 0 local models</title><rect x="1168" y="108" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="145" class="lab" text-anchor="end">3</text>
+<text x="717" y="79" class="lab" text-anchor="middle">3</text>
+<g><title>chr3 / chr3: 9 local models</title><rect x="706" y="130" width="21" height="21" fill="#88a8b3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="716.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">9</text>
+</g>
+<g><title>chr3 / chr4: 0 local models</title><rect x="728" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr5: 0 local models</title><rect x="750" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr6: 0 local models</title><rect x="772" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr7: 0 local models</title><rect x="794" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr8: 1 local models</title><rect x="816" y="130" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="826.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr3 / chr9: 0 local models</title><rect x="838" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr10: 0 local models</title><rect x="860" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr11: 0 local models</title><rect x="882" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr12: 1 local models</title><rect x="904" y="130" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="144.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr3 / chr13: 0 local models</title><rect x="926" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr14: 0 local models</title><rect x="948" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr15: 0 local models</title><rect x="970" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr16: 0 local models</title><rect x="992" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr17: 0 local models</title><rect x="1014" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr18: 0 local models</title><rect x="1036" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr19: 0 local models</title><rect x="1058" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr20: 0 local models</title><rect x="1080" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr21: 0 local models</title><rect x="1102" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chr22: 0 local models</title><rect x="1124" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chrX: 0 local models</title><rect x="1146" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr3 / chrY: 0 local models</title><rect x="1168" y="130" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="167" class="lab" text-anchor="end">4</text>
+<text x="739" y="79" class="lab" text-anchor="middle">4</text>
+<g><title>chr4 / chr4: 11 local models</title><rect x="728" y="152" width="21" height="21" fill="#7fa1ae" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="738.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">11</text>
+</g>
+<g><title>chr4 / chr5: 0 local models</title><rect x="750" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr6: 0 local models</title><rect x="772" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr7: 1 local models</title><rect x="794" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="804.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr8: 0 local models</title><rect x="816" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr9: 6 local models</title><rect x="838" y="152" width="21" height="21" fill="#99b4be" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="848.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">6</text>
+</g>
+<g><title>chr4 / chr10: 1 local models</title><rect x="860" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="870.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr11: 1 local models</title><rect x="882" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="892.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr12: 1 local models</title><rect x="904" y="152" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="166.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr4 / chr13: 0 local models</title><rect x="926" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr14: 0 local models</title><rect x="948" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr15: 0 local models</title><rect x="970" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr16: 0 local models</title><rect x="992" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr17: 0 local models</title><rect x="1014" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr18: 0 local models</title><rect x="1036" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr19: 0 local models</title><rect x="1058" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr20: 0 local models</title><rect x="1080" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr21: 0 local models</title><rect x="1102" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chr22: 0 local models</title><rect x="1124" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chrX: 0 local models</title><rect x="1146" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr4 / chrY: 0 local models</title><rect x="1168" y="152" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="189" class="lab" text-anchor="end">5</text>
+<text x="761" y="79" class="lab" text-anchor="middle">5</text>
+<g><title>chr5 / chr5: 13 local models</title><rect x="750" y="174" width="21" height="21" fill="#779ca9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="760.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">13</text>
+</g>
+<g><title>chr5 / chr6: 1 local models</title><rect x="772" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="782.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr7: 0 local models</title><rect x="794" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr8: 0 local models</title><rect x="816" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr9: 0 local models</title><rect x="838" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr10: 0 local models</title><rect x="860" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr11: 1 local models</title><rect x="882" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="892.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr12: 1 local models</title><rect x="904" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr13: 1 local models</title><rect x="926" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="936.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr14: 1 local models</title><rect x="948" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="958.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr15: 0 local models</title><rect x="970" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr16: 0 local models</title><rect x="992" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr17: 1 local models</title><rect x="1014" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr18: 0 local models</title><rect x="1036" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr19: 4 local models</title><rect x="1058" y="174" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1068.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr5 / chr20: 0 local models</title><rect x="1080" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chr21: 1 local models</title><rect x="1102" y="174" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1112.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr5 / chr22: 0 local models</title><rect x="1124" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr5 / chrX: 2 local models</title><rect x="1146" y="174" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="188.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr5 / chrY: 0 local models</title><rect x="1168" y="174" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="211" class="lab" text-anchor="end">6</text>
+<text x="783" y="79" class="lab" text-anchor="middle">6</text>
+<g><title>chr6 / chr6: 12 local models</title><rect x="772" y="196" width="21" height="21" fill="#7b9eab" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="782.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">12</text>
+</g>
+<g><title>chr6 / chr7: 0 local models</title><rect x="794" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr8: 0 local models</title><rect x="816" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr9: 0 local models</title><rect x="838" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr10: 0 local models</title><rect x="860" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr11: 0 local models</title><rect x="882" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr12: 0 local models</title><rect x="904" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr13: 0 local models</title><rect x="926" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr14: 0 local models</title><rect x="948" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr15: 0 local models</title><rect x="970" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr16: 0 local models</title><rect x="992" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr17: 0 local models</title><rect x="1014" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr18: 10 local models</title><rect x="1036" y="196" width="21" height="21" fill="#83a4b0" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1046.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">10</text>
+</g>
+<g><title>chr6 / chr19: 0 local models</title><rect x="1058" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr20: 0 local models</title><rect x="1080" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chr21: 1 local models</title><rect x="1102" y="196" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1112.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr6 / chr22: 0 local models</title><rect x="1124" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr6 / chrX: 4 local models</title><rect x="1146" y="196" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="210.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr6 / chrY: 0 local models</title><rect x="1168" y="196" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="233" class="lab" text-anchor="end">7</text>
+<text x="805" y="79" class="lab" text-anchor="middle">7</text>
+<g><title>chr7 / chr7: 1 local models</title><rect x="794" y="218" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="804.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr7 / chr8: 1 local models</title><rect x="816" y="218" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="826.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr7 / chr9: 0 local models</title><rect x="838" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr10: 0 local models</title><rect x="860" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr11: 0 local models</title><rect x="882" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr12: 0 local models</title><rect x="904" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr13: 0 local models</title><rect x="926" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr14: 0 local models</title><rect x="948" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr15: 0 local models</title><rect x="970" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr16: 0 local models</title><rect x="992" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr17: 0 local models</title><rect x="1014" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr18: 0 local models</title><rect x="1036" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr19: 0 local models</title><rect x="1058" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr20: 0 local models</title><rect x="1080" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr21: 0 local models</title><rect x="1102" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chr22: 0 local models</title><rect x="1124" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr7 / chrX: 4 local models</title><rect x="1146" y="218" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="232.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr7 / chrY: 0 local models</title><rect x="1168" y="218" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="255" class="lab" text-anchor="end">8</text>
+<text x="827" y="79" class="lab" text-anchor="middle">8</text>
+<g><title>chr8 / chr8: 4 local models</title><rect x="816" y="240" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="826.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr8 / chr9: 0 local models</title><rect x="838" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr10: 0 local models</title><rect x="860" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr11: 0 local models</title><rect x="882" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr12: 1 local models</title><rect x="904" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chr13: 1 local models</title><rect x="926" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="936.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chr14: 0 local models</title><rect x="948" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr15: 0 local models</title><rect x="970" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr16: 0 local models</title><rect x="992" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr17: 5 local models</title><rect x="1014" y="240" width="21" height="21" fill="#a0bac3" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">5</text>
+</g>
+<g><title>chr8 / chr18: 0 local models</title><rect x="1036" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr19: 2 local models</title><rect x="1058" y="240" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1068.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr8 / chr20: 0 local models</title><rect x="1080" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr21: 0 local models</title><rect x="1102" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chr22: 0 local models</title><rect x="1124" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr8 / chrX: 1 local models</title><rect x="1146" y="240" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="254.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr8 / chrY: 0 local models</title><rect x="1168" y="240" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="277" class="lab" text-anchor="end">9</text>
+<text x="849" y="79" class="lab" text-anchor="middle">9</text>
+<g><title>chr9 / chr9: 2 local models</title><rect x="838" y="262" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="848.5" y="276.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr9 / chr10: 0 local models</title><rect x="860" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr11: 0 local models</title><rect x="882" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr12: 1 local models</title><rect x="904" y="262" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="276.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr9 / chr13: 0 local models</title><rect x="926" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr14: 0 local models</title><rect x="948" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr15: 0 local models</title><rect x="970" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr16: 0 local models</title><rect x="992" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr17: 0 local models</title><rect x="1014" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr18: 0 local models</title><rect x="1036" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr19: 0 local models</title><rect x="1058" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr20: 0 local models</title><rect x="1080" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr21: 0 local models</title><rect x="1102" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chr22: 0 local models</title><rect x="1124" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chrX: 0 local models</title><rect x="1146" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr9 / chrY: 0 local models</title><rect x="1168" y="262" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="299" class="lab" text-anchor="end">10</text>
+<text x="871" y="79" class="lab" text-anchor="middle">10</text>
+<g><title>chr10 / chr10: 34 local models</title><rect x="860" y="284" width="21" height="21" fill="#4b7b8d" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="870.5" y="298.5" text-anchor="middle" class="num" style="fill:white">34</text>
+</g>
+<g><title>chr10 / chr11: 0 local models</title><rect x="882" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr12: 4 local models</title><rect x="904" y="284" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr10 / chr13: 0 local models</title><rect x="926" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr14: 0 local models</title><rect x="948" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr15: 0 local models</title><rect x="970" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr16: 0 local models</title><rect x="992" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr17: 0 local models</title><rect x="1014" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr18: 0 local models</title><rect x="1036" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr19: 0 local models</title><rect x="1058" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chr20: 3 local models</title><rect x="1080" y="284" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1090.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr10 / chr21: 1 local models</title><rect x="1102" y="284" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1112.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr10 / chr22: 0 local models</title><rect x="1124" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr10 / chrX: 4 local models</title><rect x="1146" y="284" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="298.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr10 / chrY: 0 local models</title><rect x="1168" y="284" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="321" class="lab" text-anchor="end">11</text>
+<text x="893" y="79" class="lab" text-anchor="middle">11</text>
+<g><title>chr11 / chr11: 3 local models</title><rect x="882" y="306" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="892.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr11 / chr12: 0 local models</title><rect x="904" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr13: 0 local models</title><rect x="926" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr14: 0 local models</title><rect x="948" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr15: 0 local models</title><rect x="970" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr16: 0 local models</title><rect x="992" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr17: 1 local models</title><rect x="1014" y="306" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr11 / chr18: 0 local models</title><rect x="1036" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr19: 3 local models</title><rect x="1058" y="306" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1068.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr11 / chr20: 0 local models</title><rect x="1080" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr21: 0 local models</title><rect x="1102" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chr22: 0 local models</title><rect x="1124" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr11 / chrX: 1 local models</title><rect x="1146" y="306" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="320.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr11 / chrY: 0 local models</title><rect x="1168" y="306" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="343" class="lab" text-anchor="end">12</text>
+<text x="915" y="79" class="lab" text-anchor="middle">12</text>
+<g><title>chr12 / chr12: 58 local models</title><rect x="904" y="328" width="21" height="21" fill="#32687d" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="914.5" y="342.5" text-anchor="middle" class="num" style="fill:white">58</text>
+</g>
+<g><title>chr12 / chr13: 1 local models</title><rect x="926" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="936.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chr14: 0 local models</title><rect x="948" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr15: 0 local models</title><rect x="970" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr16: 0 local models</title><rect x="992" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr17: 1 local models</title><rect x="1014" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chr18: 0 local models</title><rect x="1036" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr19: 0 local models</title><rect x="1058" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr20: 0 local models</title><rect x="1080" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr21: 0 local models</title><rect x="1102" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chr22: 0 local models</title><rect x="1124" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr12 / chrX: 1 local models</title><rect x="1146" y="328" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="342.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr12 / chrY: 0 local models</title><rect x="1168" y="328" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="365" class="lab" text-anchor="end">13</text>
+<text x="937" y="79" class="lab" text-anchor="middle">13</text>
+<g><title>chr13 / chr13: 10 local models</title><rect x="926" y="350" width="21" height="21" fill="#83a4b0" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="936.5" y="364.5" text-anchor="middle" class="num" style="fill:#172f37">10</text>
+</g>
+<g><title>chr13 / chr14: 0 local models</title><rect x="948" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr15: 0 local models</title><rect x="970" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr16: 0 local models</title><rect x="992" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr17: 0 local models</title><rect x="1014" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr18: 0 local models</title><rect x="1036" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr19: 0 local models</title><rect x="1058" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr20: 3 local models</title><rect x="1080" y="350" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1090.5" y="364.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr13 / chr21: 0 local models</title><rect x="1102" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chr22: 0 local models</title><rect x="1124" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chrX: 0 local models</title><rect x="1146" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr13 / chrY: 0 local models</title><rect x="1168" y="350" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="387" class="lab" text-anchor="end">14</text>
+<text x="959" y="79" class="lab" text-anchor="middle">14</text>
+<g><title>chr14 / chr14: 4 local models</title><rect x="948" y="372" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="958.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr14 / chr15: 0 local models</title><rect x="970" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr16: 1 local models</title><rect x="992" y="372" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1002.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr14 / chr17: 0 local models</title><rect x="1014" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr18: 0 local models</title><rect x="1036" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr19: 0 local models</title><rect x="1058" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr20: 2 local models</title><rect x="1080" y="372" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1090.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr14 / chr21: 0 local models</title><rect x="1102" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chr22: 0 local models</title><rect x="1124" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr14 / chrX: 1 local models</title><rect x="1146" y="372" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="386.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr14 / chrY: 0 local models</title><rect x="1168" y="372" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="409" class="lab" text-anchor="end">15</text>
+<text x="981" y="79" class="lab" text-anchor="middle">15</text>
+<g><title>chr15 / chr15: 4 local models</title><rect x="970" y="394" width="21" height="21" fill="#a9c0c9" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="980.5" y="408.5" text-anchor="middle" class="num" style="fill:#172f37">4</text>
+</g>
+<g><title>chr15 / chr16: 0 local models</title><rect x="992" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr17: 0 local models</title><rect x="1014" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr18: 0 local models</title><rect x="1036" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr19: 0 local models</title><rect x="1058" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr20: 0 local models</title><rect x="1080" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chr21: 1 local models</title><rect x="1102" y="394" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1112.5" y="408.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr15 / chr22: 0 local models</title><rect x="1124" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chrX: 0 local models</title><rect x="1146" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr15 / chrY: 0 local models</title><rect x="1168" y="394" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="431" class="lab" text-anchor="end">16</text>
+<text x="1003" y="79" class="lab" text-anchor="middle">16</text>
+<g><title>chr16 / chr16: 1 local models</title><rect x="992" y="416" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1002.5" y="430.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr16 / chr17: 0 local models</title><rect x="1014" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr18: 0 local models</title><rect x="1036" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr19: 0 local models</title><rect x="1058" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr20: 0 local models</title><rect x="1080" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr21: 0 local models</title><rect x="1102" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chr22: 0 local models</title><rect x="1124" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chrX: 0 local models</title><rect x="1146" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr16 / chrY: 0 local models</title><rect x="1168" y="416" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="453" class="lab" text-anchor="end">17</text>
+<text x="1025" y="79" class="lab" text-anchor="middle">17</text>
+<g><title>chr17 / chr17: 3 local models</title><rect x="1014" y="438" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1024.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr17 / chr18: 0 local models</title><rect x="1036" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr19: 0 local models</title><rect x="1058" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr20: 0 local models</title><rect x="1080" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr21: 0 local models</title><rect x="1102" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr17 / chr22: 1 local models</title><rect x="1124" y="438" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1134.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr17 / chrX: 2 local models</title><rect x="1146" y="438" width="21" height="21" fill="#c2d3d8" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="452.5" text-anchor="middle" class="num" style="fill:#172f37">2</text>
+</g>
+<g><title>chr17 / chrY: 0 local models</title><rect x="1168" y="438" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="475" class="lab" text-anchor="end">18</text>
+<text x="1047" y="79" class="lab" text-anchor="middle">18</text>
+<g><title>chr18 / chr18: 8 local models</title><rect x="1036" y="460" width="21" height="21" fill="#8dabb7" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1046.5" y="474.5" text-anchor="middle" class="num" style="fill:#172f37">8</text>
+</g>
+<g><title>chr18 / chr19: 0 local models</title><rect x="1058" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chr20: 0 local models</title><rect x="1080" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chr21: 0 local models</title><rect x="1102" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chr22: 0 local models</title><rect x="1124" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr18 / chrX: 1 local models</title><rect x="1146" y="460" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="474.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr18 / chrY: 0 local models</title><rect x="1168" y="460" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="497" class="lab" text-anchor="end">19</text>
+<text x="1069" y="79" class="lab" text-anchor="middle">19</text>
+<g><title>chr19 / chr19: 47 local models</title><rect x="1058" y="482" width="21" height="21" fill="#3c7083" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1068.5" y="496.5" text-anchor="middle" class="num" style="fill:white">47</text>
+</g>
+<g><title>chr19 / chr20: 0 local models</title><rect x="1080" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chr21: 0 local models</title><rect x="1102" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chr22: 0 local models</title><rect x="1124" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chrX: 0 local models</title><rect x="1146" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr19 / chrY: 0 local models</title><rect x="1168" y="482" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="519" class="lab" text-anchor="end">20</text>
+<text x="1091" y="79" class="lab" text-anchor="middle">20</text>
+<g><title>chr20 / chr20: 11 local models</title><rect x="1080" y="504" width="21" height="21" fill="#7fa1ae" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1090.5" y="518.5" text-anchor="middle" class="num" style="fill:#172f37">11</text>
+</g>
+<g><title>chr20 / chr21: 0 local models</title><rect x="1102" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr20 / chr22: 0 local models</title><rect x="1124" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr20 / chrX: 3 local models</title><rect x="1146" y="504" width="21" height="21" fill="#b4c8cf" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="518.5" text-anchor="middle" class="num" style="fill:#172f37">3</text>
+</g>
+<g><title>chr20 / chrY: 0 local models</title><rect x="1168" y="504" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="541" class="lab" text-anchor="end">21</text>
+<text x="1113" y="79" class="lab" text-anchor="middle">21</text>
+<g><title>chr21 / chr21: 0 local models</title><rect x="1102" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chr22: 0 local models</title><rect x="1124" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chrX: 0 local models</title><rect x="1146" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr21 / chrY: 0 local models</title><rect x="1168" y="526" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="563" class="lab" text-anchor="end">22</text>
+<text x="1135" y="79" class="lab" text-anchor="middle">22</text>
+<g><title>chr22 / chr22: 1 local models</title><rect x="1124" y="548" width="21" height="21" fill="#d5e1e5" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1134.5" y="562.5" text-anchor="middle" class="num" style="fill:#172f37">1</text>
+</g>
+<g><title>chr22 / chrX: 0 local models</title><rect x="1146" y="548" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<g><title>chr22 / chrY: 0 local models</title><rect x="1168" y="548" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="585" class="lab" text-anchor="end">X</text>
+<text x="1157" y="79" class="lab" text-anchor="middle">X</text>
+<g><title>chrX / chrX: 17 local models</title><rect x="1146" y="570" width="21" height="21" fill="#6b93a1" stroke="#dae2e5" stroke-width="0.5"/>
+<text x="1156.5" y="584.5" text-anchor="middle" class="num" style="fill:white">17</text>
+</g>
+<g><title>chrX / chrY: 0 local models</title><rect x="1168" y="570" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="655" y="607" class="lab" text-anchor="end">Y</text>
+<text x="1179" y="79" class="lab" text-anchor="middle">Y</text>
+<g><title>chrY / chrY: 0 local models</title><rect x="1168" y="592" width="21" height="21" fill="#f7fafa" stroke="#dae2e5" stroke-width="0.5"/>
+</g>
+<text x="28" y="646" class="note">Diagonal: same chromosome. Above diagonal: between chromosomes. Blank cells in the grid are zero. Both panels use the same log colour scale.</text>
+<text x="28" y="670" class="note">GRCh38 primary chromosomes; orientation is not shown. Removing peak-touching models is a sensitivity view, not a change in DNA evidence tiers.</text></svg>

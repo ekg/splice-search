@@ -1,0 +1,24 @@
+{
+  "atlas_report_sha256": "de6937c1809f7606c20d30fd02a6c7f1281b6414c298c6b18ec0b0962666b2aa",
+  "checker_sha256": "f84d2fe7cb92f88a5ac6482f19f6661b021e35d6d3f132d25666c2d7bdddcf38",
+  "library_overlap_tsv_sha256": "c4f786592f0088a32d0a2af838e5d6b4112101f9aada1a8f2c3785b9723eb1a0",
+  "recurrent_classes_in_this_comparison": {
+    "no_compatible_DNA": {
+      "any_short_hit": 420,
+      "diverse_short_in_multiple_libs": 215,
+      "models": 5242
+    },
+    "other_DNA": {
+      "any_short_hit": 3,
+      "diverse_short_in_multiple_libs": 1,
+      "models": 4
+    },
+    "supported_DNA": {
+      "any_short_hit": 17,
+      "diverse_short_in_multiple_libs": 11,
+      "models": 28
+    }
+  },
+  "scope": "Distinct April recurrent physical RNA models, pairwise intersections of original short-library model sets. Lanes within a library do not count as distinct libraries; paired-sequence diversity is not independent material.",
+  "sets_checked_against_original_per_library_model_tables": 8
+}

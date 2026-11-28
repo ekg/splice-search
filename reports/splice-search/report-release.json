@@ -1,0 +1,63 @@
+{
+  "atlas_builder_receipt_sha256": "e57998e521ea4a8432901793b46fd5af064ca9bba580ed79e1eb79caf35264a4",
+  "checks": [
+    "all atlas files rehashed; SQLite integrity and foreign keys",
+    "all model and family short-library cells vs original matrices",
+    "all frozen IDs displayed once in private HTML",
+    "140 witness summary rows vs original and coupled class gates",
+    "both original breakend rows per supported event; 300 chromosome-pair counts and 14 scale/subset maps checked independently"
+  ],
+  "diverse_short_by_material_in_recurrent_April_models": {
+    "both": 182,
+    "femur_short_only": 11,
+    "lung_short_only": 123,
+    "neither_meets_diversity": 4958
+  },
+  "host_table_sizes": {
+    "aligned_gap": 27,
+    "candidate": 219904,
+    "dna_candidate": 1423,
+    "family_candidate": 109791,
+    "family_context": 117930,
+    "library": 8,
+    "link": 140,
+    "representation": 1166981,
+    "supported_event": 741
+  },
+  "private_atlas_seal_sha256": "626909c92cd05e5fd20fd7f78ee6e78bef64fe9e8812e303b6aa52b206eaa920",
+  "private_html_pages_verified": 447,
+  "programs_sha256": {
+    "GUIDE.md": "0ececa6ac985134b4078e85b0ae31f0a0033dc9a8cb417ae55078fb1ddce83a9",
+    "build.py": "f35d50d7a6a9651c60ff9e549f63cd3cdf03b8f3d9dabd27ee0e9affd0b66b90",
+    "check_report.py": "1db6c03b9081370da64173947917fb0daa51acf95adc5a2ee84dc5e24144dd1b",
+    "figures.py": "f2913080df9113a6e9ac9493b69d063cc849619548092d55fc2d10fec69347bf",
+    "genome.py": "b9be97c2a8dd08468d91f827dda886c041829e2b4ce3716f3a10b012fae33b00"
+  },
+  "public_report_assets_sha256": {
+    "candidate-counts.tsv": "91ab779ae3da1cde855f3721a26cf384f593e249dafdefadda103198c5160e3c",
+    "chromosome-pairs.tsv": "4f4320db5bd9b0b26fe5569ba17525504048c6ecaf742eeaf90bc2aecd5f4dc6",
+    "genome-map.svg": "2fe6e2193a5a99cec3df2f4a0b623b685a01b203651cd26effe66b1dad61e313",
+    "window-sensitivity.tsv": "ebe5188b68abb73c77f3ebb016cf17376ac601fb76929acb2bdfceffd61e8dfc"
+  },
+  "reading_groups": {
+    "01_splice_compatible_supported_DNA": 7,
+    "02_direct_supported_DNA": 21,
+    "03_other_DNA_nominee_not_promoted": 4,
+    "04_recurrent_RNA_multiple_diverse_libraries_no_DNA_link": 215,
+    "05_other_recurrent_RNA_short_hit_no_DNA_link": 205,
+    "06_recurrent_RNA_no_specific_short_hit_or_DNA_link": 4822,
+    "07_recurrent_colinear_not_physical_split": 929,
+    "08_single_physical_molecule": 92274,
+    "09_single_colinear_chain": 4276,
+    "10_ordinary_or_competing": 9141,
+    "11_no_qualified_bridge": 108010
+  },
+  "rows_in_seven_SQL_TSV_round_trips": 1616196,
+  "scope": "Post-freeze report only. Proximity is not phase; zeros are not universal absence; no patient sequence, coordinate, model ID, normal inventory or row-level matrix in these exports.",
+  "source_release_roots": {
+    "aligned_gaps": "48c7ea675ba9f22cb5412d9cbb2bc0a88c09d94db093015876e5f6aca968ad81",
+    "dna": "5bbc1b25387a7c5b8607311b79dda066dc43efb2eb1d162b2e370442f035d100",
+    "panel": "9ba0a9c8512b5c85cdc3df6350aab5abacd66d74bcdc7302f982b421497030dd",
+    "rna": "cac45f69174dc2fc19f1b4489a2c7c368fe93ad2c50a3a83a37de6cab067f159"
+  }
+}
