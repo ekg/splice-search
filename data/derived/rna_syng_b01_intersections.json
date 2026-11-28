@@ -1,0 +1,35 @@
+{
+  "graph_parity_sha256": "814c3946f79eff1add6fec0936177d60147ec1a81709ad7539d7c322d8212616",
+  "heldout_rescue_sha256": "367d5934d21ecd6492773e06e0f3de7aa8d9a6ca90fceb0e33e10e765657fdc9",
+  "mapper_pairs_G_graph_compatible_Q_source_checked": {
+    "100-149": {
+      "G_Q": 83,
+      "G_not_Q": 19,
+      "not_G_Q": 130,
+      "not_G_not_Q": 65
+    },
+    "150-249": {
+      "G_Q": 289,
+      "G_not_Q": 109,
+      "not_G_Q": 37,
+      "not_G_not_Q": 55
+    },
+    "250+": {
+      "G_Q": 616,
+      "G_not_Q": 267,
+      "not_G_Q": 3,
+      "not_G_not_Q": 33
+    }
+  },
+  "molecules_with_qualified_not_G_pair": 169,
+  "molecules_with_qualified_pair": 1136,
+  "pair_totals": {
+    "G_Q": 988,
+    "G_not_Q": 395,
+    "not_G_Q": 170,
+    "not_G_not_Q": 153
+  },
+  "physical_mapper_molecules": 1651,
+  "review_sha256": "b0f4cd6358f95b9ab9a3037c24211560634e63233af9a9084301b49ac18ba6be",
+  "scope": "Counts on same reads. Pair intersections directly counted. Do not confuse paths with pairs or newly contributing molecules with all qualified molecules."
+}

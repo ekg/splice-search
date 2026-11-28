@@ -1,0 +1,36 @@
+{
+  "complete_sha256": "76ce9849d299dc3c1ec2cf2913130bbb3caeea55a64bf5468fd372cc7252d546",
+  "configuration": {
+    "code_sha256": "e64668dea4b8eb329b894b83c5e82cfd4f99382dc306c694a9f5212902f0436c",
+    "extractor_sha256": "7d150747f6425727bb3dca56328e6c5ea79b1e389002d19fd9432b4a482c6316",
+    "public_inputs": {
+      "chm13.graph-path.gff3.gz": "7b57b34bbd48c0e703b8d997a580822b133386f172bed18f5d2d8b33e5829eb0",
+      "comp.gz": "ad58c411b78a113aba68509cf4cba569815d17617dc902d768c0f3283be2e9ad",
+      "references.fa": "852032a99b21ca929392f2e470759f4b583c9f5366e12a7aaa43e4ea4f8d4251",
+      "references.fa.fai": "49fd960f08e443ce0dba57b74333714b55b37d0f385bdd0e7bd8cf82322dcf3b"
+    }
+  },
+  "file_sha256": {
+    "competitors.fa": "d08299e8fac5139a12a8821a06a0750d229a6e490367b36b668e286dae895942",
+    "paths.tsv": "66daf29bb20597af016cf1af07fc864ca4377ef38e85a63864ce5f11a34f2b3a"
+  },
+  "native_reference_contigs_with_emitted_transcripts": {
+    "GENCODE37GRCh38": 47,
+    "RefSeqCHM13": 24
+  },
+  "reconstructed_bases": {
+    "GENCODE37GRCh38": 368528328,
+    "RefSeqCHM13": 707135533
+  },
+  "scope": "Reference sequence reconstructed from each linear colinear non-overlapping annotated exon chain; not expression evidence, not all healthy RNAs. Unrepresented contigs separately reported.",
+  "transcript_entries_by_disposition": {
+    "GENCODE37GRCh38": {
+      "contig_not_in_reference": 17950,
+      "emitted": 215910
+    },
+    "RefSeqCHM13": {
+      "emitted": 189727
+    }
+  },
+  "unassignable_exon_rows": {}
+}

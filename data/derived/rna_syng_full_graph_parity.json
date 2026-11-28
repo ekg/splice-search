@@ -1,0 +1,17 @@
+{
+  "adapter_binding": "5868a1272f3cd189c02051b8476dc83fa5d1fa4e64ed4e272289a8ed53dbeb2c",
+  "atlas_sha256": "9cf86f6843dc607a4eeea6efeabac4b4a2b134bbc88bb08d5a200fd14cca126d",
+  "heldout": {
+    "bases": 166133346,
+    "matched_molecules_or_fixture_paths": 151154,
+    "two_axis_tables_byte_identical": true,
+    "verified_signed_steps": 6101452
+  },
+  "heldout_output_seal_sha256": "8abd29dbeb1ff59b3f644b2a02adc2eca350484a9d72a1291ca93308266a4746",
+  "synthetic": {
+    "bases": 19435,
+    "matched_molecules_or_fixture_paths": 17,
+    "two_axis_tables_byte_identical": true,
+    "verified_signed_steps": 699
+  }
+}

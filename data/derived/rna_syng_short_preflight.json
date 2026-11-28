@@ -1,0 +1,26 @@
+{
+  "family_counts_and_nonadditive_model_union": true,
+  "fixture_seal_sha256": "d74eaad1a11c1b735227ddd49621518ba14d2e2cbc07ddc95b5c80982037f65b",
+  "fixture_source": "764b203272c3750b533eb28d9be573abeeabb10cd80d6e6fa2eab5922b882d6e",
+  "historical_bound_pairs": 809746951,
+  "historical_usable_pairs": 803509590,
+  "insufficient_length_not_called_absent": true,
+  "lane_counts": {
+    "BG_F1": 3,
+    "BG_F2": 3,
+    "BG_F3": 4,
+    "BG_F4": 2,
+    "BG_L1": 4,
+    "BG_L2": 3,
+    "PER_S10": 1,
+    "PER_S11": 1
+  },
+  "limits": "Previous receipts and synthetic arithmetic only, no new short-read evidence. Verify paired EOF, Q20 totals, physical re-check, publisher MD5 if present, local SHA256 for all and April control before accepting the real benchmark.",
+  "matcher_sha256": "4762cd050b95edd2c9481f503be2ba32e12a71dae663957a62abe3a6ad417f6a",
+  "previous_targeted_intake": "2e02abdfc78a0d9dc57ff719e5343d49d155d705e2907cff1f1983c622f51b75",
+  "raw_inputs_with_only_size_intake": 22,
+  "raw_inputs_with_publisher_md5_available": 20,
+  "runner_sha256": "d5bc9c7c4913d4d6f1f475e29dfeb7e1c21296325061c68fa8f35058ed990582",
+  "shared_family_not_credited_to_model": true,
+  "synthetic_union_fixture_passed": true
+}

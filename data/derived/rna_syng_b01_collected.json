@@ -1,0 +1,66 @@
+{
+  "all_heldout_rescue_rows_reproduced": true,
+  "compact_source_seal": "4c55678b15a4110a70f8738ea2a404d27f3b190af899b82855ba58338196cf4d",
+  "configuration": "95d39d37185147383f84c6f71d864ea891798443eedc5bb3d4164ef1a2ceccca",
+  "counts": {
+    "bases": 166133346,
+    "graph_edges": 5993,
+    "inputs": 151154,
+    "mapper_physical_pairs": 1706,
+    "mapper_physical_paths": 1651
+  },
+  "graph_observation_status": {
+    "colinear_not_single_placement_on_both_axes": 1,
+    "colinear_single_placement_two_axes": 213,
+    "graph_physical_not_clean_on_both_axes": 691,
+    "graph_split_two_axes": 997,
+    "less_than_31_modelled_parent_bases": 185,
+    "long_gap_not_modelled": 12,
+    "single_template_covers_window": 3230,
+    "window_unassessable_or_long_insert": 664
+  },
+  "limits": "Molecule-level sources collected; not the reference-screened catalogue or a prevalence estimate.",
+  "rescue_observations": {
+    "additional_distinct_ZMW": 169,
+    "mapper_physical_paths": 1651,
+    "models_with_additional_qualified_observation": 167,
+    "qualified_exact_models": 1131,
+    "qualified_models_with_2plus_ZMW": 14,
+    "reference_path_counts": {
+      "CHM13": 25,
+      "GRCh38": 195
+    },
+    "reference_scope": "CHM13 and GRCh38 contiguous paths and supplied transcript entries, not all ordinary RNAs or cDNA artefact exclusion",
+    "shorter_mapped_arm_bins": {
+      "100-149": {
+        "additional_checked_pairs": 130,
+        "graph_compatible": 102,
+        "graph_or_checked_rescue": 232,
+        "mapper_pairs": 297
+      },
+      "150-249": {
+        "additional_checked_pairs": 37,
+        "graph_compatible": 398,
+        "graph_or_checked_rescue": 435,
+        "mapper_pairs": 490
+      },
+      "250+": {
+        "additional_checked_pairs": 3,
+        "graph_compatible": 883,
+        "graph_or_checked_rescue": 886,
+        "mapper_pairs": 919
+      }
+    },
+    "spliced_reference_entries": 104760,
+    "status_pairs": {
+      "no_close_exact_anchors": 97,
+      "no_other_axis_pair": 74,
+      "nonunique_genome_anchor": 74,
+      "single_template_covers_window": 2,
+      "source_checked_split_for_review": 1158,
+      "window_unassessable_or_long_insert": 301
+    },
+    "unit": "physical mapper pairs on individual RNA paths; baseline is graph nomination compatibility, not a validated call"
+  },
+  "rescue_seal": "63971dcc8303c423344859cecafff5bb39a53ce5937df81aee10a9289ea9e1ac"
+}

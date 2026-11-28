@@ -1,0 +1,28 @@
+{
+  "all_discovery_molecule_short_words_reproduced": true,
+  "assay_sha256": "97ede18780118c920bbfe6625b18a5196de096b2b6fd10ca45b8bf406dbf4da2",
+  "bases": 166133346,
+  "complete_sha256": "ab02ebc34ec61ccb5cd912460574d450e632b2fd669c7dfee4f18e79662438ff",
+  "context": "b01",
+  "control_blind_dispositions": {
+    "ordinary_or_competing_signature": 1
+  },
+  "control_replay_agrees_with_original": true,
+  "frozen_RNA_sha256": "82615fe24f3d4e6fea852ddb7173c950f0d43ef2b15fb8a702368a345a0afc3f",
+  "known_control": {
+    "C112": 4,
+    "C17": 4,
+    "C42": 4,
+    "C6": 4,
+    "any_stored_control_tile": 4,
+    "exact_112": 4,
+    "three_same_orientation_spacing": 4,
+    "three_stored_control_tiles": 4
+  },
+  "models_with_scoreable_stored_tile": 900,
+  "models_with_specific_observed_bridge": 1241,
+  "molecules_scanned": 151154,
+  "scope": "N_walk credits only actual base-checked, balanced individual stored crossing nodes; N_exact_bridge counts whole words even when no node is scoreable. Shared sequence families have their own exact counts, not attributable to single competing local models.",
+  "sequence_families_including_shared": 1310,
+  "shared_context_families": 69
+}

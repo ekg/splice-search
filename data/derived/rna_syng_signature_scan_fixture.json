@@ -1,0 +1,13 @@
+{
+  "binary_sha256": "4762cd050b95edd2c9481f503be2ba32e12a71dae663957a62abe3a6ad417f6a",
+  "binding": {
+    "build": "353a1f5f2d1b6b184a7dd395aea70ff8e8c085b3ce26a073ffc839be25372ebe",
+    "fixture": "cb760a3e8101cd136e01f53f49d7cb8755a4f760d0e2a334b50d9e153a9cad89"
+  },
+  "corrupt_gzip_rejected": true,
+  "dual_strand_exact_FA_agreed": true,
+  "multiword_model_and_both_mates_once": true,
+  "no_mate_splicing_or_low_Q_bridge": true,
+  "seal_sha256": "9ddb760f68bc46877640e510751bd095254d9a3870245bb60b5231ccd555b066",
+  "signed_dictionary_round_trip": true
+}

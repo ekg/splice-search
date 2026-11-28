@@ -1,0 +1,10 @@
+{
+  "code_sha256": "721cc19505730727a9711081d36d477cd1c8edf5ba654460131221ee36be8704",
+  "full_graph_parity": "814c3946f79eff1add6fec0936177d60147ec1a81709ad7539d7c322d8212616",
+  "inputs": {
+    "heldout-acceptance": "58c4047e7372c9779e9b7fe6adf3ecfc55aaf56559447a7d8ce2f739144774c1",
+    "heldout-observations": "0053e4ffd0b7807ba2ef5ad6e0aec5804915228d7cd95e9a8f2a1d7ca1b90200"
+  },
+  "method_sha256": "b705064086030803190cb9af90e6f58fd514564504e436de1f61806c7116e898",
+  "scope": "join frozen per-molecule observations, one whole-reference rescue pass; neither ranking nor abundance"
+}

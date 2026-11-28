@@ -1,0 +1,14 @@
+{
+  "blind_control_model_provisional_ZMW": 2,
+  "checker_sha256": "557cc149fdfbe94b2641aca4d5592745935b3d0d91a53b1dfeb36dc7b709f0b3",
+  "competing_local_context_models_containing_short_word_including_nominator": 3,
+  "directly_proposing_models_for_short_word": 1,
+  "exact_control_molecules": 4,
+  "historical_positive_ledger_sha256": "ea02165dea843e2599311f87873cc342ed703115ea4a9d6ddcf3bea4aa925b70",
+  "identical_set_for_112_and_short_family_in_this_bucket": true,
+  "limit": "The short word has no unique model-specific abundance here. Its occurrence and the original 112 nt control are two overlapping measurements of the same molecules.",
+  "new_per_molecule_votes_sha256": "3c58137d057f45ed9eb872f724c99a52ec3e7bcc515cb10de2f4f53b7dad6324",
+  "observed_short_bridge_family_distinct_ZMW": 4,
+  "recount_sha256": "4e85f51cc84f80ba095f36d6e2161b92b5d0bc931b8ae346e7748f00305aea9a",
+  "same_heldout_molecule_ids_and_exact_tile_labels": true
+}

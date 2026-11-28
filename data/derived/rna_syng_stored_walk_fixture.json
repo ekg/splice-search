@@ -1,0 +1,12 @@
+{
+  "all_expected_steps": 699,
+  "config": {
+    "adapter": "9b3b14277d1f36dfce7a45522cdfe8ffd55a90fd66e28c37c8031eeaf3bee645",
+    "matcher": "4762cd050b95edd2c9481f503be2ba32e12a71dae663957a62abe3a6ad417f6a",
+    "native_build": "e96a844312fdea303df1b1c4921494f2737932c8f309d2c99a6a60b4bc587628",
+    "python": "48351c1a76e9dcbb30f07d4da42caa9e88546d33871ed00b563815ac07275e31"
+  },
+  "fixture_paths": 17,
+  "seal_sha256": "df65413d71454184b2cc0baf6308427cd7aa8d4bbd555919bcd502b9fc6414f8",
+  "wrong_strand_candidates_rejected": 1275
+}

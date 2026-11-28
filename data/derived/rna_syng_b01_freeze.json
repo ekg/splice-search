@@ -1,0 +1,95 @@
+{
+  "all_local_models": 2847,
+  "binding": "9a20fdd4ad45d4033160e4a6e04eb8478398b6e00ea4482827d3121bc4fcfcbb",
+  "both_strand_screen": {
+    "additional_native_transcript_entries": 405637,
+    "genome_paths": 220,
+    "nonexclusive_word_flags": {
+      "PC_transcript_literal": 165,
+      "annotated_transcript_literal": 245,
+      "genomic_literal": 137,
+      "shared_local_context": 205
+    },
+    "published_PC_entries": 104760,
+    "screened_distinct_patterns_all_roles": 5007
+  },
+  "diagnostic_models": 1241,
+  "diagnostic_patterns": 4497,
+  "model_disposition": {
+    "no_qualified_bridge": 1452,
+    "one_colinear_chain": 104,
+    "one_physical_split": 1120,
+    "ordinary_or_competing_signature": 154,
+    "recurrent_colinear_chain": 6,
+    "recurrent_physical_split": 11
+  },
+  "models_with_two_distinct_screened_ZMWs_any_class": 17,
+  "nonexclusive_classes_by_disposition": {
+    "no_qualified_bridge": {
+      "cis_backtrack": 562,
+      "cis_colinear_intergenic": 75,
+      "cis_long_gap": 16,
+      "cis_strand_switch": 128,
+      "same_gene_backtrack": 112,
+      "trans": 574
+    },
+    "one_colinear_chain": {
+      "cis_colinear_intergenic": 104
+    },
+    "one_physical_split": {
+      "cis_backtrack": 562,
+      "cis_long_gap": 17,
+      "cis_strand_switch": 54,
+      "same_gene_backtrack": 79,
+      "trans": 486
+    },
+    "ordinary_or_competing_signature": {
+      "cis_backtrack": 27,
+      "cis_colinear_intergenic": 79,
+      "cis_long_gap": 1,
+      "cis_strand_switch": 8,
+      "same_gene_backtrack": 4,
+      "trans": 35
+    },
+    "recurrent_colinear_chain": {
+      "cis_colinear_intergenic": 6
+    },
+    "recurrent_physical_split": {
+      "cis_backtrack": 6,
+      "cis_long_gap": 1,
+      "cis_strand_switch": 2,
+      "same_gene_backtrack": 2,
+      "trans": 2
+    }
+  },
+  "private_diagnostic_dictionary_sha256": "0928045464512c9a0e3b1670f6b35bcf9e93b731a3bd127559f4c64490b501b8",
+  "private_model_ledger_sha256": "fc341da91f890dadbeadc7f178ad75dfcc8a3866432da1c40c2d368d9bc433d9",
+  "provisional_rows_before_expanded_screen": {
+    "colinear_single_placement_two_axes": 213,
+    "graph_split_two_axes": 997,
+    "source_checked_split_for_review": 1158
+  },
+  "raw_classes_and_status": {
+    "alignment": {
+      "no_close_exact_anchors": 97,
+      "no_other_axis_pair": 74,
+      "nonunique_genome_anchor": 74,
+      "single_template_covers_window": 2,
+      "source_checked_split_for_review": 1158,
+      "window_unassessable_or_long_insert": 301
+    },
+    "graph": {
+      "colinear_not_single_placement_on_both_axes": 1,
+      "colinear_single_placement_two_axes": 213,
+      "graph_physical_not_clean_on_both_axes": 691,
+      "graph_split_two_axes": 997,
+      "less_than_31_modelled_parent_bases": 185,
+      "long_gap_not_modelled": 12,
+      "single_template_covers_window": 3230,
+      "window_unassessable_or_long_insert": 664
+    }
+  },
+  "result_seal": "0fc4d20e6447d7296ba67368c7479984f5d899794baa8f4a3e33ef9aef48e3c2",
+  "rows_after_signature_screen": 2192,
+  "scope": "full observed bridges with 31 RNA bases on each side, genomic/annotated transcript and observed competing models screened. Not a complete normal transcriptome. Transcriptional direction, RT/PCR artefacts and protein not resolved. Distinct cut sets are not necessarily independent biological events."
+}
