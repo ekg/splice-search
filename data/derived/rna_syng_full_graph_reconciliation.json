@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "base_model_observations": 269528,
+    "bases": 16625394756,
+    "graph_edges": 599463,
+    "nominated_ZMW": 463414,
+    "paths": 15112246,
+    "verified_signed_steps": 610872169
+  },
+  "edge_classes_not_events": {
+    "cis_backtrack": 91558,
+    "cis_colinear_intergenic": 54443,
+    "cis_long_gap": 9214,
+    "cis_strand_switch": 27677,
+    "same_gene_backtrack": 21616,
+    "trans": 394955
+  },
+  "full_graph_observations_sha256": "7eb9131d1420bedb2a0a6a377bc38f3695416d9ff979fc8ccf33769c97976990",
+  "local_observation_status_not_model_counts": {
+    "local_exact_model": 269528,
+    "long_gap_not_modelled": 1508,
+    "single_template_covers_window": 328427
+  },
+  "molecule_graph_flow": {
+    "no_strong_arm": 117089,
+    "no_unique_reference_anchor": 143104,
+    "nominated": 463414,
+    "seed_free": 539,
+    "single_chain": 13677587,
+    "single_chain_plus_weak": 710513
+  },
+  "private_complete_sha256": "86b586f5fc54fd6199b4f1a28654309b1340c419669414c8b674ac3378200f9f",
+  "scope": "Reverified all graph unit file hashes. This is the complete graph baseline, not the splice-rescue union, distinct junction counts or validation.",
+  "sealed_blocks": 101
+}

@@ -1,0 +1,16 @@
+{
+  "binding": {
+    "layout": "7346ab66dc96e29b980cf01def85a04493955ba2d82cf77508a5865963c3c2cf",
+    "parity": "814c3946f79eff1add6fec0936177d60147ec1a81709ad7539d7c322d8212616"
+  },
+  "counts": {
+    "base_model_observations": 269528,
+    "bases": 16625394756,
+    "graph_edges": 599463,
+    "nominated_ZMW": 463414,
+    "paths": 15112246,
+    "verified_signed_steps": 610872169
+  },
+  "scope": "raw graph nominations/local models, not numbers of expressed fusions",
+  "sealed_graph_sha256": "86b586f5fc54fd6199b4f1a28654309b1340c419669414c8b674ac3378200f9f"
+}

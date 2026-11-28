@@ -1,0 +1,14 @@
+{
+  "coupled_cut_pairs_not_Cartesian": true,
+  "duplicated_absent_masked_edge_not_assigned": true,
+  "fixture_sha256": "915e38a398f659580d13dc62e5445682e4b292ef77cbca8948dc9acbcbd490d2",
+  "impg_sha256": "f05f1e4aa1f4345bb1b51d1703c2258876d97e5f245be9af134b9fe1dc1fdf61",
+  "insert_and_reverse_complement_observed_in_order": true,
+  "method_sha256": "4971df2a9d3031f0a58a991a005b2dff7e626a00429df00cbd3bd64a040101a4",
+  "passed": true,
+  "public_source": "4c1a675157b6bcb469719adae4b9825aed48f43319df833cd5dcd678c3a8ce18",
+  "public_toy_queries": 6,
+  "same_transcript_not_gene_envelope": true,
+  "seal": "2c6137a8189d687ee13a98622d747fedfd9638a82de3914c79a749a9677b35ae",
+  "two_reference_axis_orientations_verified": true
+}

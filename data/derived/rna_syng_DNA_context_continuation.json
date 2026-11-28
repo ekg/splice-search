@@ -1,0 +1,10 @@
+{
+  "RNA_owner_pid": 3039635,
+  "RNA_owner_start_ticks": 589226752,
+  "RNA_postprocess_launch": "4f4fce9f812feeb2548afae4f82dca5b6e827084a1a738fa8275d12a630baf41",
+  "deadline": null,
+  "fixture_sha256": "fda609835eff04d90402df9560664bb009768167b5540ef06cc2180df36b1802",
+  "gate": "all long-read RNA and unfiltered per-library RNA receipts before frozen DNA comparison",
+  "method_sha256": "4971df2a9d3031f0a58a991a005b2dff7e626a00429df00cbd3bd64a040101a4",
+  "no_WGS_reread": true
+}
