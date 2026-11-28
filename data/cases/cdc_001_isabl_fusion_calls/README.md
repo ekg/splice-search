@@ -28,7 +28,7 @@ Numbers are supporting reads; "–" means not called.
   - `merged_fusion_calls.tsv`: both tools merged, one row per ctat isoform
   - `ctat-LR-fusion.fusion_predictions.abridged.tsv`
   - `pbfusion.breakpoints.groups.bed`
-  - (The 448 supporting reads are not committed; ask for `FGFR3--TACC3_reads.fasta`.)
+  - `FGFR3--TACC3_reads.fasta`: the 448 supporting reads
 
 **FGFR3–TACC3: agrees with your 51 + 13 + 48 model**
 - The junction in the reads is `...CTGCCCCCGGCCCCAC | GTGGGATGGGCAG | CATGCACGGTGCAAATGAGA...`.
