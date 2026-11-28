@@ -1,0 +1,246 @@
+{
+  "configuration": "1ae2f36ff63cf172bb43c25162ce5032820506dfa4ede2a45013ceddd38593ea",
+  "input_pairs": 809746951,
+  "not_assayed": "Libraries outside the adjudicated raw-input set are not negatives. Singletons, chimeras and duplicate fragments are possible. Validating an April-derived sequence is not de novo short-read discovery and not a genotype.",
+  "per_library": [
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 20,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 460,
+        "two_distinct_pair_sequences": 543,
+        "zero_low_flank_opportunity": 90783,
+        "zero_with_both_flanks_sampled": 18005
+      },
+      "family_table_sha256": "e8cb33a615f2b3587f516a19520132a921edd5dbbdb6945c605f8e9b1cadc3d7",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_F4",
+      "model_specific_by_status": {
+        "one_pair_sequence": 360,
+        "two_distinct_pair_sequences": 384,
+        "zero_low_flank_opportunity": 85943,
+        "zero_with_both_flanks_sampled": 16066
+      },
+      "model_table_sha256": "6d32bc29a3cce5635b5e3a71e68acba65e04766b72310c9b6abb0826df54d6f4",
+      "original_pairs": 88912995,
+      "other_inputs_local_sha256_and_size": 0,
+      "publisher_MD5_inputs": 4,
+      "sealed_lanes": {
+        "1": "006485d0a9354403b203aabeb2d8b42229f17a4f70a3da4935c9322e7e885cc7",
+        "2": "27d9e16c5b5ca1c1a00de04d04871b7d369652ff4dbb0c8a204813a2f74568f6"
+      },
+      "usable_pairs": 88464853
+    },
+    {
+      "archived_control_state": "indeterminate",
+      "archived_strict_control": 3,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 119,
+        "two_distinct_pair_sequences": 202,
+        "zero_low_flank_opportunity": 92087,
+        "zero_with_both_flanks_sampled": 17383
+      },
+      "family_table_sha256": "828ce0e2cdf8ebb33e31a600076471d343654d5378518c7420056b861e8c8e87",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_F1",
+      "model_specific_by_status": {
+        "one_pair_sequence": 89,
+        "two_distinct_pair_sequences": 130,
+        "zero_low_flank_opportunity": 86986,
+        "zero_with_both_flanks_sampled": 15548
+      },
+      "model_table_sha256": "176056095d93d5fe33f0a07524edb4a0eda03e48bf664d92b5ad172f196fb5ac",
+      "original_pairs": 86590312,
+      "other_inputs_local_sha256_and_size": 6,
+      "publisher_MD5_inputs": 0,
+      "sealed_lanes": {
+        "1": "26dfaa84d5af936151d9a83a74dd66031fc68650024ffd7bb8eccf25981a93a5",
+        "2": "7ea7cd77f3823f6ce74ffa402fb09d34acdef106e3f030724449c17751e64ec0",
+        "3": "781a820b4926844c17766ac7d3a4f8db66e7801b9b42271baff8314afa9d3800"
+      },
+      "usable_pairs": 85977439
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 39,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 321,
+        "two_distinct_pair_sequences": 279,
+        "zero_low_flank_opportunity": 85954,
+        "zero_with_both_flanks_sampled": 23237
+      },
+      "family_table_sha256": "a5b50fb45d074f65823f610892b0157088a1d859077bcdcbecbce287b145703c",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_F2",
+      "model_specific_by_status": {
+        "one_pair_sequence": 254,
+        "two_distinct_pair_sequences": 171,
+        "zero_low_flank_opportunity": 81258,
+        "zero_with_both_flanks_sampled": 21070
+      },
+      "model_table_sha256": "f41dd7ebffba7fe637a9dbeeae20d14a9fde0e438cd881ad07b02ef9aaa1c3b9",
+      "original_pairs": 100402694,
+      "other_inputs_local_sha256_and_size": 6,
+      "publisher_MD5_inputs": 0,
+      "sealed_lanes": {
+        "1": "b4a12d6842d58a1135d5a2928031ff826638ae326af3d1858515a5a674fc21f0",
+        "2": "838eb7c8bc4f3c28e82cdd70bd869091e78af954361a64a9a19b3d0fe09cddf0",
+        "3": "13f2b8c9113a5afced0e3bf12c4fd205c66d57a358a6cc45a49d3a0ecaeba6cf"
+      },
+      "usable_pairs": 98472122
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 135,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 605,
+        "two_distinct_pair_sequences": 812,
+        "zero_low_flank_opportunity": 90315,
+        "zero_with_both_flanks_sampled": 18059
+      },
+      "family_table_sha256": "eedb821a724701b115078260db4d9d3fe7968d76a1ee8e2bb8cb52a57ace68eb",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_F3",
+      "model_specific_by_status": {
+        "one_pair_sequence": 506,
+        "two_distinct_pair_sequences": 570,
+        "zero_low_flank_opportunity": 85559,
+        "zero_with_both_flanks_sampled": 16118
+      },
+      "model_table_sha256": "ea6d739ca931a394189422cad890452f5c47e4f4602baf88a1db49759900e33d",
+      "original_pairs": 95691759,
+      "other_inputs_local_sha256_and_size": 0,
+      "publisher_MD5_inputs": 8,
+      "sealed_lanes": {
+        "1": "c6cbf54180ac3298201c567ec10ce79e4aecd2466d66985fa352f4b6150d60c1",
+        "2": "f896bf76e59541f2353051d8758412266d36967498fb4ece977a3864a100cc92",
+        "3": "0f559afbe0f9f9a5d9e1ccbfbb395c60e95262a55bd7ca990d78f4539d291171",
+        "4": "301aabc85f2b0379f4af07389c0b29413943e3e4ad39523f374b19956232e094"
+      },
+      "usable_pairs": 95056519
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 22,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 672,
+        "two_distinct_pair_sequences": 894,
+        "zero_low_flank_opportunity": 82464,
+        "zero_with_both_flanks_sampled": 25761
+      },
+      "family_table_sha256": "8e6b6b4630177298a50866f03c5dea7a97e88f2cb489e5fcdeb104172213104e",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_L1",
+      "model_specific_by_status": {
+        "one_pair_sequence": 536,
+        "two_distinct_pair_sequences": 617,
+        "zero_low_flank_opportunity": 78155,
+        "zero_with_both_flanks_sampled": 23445
+      },
+      "model_table_sha256": "a018034a5535e06ac106f6cb4bc5c1e6f1c16550279fb0f4becafcf23b4481c6",
+      "original_pairs": 121845369,
+      "other_inputs_local_sha256_and_size": 0,
+      "publisher_MD5_inputs": 8,
+      "sealed_lanes": {
+        "1": "6794f0c70b99fa05486bcd3eecd0e8c37d7ae7a1d9035c598b6bbc36fb492f95",
+        "2": "950df9526838efca1fd7ee07a7d9abc72d60d1573c32c798726dd61d5c9457f1",
+        "3": "e649c146bb51128f7dce5eaf178d295810d14236e5bc43e7d2843a7f627abe12",
+        "4": "cd069daa0787c339b58ac0876a504cf5b8a5f47355957a27e3d49b1192dd4c98"
+      },
+      "usable_pairs": 120933468
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 90,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 657,
+        "two_distinct_pair_sequences": 748,
+        "zero_low_flank_opportunity": 90593,
+        "zero_with_both_flanks_sampled": 17793
+      },
+      "family_table_sha256": "2056eda45d41234bf5c3be264dcf7cfe7e54fc17218c9c3896a1132002b8ab26",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "BG_L2",
+      "model_specific_by_status": {
+        "one_pair_sequence": 541,
+        "two_distinct_pair_sequences": 524,
+        "zero_low_flank_opportunity": 85795,
+        "zero_with_both_flanks_sampled": 15893
+      },
+      "model_table_sha256": "a2e6ffb4740347158c49a4459e0e89f5abb6bd952df52610f7dcd1a7ed5451b2",
+      "original_pairs": 68651113,
+      "other_inputs_local_sha256_and_size": 6,
+      "publisher_MD5_inputs": 0,
+      "sealed_lanes": {
+        "1": "b6b9116a8641338049d63dbbeff5f3f919b03fe4ca6b7550b33d40f9d8191f23",
+        "2": "b36ca08566fdbae0ca6e8f93394a67550c37d0bfd93ea352b6944e43f11a3603",
+        "3": "0bb1b79c60df572b3121974be4db09b0e160ac2f5ffc2ae4f575b105d7d24299"
+      },
+      "usable_pairs": 68314472
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 765,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 719,
+        "two_distinct_pair_sequences": 1046,
+        "zero_low_flank_opportunity": 93480,
+        "zero_with_both_flanks_sampled": 14546
+      },
+      "family_table_sha256": "dc188dc94a8ad67d2ee6bbd3fb0e8cbfe9fd814d42dc21b5549f5db79516cc8a",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "PER_S10",
+      "model_specific_by_status": {
+        "one_pair_sequence": 588,
+        "two_distinct_pair_sequences": 756,
+        "zero_low_flank_opportunity": 88578,
+        "zero_with_both_flanks_sampled": 12831
+      },
+      "model_table_sha256": "89520e744ff246291044501e196cfabe587a9a0ea1ff082d0dc35056e3daaf78",
+      "original_pairs": 110561834,
+      "other_inputs_local_sha256_and_size": 2,
+      "publisher_MD5_inputs": 0,
+      "sealed_lanes": {
+        "1": "11c42f1e28d7dd15eae0228591f69e944a1766eb0f97fc2ca1bcc82f7988699c"
+      },
+      "usable_pairs": 109902518
+    },
+    {
+      "archived_control_state": "detected",
+      "archived_strict_control": 5156,
+      "configuration": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+      "families_by_status": {
+        "one_pair_sequence": 687,
+        "two_distinct_pair_sequences": 1215,
+        "zero_low_flank_opportunity": 92115,
+        "zero_with_both_flanks_sampled": 15774
+      },
+      "family_table_sha256": "545c87f8278f66ea00b67aa77cb54a590f69f1a9d9096b896193db1b36cc8407",
+      "identity_at_tested_sites": "consistent_at_tested_sites",
+      "library": "PER_S11",
+      "model_specific_by_status": {
+        "one_pair_sequence": 579,
+        "two_distinct_pair_sequences": 891,
+        "zero_low_flank_opportunity": 87280,
+        "zero_with_both_flanks_sampled": 14003
+      },
+      "model_table_sha256": "989433f901b9423c98f2ffbf91d542d606c059df6e394ca441873314594f9ab2",
+      "original_pairs": 137090875,
+      "other_inputs_local_sha256_and_size": 2,
+      "publisher_MD5_inputs": 0,
+      "sealed_lanes": {
+        "1": "6b7fa15d3d92d5a770231ec159c244dc69cb47a76435b504dfd2d4a2321a5182"
+      },
+      "usable_pairs": 136388199
+    }
+  ],
+  "private_query_seal": "0cd1a92e080c168c4ee824102537deac675860ae86271d7395fba1d55db7fcd5",
+  "usable_pairs": 803509590
+}

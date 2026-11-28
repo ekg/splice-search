@@ -1,0 +1,628 @@
+{
+  "all_positive_and_insert_different_links_checked": 140,
+  "configuration": {
+    "joint": "73f558e7243562c5425b76787bbb8629587d13746a55c245f4c3ca1d2cdde3e5",
+    "method": "cfd93b48db9f789757d639a12e568e0993960d8d0472d63fb4103d1899eac41c",
+    "series": "d98f097554bf0132385918f070a7b57721f760481b3daedf61320c7ca0fff0f4"
+  },
+  "distinct_DNA_nominees": 1423,
+  "groups_with_nonexclusive_witness_classes": {
+    "other_any_RNA_disposition": {
+      "any": {
+        "DNA_models": 7,
+        "RNA_models": 12,
+        "links": 12
+      },
+      "both_exon_edges": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "direct": {
+        "DNA_models": 5,
+        "RNA_models": 5,
+        "links": 5
+      },
+      "same_observed_word": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "span_without_direct": {
+        "DNA_models": 3,
+        "RNA_models": 7,
+        "links": 7
+      },
+      "transcript_span": {
+        "DNA_models": 3,
+        "RNA_models": 7,
+        "links": 7
+      }
+    },
+    "other_no_qualified_bridge": {
+      "any": {
+        "DNA_models": 2,
+        "RNA_models": 4,
+        "links": 4
+      },
+      "direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 3,
+        "links": 3
+      }
+    },
+    "other_one_physical_split": {
+      "any": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "same_observed_word": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_ordinary_or_competing_signature": {
+      "any": {
+        "DNA_models": 1,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_any_specific_short": {
+      "any": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "same_observed_word": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_diverse_short_in_multiple_libraries": {
+      "any": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_matched_April_specific_short": {
+      "any": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_multiple_specific_short": {
+      "any": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "same_observed_word": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_no_specific_short": {
+      "any": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "other_recurrent_physical_split": {
+      "any": {
+        "DNA_models": 4,
+        "RNA_models": 4,
+        "links": 4
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "same_observed_word": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "span_without_direct": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      },
+      "transcript_span": {
+        "DNA_models": 2,
+        "RNA_models": 2,
+        "links": 2
+      }
+    },
+    "supported_any_RNA_disposition": {
+      "any": {
+        "DNA_models": 61,
+        "RNA_models": 125,
+        "links": 125
+      },
+      "both_exon_edges": {
+        "DNA_models": 13,
+        "RNA_models": 23,
+        "links": 23
+      },
+      "direct": {
+        "DNA_models": 54,
+        "RNA_models": 54,
+        "links": 54
+      },
+      "same_observed_word": {
+        "DNA_models": 47,
+        "RNA_models": 47,
+        "links": 47
+      },
+      "span_without_direct": {
+        "DNA_models": 14,
+        "RNA_models": 71,
+        "links": 71
+      },
+      "transcript_span": {
+        "DNA_models": 14,
+        "RNA_models": 71,
+        "links": 71
+      }
+    },
+    "supported_no_qualified_bridge": {
+      "any": {
+        "DNA_models": 12,
+        "RNA_models": 47,
+        "links": 47
+      },
+      "both_exon_edges": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "direct": {
+        "DNA_models": 7,
+        "RNA_models": 7,
+        "links": 7
+      },
+      "span_without_direct": {
+        "DNA_models": 5,
+        "RNA_models": 40,
+        "links": 40
+      },
+      "transcript_span": {
+        "DNA_models": 5,
+        "RNA_models": 40,
+        "links": 40
+      }
+    },
+    "supported_one_physical_split": {
+      "any": {
+        "DNA_models": 19,
+        "RNA_models": 22,
+        "links": 22
+      },
+      "both_exon_edges": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "direct": {
+        "DNA_models": 11,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "same_observed_word": {
+        "DNA_models": 11,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "span_without_direct": {
+        "DNA_models": 10,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "transcript_span": {
+        "DNA_models": 10,
+        "RNA_models": 11,
+        "links": 11
+      }
+    },
+    "supported_ordinary_or_competing_signature": {
+      "any": {
+        "DNA_models": 20,
+        "RNA_models": 28,
+        "links": 28
+      },
+      "both_exon_edges": {
+        "DNA_models": 5,
+        "RNA_models": 10,
+        "links": 10
+      },
+      "direct": {
+        "DNA_models": 15,
+        "RNA_models": 15,
+        "links": 15
+      },
+      "same_observed_word": {
+        "DNA_models": 15,
+        "RNA_models": 15,
+        "links": 15
+      },
+      "span_without_direct": {
+        "DNA_models": 6,
+        "RNA_models": 13,
+        "links": 13
+      },
+      "transcript_span": {
+        "DNA_models": 6,
+        "RNA_models": 13,
+        "links": 13
+      }
+    },
+    "supported_recurrent_physical_any_specific_short": {
+      "any": {
+        "DNA_models": 16,
+        "RNA_models": 17,
+        "links": 17
+      },
+      "both_exon_edges": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "direct": {
+        "DNA_models": 11,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "same_observed_word": {
+        "DNA_models": 11,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "span_without_direct": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "transcript_span": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      }
+    },
+    "supported_recurrent_physical_diverse_short_in_multiple_libraries": {
+      "any": {
+        "DNA_models": 10,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "both_exon_edges": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "direct": {
+        "DNA_models": 5,
+        "RNA_models": 5,
+        "links": 5
+      },
+      "same_observed_word": {
+        "DNA_models": 5,
+        "RNA_models": 5,
+        "links": 5
+      },
+      "span_without_direct": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "transcript_span": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      }
+    },
+    "supported_recurrent_physical_matched_April_specific_short": {
+      "any": {
+        "DNA_models": 8,
+        "RNA_models": 8,
+        "links": 8
+      },
+      "both_exon_edges": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "direct": {
+        "DNA_models": 5,
+        "RNA_models": 5,
+        "links": 5
+      },
+      "same_observed_word": {
+        "DNA_models": 5,
+        "RNA_models": 5,
+        "links": 5
+      },
+      "span_without_direct": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      },
+      "transcript_span": {
+        "DNA_models": 3,
+        "RNA_models": 3,
+        "links": 3
+      }
+    },
+    "supported_recurrent_physical_multiple_specific_short": {
+      "any": {
+        "DNA_models": 13,
+        "RNA_models": 14,
+        "links": 14
+      },
+      "both_exon_edges": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "direct": {
+        "DNA_models": 8,
+        "RNA_models": 8,
+        "links": 8
+      },
+      "same_observed_word": {
+        "DNA_models": 8,
+        "RNA_models": 8,
+        "links": 8
+      },
+      "span_without_direct": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "transcript_span": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      }
+    },
+    "supported_recurrent_physical_no_specific_short": {
+      "any": {
+        "DNA_models": 11,
+        "RNA_models": 11,
+        "links": 11
+      },
+      "direct": {
+        "DNA_models": 10,
+        "RNA_models": 10,
+        "links": 10
+      },
+      "same_observed_word": {
+        "DNA_models": 10,
+        "RNA_models": 10,
+        "links": 10
+      },
+      "span_without_direct": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      },
+      "transcript_span": {
+        "DNA_models": 1,
+        "RNA_models": 1,
+        "links": 1
+      }
+    },
+    "supported_recurrent_physical_split": {
+      "any": {
+        "DNA_models": 26,
+        "RNA_models": 28,
+        "links": 28
+      },
+      "both_exon_edges": {
+        "DNA_models": 6,
+        "RNA_models": 6,
+        "links": 6
+      },
+      "direct": {
+        "DNA_models": 21,
+        "RNA_models": 21,
+        "links": 21
+      },
+      "same_observed_word": {
+        "DNA_models": 21,
+        "RNA_models": 21,
+        "links": 21
+      },
+      "span_without_direct": {
+        "DNA_models": 7,
+        "RNA_models": 7,
+        "links": 7
+      },
+      "transcript_span": {
+        "DNA_models": 7,
+        "RNA_models": 7,
+        "links": 7
+      }
+    }
+  },
+  "known_control_diagnostic": {
+    "all_DNA_coupled_positions": 5,
+    "both_arms_same_transcript_exonic_and_retained": 0,
+    "direct_same_insert": 0,
+    "excised_bp": 194,
+    "interpretation": "Reconstruction of the previously resolved control only, after freeze. Not added to the strict two-arm match counts.",
+    "per_arm_combinations_not_molecules": {
+      "FGFR3_arm": {
+        "RNA_base_in_exon_of_spanning_transcript": 5,
+        "all": 1,
+        "common_native_transcript_span": 5,
+        "retained_side_ok": 2,
+        "same_sides": 10
+      },
+      "TACC3_arm": {
+        "RNA_base_in_exon_of_spanning_transcript": 5,
+        "all": 0,
+        "common_native_transcript_span": 5,
+        "retained_side_ok": 0,
+        "same_sides": 10
+      }
+    },
+    "prior_GRCh38_three_piece_spelling_rechecked": true,
+    "prior_RNA_control_sha256": "9dc7199a015e272f328d55660fa7f6f8fba145a0cbb739aeb43ed29cbe35c376",
+    "prior_targeted_derivative_audit_sha256": "784e291f133f38d52dd11df6d9a93b5d47b2eaac2db972a05597edc602c4e3b5",
+    "same_contigs_and_retained_sides": 10,
+    "targeted_portions_bp": [
+      51,
+      13,
+      48
+    ],
+    "tested_equivalent_RNA_cuts": 1
+  },
+  "local_RNA_model_rows": 219904,
+  "private_seal": "f8d6b0dbf4bf7cc8817cf0bc830afbc4100c81ad3e6b71d527ec072ef9518b5c",
+  "scope": "Geometric witness checks and same-sample sequence comparisons, not molecular phasing, independent DNA events or evidence in other lesions. Short-read model counts refer only to specific bridges; a shared family is reported separately.",
+  "source_neighborhoods_reextracted_both_axes": 7395
+}

@@ -1,0 +1,10 @@
+{
+  "DNA_original_release_sha256": "5bbc1b25387a7c5b8607311b79dda066dc43efb2eb1d162b2e370442f035d100",
+  "DNA_source_sha256": "da058536166f267996538dfc03af425bc4f5a911d56244d6023608c98de5ce2f",
+  "code_sha256": "4971df2a9d3031f0a58a991a005b2dff7e626a00429df00cbd3bd64a040101a4",
+  "frozen_tiers_sha256": "2152c7c34dc32a2fe4af7787908a40d971d24a653677f7673994a014be0acf7f",
+  "method": "Independent two-sided ordinary reference bridges (96+96 or 40+40); each flank unique in GRCh38 and CHM13, intact oriented sequence exactly confirmed on named RNA reference paths. Never use an RNA or DNA junction as the other assay\u2019s recruitment seed.",
+  "native_reference_transfer_binary_sha256": "f05f1e4aa1f4345bb1b51d1703c2258876d97e5f245be9af134b9fe1dc1fdf61",
+  "surveys_closed": "faf367d06df711e4e328e4cf21f7aad24a7d5a07f6dde7e3f6801f6c6395d4b5",
+  "synthetic_fixture": "fda609835eff04d90402df9560664bb009768167b5540ef06cc2180df36b1802"
+}

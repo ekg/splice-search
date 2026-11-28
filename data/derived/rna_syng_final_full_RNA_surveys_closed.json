@@ -1,0 +1,10 @@
+{
+  "launch": "4f4fce9f812feeb2548afae4f82dca5b6e827084a1a738fa8275d12a630baf41",
+  "limits": "Final acceptance, event interpretation, post-RNA DNA comparison and release remain separate.",
+  "receipts": {
+    "full-RNA-freeze": "efc8bc3844b69e1761880513d6696065ad7a6401cbca6d4e51fb51a626bd9d1a",
+    "full-RNA-recount": "31896205bc0966ff1a0656c341ef116e3f88967138271ad7fbe56bd395a06df7",
+    "full-collected": "37c7bbc2f0c252ba47ef20efc1fb6ad47ca7d0122fb127436ad1f71b6c5a50aa",
+    "short-unfiltered-summary": "c6571671d693397a38b5f39f85b5c2cc0a05683f94ea20165be43565e87e86e5"
+  }
+}

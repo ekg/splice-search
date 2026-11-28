@@ -1,0 +1,31 @@
+{
+  "binary": "4762cd050b95edd2c9481f503be2ba32e12a71dae663957a62abe3a6ad417f6a",
+  "code": "d5bc9c7c4913d4d6f1f475e29dfeb7e1c21296325061c68fa8f35058ed990582",
+  "deadline": null,
+  "eligible_libraries": [
+    "BG_F4",
+    "BG_F1",
+    "BG_F2",
+    "BG_F3",
+    "BG_L1",
+    "BG_L2",
+    "PER_S10",
+    "PER_S11"
+  ],
+  "input_manifest_sha256": "5544d56577c8403fd8db4df9ba69eea25efe843bbf817139aa001d16f8576bf0",
+  "intake": "2e02abdfc78a0d9dc57ff719e5343d49d155d705e2907cff1f1983c622f51b75",
+  "long_recount_sha256": "31896205bc0966ff1a0656c341ef116e3f88967138271ad7fbe56bd395a06df7",
+  "max_concurrent_lanes": 6,
+  "preflight_sha256": "27c0dcbc66f485e77d654c30717ee9f98a3f81964dca44829b1a14cbd55a7a92",
+  "prior_library_receipts": {
+    "BG_F1": "ff953fd538350e6c32fdde7fdedaed137e5547fb9a4a99b0b623cdb83fa1261e",
+    "BG_F2": "9e0e7b1ac2b5e45c2614149f3ab26aedc483857b89ed193a9404ce775f1b34c5",
+    "BG_F3": "0fc7ff85991e0fd777600fcfc098d49f67f9e781b00f28c5be97c16a81522f12",
+    "BG_F4": "61b63e86d1edabac0a39fe32166508598358b13c6eb56880c69b003da9c9f723",
+    "BG_L1": "a5296f05e39b1a9d8bd966dafe3fe96399ab3e2cd7d16f57770e128f2f40cfb9",
+    "BG_L2": "0aaf9280921d1e086d25f935cd09056e8191469666c6618667d0d7ee9444b9dc",
+    "PER_S10": "ba0ef937c6ee5a25da6b6a02b519a66933382f90a2870a1576515dbc13de499b",
+    "PER_S11": "71d4a1d0f719b597fb7b8aff9732138c43b49fe3aefecb872313148daedd85fc"
+  },
+  "survey": "unfiltered paired reads; union of Q20 exact words within single mates, once per fragment; size and distinct paired-sequence proxies, not UMIs"
+}

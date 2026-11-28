@@ -1,0 +1,32 @@
+{
+  "aggregate_tables": {
+    "recurrent-RNA-DNA-summary.tsv": "476723620f0ef60db5b5a3de23dad861c6e4ca61bdd63b4e310b41a99c45e93e",
+    "short-library-summary.tsv": "18ce5372fe23238327084390311b8249a4fe7b7351b0b09419f619fefaf3f11d"
+  },
+  "binding": {
+    "aggregate_only_review_sha256": "99cee9ecee8e8217c1e41aef9f00a615935533f3532c51ef6ed049d548368f35",
+    "aggregate_sources": {
+      "RNA-DNA-joint-witness-audit": "941046f9414e536537a20c262ce51e76659eb15937c85ac58d08ca3faa451e33",
+      "full-RNA-surveys-closed": "faf367d06df711e4e328e4cf21f7aad24a7d5a07f6dde7e3f6801f6c6395d4b5",
+      "full-short-RNA-series": "d98f097554bf0132385918f070a7b57721f760481b3daedf61320c7ca0fff0f4",
+      "post-RNA-DNA-configuration": "d3315c0155a51cedcdbb64c0104570f9fa447e64ab8a932399d71de0da490db3",
+      "post-RNA-DNA-context": "73f558e7243562c5425b76787bbb8629587d13746a55c245f4c3ca1d2cdde3e5",
+      "short-unfiltered-configuration": "1ae2f36ff63cf172bb43c25162ce5032820506dfa4ede2a45013ceddd38593ea",
+      "short-unfiltered-summary": "c6571671d693397a38b5f39f85b5c2cc0a05683f94ea20165be43565e87e86e5"
+    },
+    "method_sha256": "1a3d271539e83c5e26b97efd3830449ac7d1af1267c923270cd980de708e5b51"
+  },
+  "checks": {
+    "all_positive_witness_table_strata_reconciled": true,
+    "compressed_inputs_with_publisher_MD5": 20,
+    "lanes": 21,
+    "libraries": 8,
+    "original_pairs": 809746951,
+    "private_recurrent_link_rows_including_other_nominees": 32,
+    "separate_control_limit_rechecked": true,
+    "short_model_family_tables_reconciled": true,
+    "usable_pairs": 803509590
+  },
+  "limits": "Computational context only. No read IDs, sequences, coordinates or private link rows exported, no retiering, no independent phasing, biological-event count, protein or clinical inference.",
+  "private_seal": "f63a930bfa5b8408f97089f30f8a25cd9c8c423b565e711c456a2440a769d04f"
+}

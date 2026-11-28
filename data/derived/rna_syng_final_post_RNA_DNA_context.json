@@ -1,0 +1,95 @@
+{
+  "DNA_match_counts_by_original_stratum": {
+    "other_audited": {
+      "DNA_models": 682,
+      "all_coupled_pairs_uniquely_transferred": 208,
+      "at_least_one_pair_uniquely_transferred": 228,
+      "compatible_with_any_local_RNA_model_including_unqualified": 7,
+      "compatible_with_model_specific_recurrent_physical_RNA": 4,
+      "compatible_with_model_specific_singleton_physical_RNA": 2
+    },
+    "paired_DNA_supported": {
+      "DNA_models": 672,
+      "all_coupled_pairs_uniquely_transferred": 557,
+      "at_least_one_pair_uniquely_transferred": 562,
+      "compatible_with_any_local_RNA_model_including_unqualified": 61,
+      "compatible_with_model_specific_recurrent_physical_RNA": 26,
+      "compatible_with_model_specific_singleton_physical_RNA": 19
+    },
+    "split_supported_pair_geometry_not_testable": {
+      "DNA_models": 69,
+      "all_coupled_pairs_uniquely_transferred": 50,
+      "at_least_one_pair_uniquely_transferred": 51,
+      "compatible_with_any_local_RNA_model_including_unqualified": 0,
+      "compatible_with_model_specific_recurrent_physical_RNA": 0,
+      "compatible_with_model_specific_singleton_physical_RNA": 0
+    }
+  },
+  "RNA_DNA_link_seal_sha256": "6af0ea3148836a2f115180a1fe3f9d6aaa19d36ca9c326f7a4db99fde5150145",
+  "RNA_match_counts_by_RNA_disposition": {
+    "no_qualified_bridge": {
+      "models": 108010,
+      "no_eligible_match_in_frozen_set": 107959,
+      "with_any_other_DNA": 4,
+      "with_any_supported_DNA": 47,
+      "with_multiple_DNA": 0
+    },
+    "one_colinear_chain": {
+      "models": 4276,
+      "no_eligible_match_in_frozen_set": 4276,
+      "with_any_other_DNA": 0,
+      "with_any_supported_DNA": 0,
+      "with_multiple_DNA": 0
+    },
+    "one_physical_split": {
+      "models": 92274,
+      "no_eligible_match_in_frozen_set": 92250,
+      "with_any_other_DNA": 2,
+      "with_any_supported_DNA": 22,
+      "with_multiple_DNA": 0
+    },
+    "ordinary_or_competing_signature": {
+      "models": 9141,
+      "no_eligible_match_in_frozen_set": 9111,
+      "with_any_other_DNA": 2,
+      "with_any_supported_DNA": 28,
+      "with_multiple_DNA": 0
+    },
+    "recurrent_colinear_chain": {
+      "models": 929,
+      "no_eligible_match_in_frozen_set": 929,
+      "with_any_other_DNA": 0,
+      "with_any_supported_DNA": 0,
+      "with_multiple_DNA": 0
+    },
+    "recurrent_physical_split": {
+      "models": 5274,
+      "no_eligible_match_in_frozen_set": 5242,
+      "with_any_other_DNA": 4,
+      "with_any_supported_DNA": 28,
+      "with_multiple_DNA": 0
+    }
+  },
+  "all_frozen_RNA_models": 219904,
+  "all_original_DNA_nominees": 1423,
+  "binding": "d3315c0155a51cedcdbb64c0104570f9fa447e64ab8a932399d71de0da490db3",
+  "control_DNA_coupled_coordinate_transfer": [
+    5,
+    5
+  ],
+  "control_expected_RNA_models": 1,
+  "control_links_to_frozen_DNA": [],
+  "scope": "Geometric/sequence context on the same April material only. Non-unique reference transfers, divergent sequences and missing isoforms limit assessment; no match to 1,423 nominations is not absence in DNA. Exon/parental transcript span, direct cut+insert equality, directly shared sequence and raw short RNA counts are distinct. No DNA retiering/normal inference.",
+  "transfer_checks": {
+    "distinct_source_interbase_positions": 15270,
+    "impg_completion_sha256": "e64107182e3f3c96bb453c38092c92f86628161ec470224df5ce2f3076626555",
+    "impg_config_sha256": "01e923f250a5c4c3e714c10d9d2c292ba2b85b2048ccc33559a9580129f08dcc",
+    "scope": "Two ordinary reference intervals around ONE DNA end at a time, not a tumour join queried on CHM13. No unknown/ambiguous/strand-undetermined coordinate is guessed.",
+    "transfer_status": {
+      "no_intact_exact_reference_neighborhood": 3396,
+      "nonunique_reference_neighborhood": 4479,
+      "uniquely_transferred": 7395
+    }
+  },
+  "transfer_seal_sha256": "9c338fda58b367d0135c5f81c103ed16fe75507a950f76f9a29c44407336c913"
+}
