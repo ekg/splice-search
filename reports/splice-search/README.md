@@ -2,7 +2,7 @@
 
 **The search found more than FGFR3–TACC3.** In April femur cDNA, **5,274** local junctions had a physical split on at least two long-read molecules. **440** also had an exact, model-specific hit in short-read RNA. **28** were compatible with **26** independently nominated, supported April DNA joins. Those are three different questions: *did a junction recur in the cDNA, was its sequence seen in another assay, and can a measured DNA rearrangement explain it?* They do not have to give the same answer.
 
-**PHF8 → EXOC4** is the clearest additional *named, processed-splice candidate* by those tests. Three different full-length April cDNAs split at the junction. Both RNA boundaries coincide with annotated exon edges on the retained sides of a supported DNA join. Three short-read libraries had sequence-diverse support, including a relapse femur and a lung nodule. In contrast, **C19orf47 → ZNF227** had diverse short-read support in **six** libraries but no compatible DNA nominee. The latter is good evidence for a reproducible RNA sequence, not an explanation of how it arose.
+**PHF8 → EXOC4** is the clearest additional *named, processed-splice candidate* by those tests. Three different full-length April cDNAs split at the junction. Both RNA boundaries coincide with annotated exon edges on the retained sides of a supported DNA join. Three short-read libraries had sequence-diverse support, including a relapse femur and a lung nodule. In contrast, **C19orf47 → ZNF227** had diverse short-read support in **six** libraries but no compatible DNA nominee: good evidence for a reproducible RNA sequence, not an explanation of how it arose. Neither is supported as a coding fusion: no annotated transcript pair is in frame across either junction and neither junction's reads carry an open reading frame beyond the same-read baseline ([coding test](coding.md)).
 
 ### Where to read the evidence
 
@@ -10,6 +10,7 @@
 |---|---|
 | Which candidates have sequence, splice and DNA evidence? What about the rest? | [Candidate results](candidates.md): all six classes, the seven splice-compatible DNA contexts, named RNA-only examples and the FGFR3–TACC3 exception. |
 | How is the tumour genome rearranged? | [Genome overview and chromosome map](genome.md): junction geometry, where ends concentrate and what remains after setting aside narrow depth peaks. |
+| Could any junction encode a protein? | [Coding-frame and open-reading-frame test](coding.md): no support for a fusion protein, and why the test cannot exclude one. |
 | What entered the search; what did a vote mean? | [Methods, thresholds, controls and source code](methods.md). |
 | Where is the row for **any** candidate, including a singleton or failed screen? | [Complete private atlas: file dictionary and example queries](../../scripts/splice_atlas/GUIDE.md). On the analysis host open `index.html` at the path below, or use `rna_candidates.tsv.gz` / `atlas.sqlite`. No gene name is needed. |
 

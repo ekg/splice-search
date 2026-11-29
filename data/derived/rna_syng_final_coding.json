@@ -1,0 +1,27 @@
+{
+  "analysed": 175,
+  "configuration": "f232ae81f4e58dae00874b0f888b48ed7cd1986ec7336457fe86c781428ef56a",
+  "models": 32,
+  "models_with_any_open50": 10,
+  "models_with_any_open50_other_strand": 9,
+  "names_missing_from_block": 0,
+  "null_best30": 3267,
+  "null_best50": 1609,
+  "null_best_trials": 10492,
+  "null_open30": 3197,
+  "null_trials": 10492,
+  "open_best_of_three_ge30aa": 49,
+  "open_best_of_three_ge50aa": 23,
+  "open_downstream_ge30aa": 47,
+  "open_downstream_ge30aa_other_strand": 56,
+  "open_downstream_ge50aa": 23,
+  "open_downstream_ge50aa_other_strand": 29,
+  "private_seal_sha256": "ea835c807877a0a299fa23b59f2f4ed877d82fab6e3bf0e0a32a39f8329980a2",
+  "sequences_recovered": 175,
+  "supporting_molecules": 175,
+  "tables": {
+    "model-summary.tsv": "af6b512049ad2989dd8fb43627c1834ef29e79962ad499196f9aff1990fa67cc",
+    "per-molecule.tsv": "db30fffbe0dd1c5359ffc2e68b4f7f5333980134fc0a53878af487549a284bd4"
+  },
+  "upstream_ATG_and_open_ge30aa": 25
+}

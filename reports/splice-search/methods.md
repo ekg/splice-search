@@ -34,7 +34,11 @@ To compare genome and cDNA, we transferred **ordinary reference neighborhoods**,
 
 [DNA thresholds and limitations](../../notes/genome-wide-dna-sv-census.md) · [assembly panel](../../notes/impg-syng-junction-query-run.md) · [RNA/DNA comparator](../../scripts/rna_census/compare_dna.py) · [witness audit](../../data/derived/rna_syng_final_RNA_DNA_joint_witness_audit.json)
 
-### 5. Assemble this report
+### 5. Test coding potential without claiming protein
+
+Two independent, deliberately narrow checks were added after the report. The [read-level test](../../scripts/splice_atlas/coding.py) locates each frozen bridge once in its original read, takes the read's 5′→3′ order, and measures the longest open run from the junction over the three phases. Its control is the **same read** at 60 random offsets, so base composition and length are held constant. The [annotation test](../../scripts/splice_atlas/coding_frame.py) uses CDS-relative offsets from the RefSeq CHM13 annotation, tests both global read orientations, and counts only ordered donor→acceptor transcript pairs from different genes. Frame compatibility is arithmetic, not translation; neither test produces or scores a peptide, and neither can exclude an unannotated ORF.
+
+### 6. Assemble this report
 
 The [atlas builder](../../scripts/splice_atlas/build.py) imports checksum-bound output ledgers. It joins by frozen RNA model, sequence-family or DNA ID, checks row counts and foreign keys, keeps `NA` separate from zero, and makes a read-only-use SQLite catalogue, compressed TSVs and paginated HTML. The genome graphic counts models, not reads: the chromosome-pair totals include each supported model once, even when both ends lie on the same chromosome. For proximity summaries, each edge joins the retained-base bins of its two ends; loops and parallel edges are kept, and adjacency along the reference is **not** an edge. Repeat the map at several bin widths/origins and with peak-touching models set aside. The resulting connected groups are not assembled chromosomes. See the [genome overview](genome.md) for what survives these choices.
 

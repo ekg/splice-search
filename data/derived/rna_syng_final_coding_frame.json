@@ -1,0 +1,16 @@
+{
+  "configuration": "fa68be3ecc9f8d5a5d88ea9285b4d6461c65c61015035e9eab7814415cbd7f2e",
+  "frame_compatible_pairs": 0,
+  "label_pairs_tested": 28,
+  "models": 28,
+  "models_frame_compatible": 0,
+  "models_with_CDS_on_either_arm": 7,
+  "private_seal_sha256": "f7e4afd33a8233ca2214dd48d56f0727302bc3e5519c11a51dc672c189e6f86d",
+  "tables": {
+    "frame.tsv": "b96a5992819fa45a4c32f0968d05017fd656409841d8325720712e8eaf23bebe"
+  },
+  "with_CDS_both_arms": 0,
+  "with_CDS_both_arms_flipped": 2,
+  "with_exon_genes_both_arms": 6,
+  "with_sense_exon_both_arms": 2
+}

@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "both private seals rehashed; every sealed file rehashed",
+    "175 April molecules and all per-model counters reconcile to the sealed aggregates",
+    "no sequence, coordinate, read name or model ID exported"
+  ],
+  "frame_private_seal": "f7e4afd33a8233ca2214dd48d56f0727302bc3e5519c11a51dc672c189e6f86d",
+  "frame_receipt_sha256": "15819a0d67b35151387f57efacca60bb50f8e320e6eb7f1d6519741d33d56b30",
+  "orf_private_seal": "ea835c807877a0a299fa23b59f2f4ed877d82fab6e3bf0e0a32a39f8329980a2",
+  "orf_receipt_sha256": "6cf5c8676ec2be70af2fe44ebb0b97f4019bc2ea1cc0fb555ff29d394c0c5348",
+  "programs": {
+    "coding.py": "447f4ebbbe783aad37b27200b15fd85f625821dd68d01cec319b9de81c5667df",
+    "coding_frame.py": "13b45fbb0b1aac73bb28cf06b2fccb655c015e67230afbce53d2605dae60a94d",
+    "release_coding.py": "eb420993888ced5ecbb346f6fab4645cfe0e09d55635b2915f5cf23702a9e36d"
+  },
+  "rows": 32,
+  "scope": "Aggregate coding-potential view of the 32 frozen recurrent RNA models with a compatible DNA link. Not a protein measurement; row IDs are report-local and the ID mapping stays private.",
+  "table_sha256": "9f50a07b6cb9878dc35c2a0a163044e293c50b27375c7c77c172e668cc5092aa"
+}
