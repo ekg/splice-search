@@ -1,0 +1,31 @@
+{
+  "caller_breakpoint_templates": {
+    "blood": 0,
+    "tumour": 0
+  },
+  "clips": {
+    "checked": 0,
+    "verified": 0
+  },
+  "distinct_breakpoint_pairs": 13,
+  "note": "Breakpoint coordinates, per-observation rows and clipped bases are retained only in the host ledger.",
+  "observations": 44,
+  "records_in_windows": 102688,
+  "refined": {
+    "N": {
+      "clips_checked": 0,
+      "clips_verified": 0,
+      "pair": 0,
+      "split": 0,
+      "union": 0
+    },
+    "T": {
+      "clips_checked": 53,
+      "clips_verified": 24,
+      "pair": 77,
+      "split": 51,
+      "union": 94
+    }
+  },
+  "wide_window_templates": 51
+}

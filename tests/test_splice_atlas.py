@@ -30,7 +30,7 @@ class SpliceSearchAtlas(unittest.TestCase):
         for k,name in dict(dna='dna_syng_genome_release.json',rna='rna_syng_final_RNA_short_and_DNA_release.json',panel='dna_syng_full_panel_acceptance.json',aligned_gaps='dna_genome_aligned_gaps.json').items():self.assertEqual(x['source_release_roots'][k],sha(DATA/name))
         for name,h in x['programs_sha256'].items():self.assertEqual(sha(SRC/name),h)
         for name,h in x['public_report_assets_sha256'].items():self.assertEqual(sha(REPORT/name),h)
-        self.assertEqual({p.name for p in REPORT.iterdir()},set(x['public_report_assets_sha256'])|{'coding-summary.tsv'}|{'README.md','methods.md','genome.md','candidates.md','coding.md','report-release.json','overlap-check.json','coding-release.json','library-overlap.tsv'});self.assertGreater(x['private_html_pages_verified'],400)
+        self.assertEqual({p.name for p in REPORT.iterdir()},set(x['public_report_assets_sha256'])|{'coding-summary.tsv','coding.md','coding-release.json','existing-material.md','existing-material-summary.tsv','existing-material-release.json','README.md','methods.md','genome.md','candidates.md','report-release.json','overlap-check.json','library-overlap.tsv'});self.assertGreater(x['private_html_pages_verified'],400)
         for p in REPORT.glob('*.md'):
             self.assertNotRegex(p.read_text(),r'(?<![A-Za-z0-9])[MD][0-9a-f]{20,}(?![A-Za-z0-9])|[ACGT]{19,}')
             for ref in re.findall(r'\]\(([^)]+)\)',p.read_text()):
@@ -67,6 +67,15 @@ class SpliceSearchAtlas(unittest.TestCase):
         self.assertEqual(sum(int(r['frame_compatible_pairs']) for r in rr if r['frame_compatible_pairs']!='NA'),0);self.assertEqual(sum(int(r['ordered_pairs_tested']) for r in rr if r['ordered_pairs_tested']!='NA'),28)
         for r in rr:  # report-local row ids only; no frozen model id, coordinate or sequence
             self.assertRegex(r['row'],r'^R\d{2}$');self.assertNotRegex(' '.join(r.values()),r'(?<![A-Za-z0-9])[MD][0-9a-f]{20,}(?![A-Za-z0-9])|[ACGT]{19,}')
+
+    def test_existing_material_exports(self):
+        x=readj(REPORT/'existing-material-release.json');self.assertEqual(x['table_sha256'],sha(REPORT/'existing-material-summary.tsv'));self.assertEqual(x['targeted_dna_receipt_sha256'],sha(DATA/'rna_syng_final_targeted_dna.json'));self.assertEqual(x['tenx_receipt_sha256'],sha(DATA/'rna_syng_final_10x.json'))
+        for k,h in x['programs'].items():self.assertEqual(sha(SRC/k),h)
+        rr={r['measure']:int(r['value']) for r in table(REPORT/'existing-material-summary.tsv')};self.assertEqual(len(rr),28)
+        self.assertEqual((rr['caller_breakpoints_tumour_templates'],rr['caller_breakpoints_blood_templates']),(0,0))
+        self.assertEqual(rr['refined_junction_tumour_distinct_templates'],94);self.assertEqual(rr['refined_junction_blood_split_templates'],0);self.assertEqual(rr['refined_junction_blood_mate_pair_templates'],0)
+        self.assertEqual(rr['10x_nodule_A_C19orf47_ZNF227_fragments'],0);self.assertEqual(rr['10x_nodule_B_C19orf47_ZNF227_fragments'],0)
+        self.assertEqual({p.name for p in REPORT.iterdir()},set(readj(REPORT/'report-release.json')['public_report_assets_sha256'])|{'coding-summary.tsv','coding.md','coding-release.json','existing-material.md','existing-material-summary.tsv','existing-material-release.json','README.md','methods.md','genome.md','candidates.md','report-release.json','overlap-check.json','library-overlap.tsv'})
 
     def test_retained_base_bins_and_only_observed_edges(self):
         def edge(name,a,b,coupled=None):return dict(id=name,ends=(a,b),coupled=coupled or [(a[1],b[1])],signature=('trans' if a[0]!=b[0] else 'cis_flip'),peak=False,rna=set())

@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "both private seals and every sealed file rehashed",
+    "exported receipts contain counts only: no coordinates, model IDs, read names or sequences",
+    "refined breakpoint is derived from the specimen reads, not copied from the caller",
+    "no sequence, read name, model ID or per-read row exported"
+  ],
+  "programs": {
+    "release_existing.py": "b71c4c37d823df4d10fbb26648b9d2aecc465e62a08d44011fde91be8de00457",
+    "targeted_dna.py": "a804c01deecd32bb7e75df50ade1174924e7bf7a02cbef836599c5476aaf5bd8",
+    "tenx_scan.py": "5368f6dbf15371ef2e4480ab89d14d440af1c1a8274c23d6efd20c4421ad0979"
+  },
+  "rows": 28,
+  "scope": "Aggregate counts only. The targeted DNA result is a hypothesis-driven re-look at an outside caller's nominated locus, not part of the frozen 741-model census and not a change to any DNA tier. The 10x scan is a platform replication of frozen family sequences in the same two nodules, not independent material and not de novo discovery.",
+  "table_sha256": "fadf5984d86835bc270dd6d69ca91f356d3e7af4ee852f0ac1de505037ea8df8",
+  "targeted_dna_private_receipt_sha256": "ee236b4fd0bab7936dcd9bf6263349467f0b65b9e307d28c7495d187b40f7dd8",
+  "targeted_dna_private_seal": "59700ba21964f57afbe1ee2cfa848fee78f046559245bbbfb5ef93a60530d0e9",
+  "targeted_dna_receipt_sha256": "a0d4ebadad9e2bb8316489adfe2fff8b9d5dbb0e0a7238644e42eeedd3403c8e",
+  "tenx_private_receipt_sha256": "27e6aa32396d778b90192bfefbce804fb0579bd9e29d8e7ad9d1ecf209925559",
+  "tenx_private_seal": "d8805bf6e502523f40b817c293b4080fe7caf98800f26717fe0db51c7df25aa7",
+  "tenx_receipt_sha256": "14175ab7bd97649eca615648e4ee5f14d5a8863776d3b3f59ee2cb5fddbccde2"
+}

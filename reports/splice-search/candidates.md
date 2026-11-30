@@ -52,7 +52,7 @@ Of 5,274 recurrent splits, 618 gave one consistent exon label pair across all cu
 
 | Oriented exon labels | April split molecules / distinct full-length spellings | Exact long molecules | Short libraries: exact / diverse | Generic compatible DNA nominee? |
 |---|---:|---:|---:|---|
-| **C19orf47 → ZNF227** | 3 / 3 | 4 | 7 / 6 | None |
+| **C19orf47 → ZNF227** | 3 / 3 | 4 | 7 / 6 | None in the blind census; a later [targeted test](existing-material.md) found a tumour-specific chr19 join at base resolution |
 | **PHF8 → EXOC4** | 3 / 3 | 4 | 3 / 3 | Supported; same splice candidate as above |
 | **PSPC1 → ZMYM5** | 3 / 3 | 3 | 2 / 1 | None |
 | **PLCXD1 → ZBTB7C** | 2 / 2 | 2 | 2 / 1 | None; no scoreable stored 63-mer, but exact bridge is assayable |

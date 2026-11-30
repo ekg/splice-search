@@ -1,0 +1,29 @@
+analysis	measure	value	unit
+DNA opposite-strand chr19 join	caller_nominated_pairs_tested	13	pairs
+DNA opposite-strand chr19 join	reads_examined_at_caller_breakpoints	102688	reads
+DNA opposite-strand chr19 join	caller_breakpoints_tumour_templates	0	templates
+DNA opposite-strand chr19 join	caller_breakpoints_blood_templates	0	templates
+DNA opposite-strand chr19 join	wide_window_tumour_split_templates	51	templates
+DNA opposite-strand chr19 join	refined_junction_tumour_split_templates	51	templates
+DNA opposite-strand chr19 join	refined_junction_tumour_mate_pair_templates	77	templates
+DNA opposite-strand chr19 join	refined_junction_tumour_distinct_templates	94	templates
+DNA opposite-strand chr19 join	refined_junction_blood_split_templates	0	templates
+DNA opposite-strand chr19 join	refined_junction_blood_mate_pair_templates	0	templates
+DNA opposite-strand chr19 join	clipped_bases_checked	53	reads
+DNA opposite-strand chr19 join	clipped_bases_matching_partner_reference	24	reads
+10x 3-prime GEX platform scan	10x_nodule_A_fragments	357810196	count
+10x 3-prime GEX platform scan	10x_nodule_A_qc_fragments	350080684	count
+10x 3-prime GEX platform scan	10x_nodule_A_families_hit	1506	count
+10x 3-prime GEX platform scan	10x_nodule_A_models_hit	1531	count
+10x 3-prime GEX platform scan	10x_nodule_A_models_hit_in_PER_S10	369	count
+10x 3-prime GEX platform scan	10x_nodule_A_models_hit_here_only	1162	count
+10x 3-prime GEX platform scan	10x_nodule_A_models_hit_in_PER_S10_only	975	count
+10x 3-prime GEX platform scan	10x_nodule_B_fragments	377563843	count
+10x 3-prime GEX platform scan	10x_nodule_B_qc_fragments	369665177	count
+10x 3-prime GEX platform scan	10x_nodule_B_families_hit	1341	count
+10x 3-prime GEX platform scan	10x_nodule_B_models_hit	1361	count
+10x 3-prime GEX platform scan	10x_nodule_B_models_hit_in_PER_S11	362	count
+10x 3-prime GEX platform scan	10x_nodule_B_models_hit_here_only	999	count
+10x 3-prime GEX platform scan	10x_nodule_B_models_hit_in_PER_S11_only	1108	count
+10x 3-prime GEX platform scan	10x_nodule_A_C19orf47_ZNF227_fragments	0	fragments
+10x 3-prime GEX platform scan	10x_nodule_B_C19orf47_ZNF227_fragments	0	fragments

@@ -1,0 +1,45 @@
+{
+  "candidate_model_detail": {
+    "C19orf47_ZNF227": {
+      "10x_nodule_A": {
+        "families_hit": 0,
+        "fragments": 0
+      },
+      "10x_nodule_B": {
+        "families_hit": 0,
+        "fragments": 0
+      }
+    }
+  },
+  "libraries": {
+    "10x_nodule_A": {
+      "families_hit": 1506,
+      "fragments": 357810196,
+      "mate_bases": [
+        10018685488,
+        32202917640
+      ],
+      "models_hit": 1531,
+      "models_hit_here_only": 1162,
+      "models_hit_in_PER_S10": 369,
+      "models_hit_in_PER_S10_only": 975,
+      "qc_fragments": 350080684
+    },
+    "10x_nodule_B": {
+      "families_hit": 1341,
+      "fragments": 377563843,
+      "mate_bases": [
+        10571787604,
+        33980745870
+      ],
+      "models_hit": 1361,
+      "models_hit_here_only": 999,
+      "models_hit_in_PER_S11": 362,
+      "models_hit_in_PER_S11_only": 1108,
+      "qc_fragments": 369665177
+    }
+  },
+  "models_with_proposing_family": 110239,
+  "note": "Per-family tallies and read-level evidence remain on the host.",
+  "words": 109791
+}
