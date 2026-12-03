@@ -14,7 +14,7 @@
 | Is FGFR3::TACC3 on the cell surface, and is the TACC3 coiled coil outside? | [Protein topology and trafficking](fusion-protein-topology.md): type I surface receptor; the coiled coil is cytoplasmic. |
 | What else is in the material we already have? | [Targeted DNA re-look and a 10x platform scan](existing-material.md): a tumour-specific chr19 join our census missed, and why a 3′ library's negatives are weak. |
 | What entered the search; what did a vote mean? | [Methods, thresholds, controls and source code](methods.md). |
-| Where is the row for **any** candidate, including a singleton or failed screen? | [Complete private atlas: file dictionary and example queries](../../scripts/splice_atlas/GUIDE.md). On the analysis host open `index.html` at the path below, or use `rna_candidates.tsv.gz` / `atlas.sqlite`. No gene name is needed. |
+| Where is the row for **any** candidate, including a singleton or failed screen? | [Atlas file dictionary and example queries](../../scripts/splice_atlas/GUIDE.md). The row-level atlas itself is host-only — it carries per-molecule evidence and coordinates — but every model is listed in the aggregate tables, and the guide shows how to query the host copy. |
 
 ### What each layer contributes
 
@@ -40,7 +40,7 @@ The generic two-parent RNA/DNA rule **missed** this splice because it assigned t
 
 The report describes molecules from these libraries. It does not establish transcript or protein function, tumour dependence, hereditary status, a treatment implication, or the genotype of other lesions. An independent RNA preparation spanning a nominated splice and longer DNA molecules connecting the break to unique flanks would answer different questions from another count of the same stored reads.
 
-Complete host-private atlas (coordinates, sequences, model IDs and link matrices **not** copied to Git):
+Host-only atlas (per-molecule evidence, coordinates, sequences, model IDs and link matrices are **not** in Git):
 
 ```text
 /moosefs/erikg/fgfr3-tacc3/scratch/longitudinal-v1/host-private/rna-discovery-v2/splice-search-atlas-v1/

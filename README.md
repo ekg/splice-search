@@ -2,11 +2,11 @@
 
 **[Read the report: RNA junctions and the rearranged April tumour genome](reports/splice-search/README.md).** We searched 15,112,246 long RNA molecules from one femur specimen without starting from genes or DNA calls. Of 5,274 recurrent split models, 440 had a specific sequence hit in at least one of eight short-read libraries; 28 were compatible with 26 previously supported local DNA joins. These counts describe different kinds of evidence, not numbers of functional gene fusions.
 
-- [All candidates and how to look one up](scripts/splice_atlas/GUIDE.md): the complete row-level atlas, including singletons and failed screens, stays on the analysis host. The report and aggregate tables are readable offline from this private repository.
+- [All candidates and how to look one up](scripts/splice_atlas/GUIDE.md): the complete row-level atlas, including singletons and failed screens, stays on the analysis host. The report and aggregate tables are readable here; the row-level atlas itself is not published, because it carries per-molecule evidence and coordinates.
 - [How the search worked](reports/splice-search/methods.md): what was frozen, what was counted and what each test can miss.
 - [The original FGFR3–TACC3 research vision](VISION.md) and [inhibitor survey](reports/2026-11-11_FGFR3-TACC3_candidate-inhibitors.md) are preserved. Their published disease cohorts and hypotheses are **not** treatment evidence for this specimen. The literature search date (2026-11-11) and `make all` reproduction instructions below apply to that archive, not to the sequencing analysis.
 
-The GitHub repository is now `ekg/splice-search`. Frozen analysis paths on the host still use `fgfr3-tacc3`; moving those inputs would break their provenance.
+The GitHub repository is `ekg/splice-search` and is public, with the patient's family's consent. Frozen analysis paths on the host still use `fgfr3-tacc3`; moving those inputs would break their provenance.
 
 ## Read this first
 
