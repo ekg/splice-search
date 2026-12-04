@@ -2,7 +2,38 @@
 
 [Report overview](README.md) · [Coding test](coding.md) · [Existing material](existing-material.md)
 
-**Short answer: yes, exploratory candidates exist for both — 7 distinct junction-spanning tryptic peptides for PHF8→EXOC4 (6 of them distinguishable from the reference proteome) and 6 for C19orf47–ZNF227 (all distinguishable). Neither junction has a supported coding frame, so every one of these is exploratory.** Sequences and per-molecule evidence stay in the authorised workspace; this page carries the method, the counts and the verdicts.
+**Short answer. PHF8→EXOC4 is an in-frame fusion and yields clean junction peptides worth searching. C19orf47–ZNF227 is in frame with its 5′ parent but stops seven residues past the junction, so it yields one short peptide and no full-length protein.** Both conclusions come from translating the actual cDNA molecules and matching the products to the parental proteins, not from frame arithmetic on annotated CDSs.
+
+## The in-frame answers
+
+**PHF8 → EXOC4** — junction between codons, in frame on both sides:
+
+```
+PHF8 (ENST00000413386.5) residues 1–123   |   EXOC4 (ENST00000253861.5) from residue 587
+window:  LNLAFRAWTRKE|STIIVEKTVQDL
+396 codons open to the first stop  →  predicted product ≈ 519 aa
+```
+
+Established by exact match, not assumption: 20 residues upstream identical to PHF8 protein at 104–123, 12 residues downstream identical to EXOC4 protein at 587–598. Reproduced in three of four molecules (the fourth is 5′-truncated before the matched region). Junction-spanning tryptic peptides in this frame:
+
+| peptide | length | missed cleavages | distinguishable (L≡I) |
+|---|---:|---:|---|
+| `ESTIIVEK` | 8 | 0 | yes |
+| `KESTIIVEK` | 9 | 1 | yes |
+| `AWTRKESTIIVEK` | 13 | 2 | yes |
+
+`ESTIIVEK` is the one to try first — fully tryptic at both ends, no missed cleavage.
+
+**C19orf47 → ZNF227** — in frame with the 5′ parent, then termination:
+
+```
+C19orf47 residues 1–…   |   NYAISEL  STOP
+window:  APRPRQTPRQGV|NYAISEL*PSPE
+```
+
+All four molecules agree: 20 residues upstream identical to C19orf47 protein at 34–53, then **seven residues into ZNF227 and a stop**, with no ZNF227 protein match downstream. The single junction-spanning tryptic peptide is `QGVNYAISEL` (10 aa, no missed cleavages, distinguishable), which ends at the stop. There is no full-length ZNF227 fusion protein here.
+
+Both products are predicted translations. Neither has been observed.
 
 ## What was used, and what was deliberately not used
 
@@ -20,17 +51,9 @@ All four PHF8→EXOC4 molecules contain the reverse complement of the stored wor
 - The **complete FLNC molecules** that carry each junction (4 each; median 2,761 nt for PHF8→EXOC4, 1,186 nt for C19orf47–ZNF227).
 - **Not** stitched reference exon pairs, and **not** the DNA breakpoint. For PHF8→EXOC4 that distinction matters: the supported DNA join is elsewhere and the RNA is spliced across it, so a peptide built from the DNA cuts would be the wrong molecule.
 
-## Which annotated coding frames are supported: none, for either junction
+## Why the annotated-frame test gave a different answer
 
-| junction | annotated CDS transcripts covering both retained bases | ordered pairs tested for frame | frame-compatible |
-|---|---:|---:|---:|
-| PHF8→EXOC4 | yes — 2 on one arm, 12 on the other (in the reverse-complement reading) | 24 | **0** |
-| C19orf47–ZNF227 | **no** — no annotated CDS transcript covers both retained bases | 0 (not testable) | — |
-
-So these are two different situations, and they should not be reported as one:
-
-- **PHF8→EXOC4**: there *is* annotated coding sequence on both sides, and every ordered transcript pair fails the phase test. That is a negative result about the annotation, not an absence of annotation.
-- **C19orf47–ZNF227**: there is **not enough annotated coding sequence to decide anything**. No transcript pair exists to test.
+An earlier test compared CDS offsets of annotated transcripts at the retained bases and concluded that no ordered pair was in frame for PHF8→EXOC4. **That result is superseded here**, and the reason matters: the test was written before the stored junction word was shown to be antisense to both genes while the molecules are already in transcriptional sense, so it compared phases in the wrong reading. Matching actual translation products to parental proteins is the stronger test and gives an exact 20/12-residue match across the junction. For C19orf47–ZNF227 the earlier verdict coincidentally stands, but the mechanism is a stop codon rather than a phase mismatch.
 
 ## Method
 
@@ -41,20 +64,9 @@ So these are two different situations, and they should not be reported as one:
 5. Test distinguishability against the normal human reference proteome: all three translated frames of the 104,760 GENCODE v37 coding transcripts (314,280 frames), comparing with **leucine and isoleucine treated as equivalent**.
 6. Positive control: the previously reported FGFR3–TACC3 17-mer `GMGSMHGANETPSGRPR` (residues 800–816 of the reconstructed fusion ORF) run through the same digest.
 
-## Results
+## All three frames, for completeness
 
-| junction | distinct junction-spanning peptides (7–30 aa) | distinguishable from reference (L≡I) | also found in reference | length range | frames contributing | verdict |
-|---|---:|---:|---:|---|---|---|
-| **PHF8→EXOC4** | 7 | **6** | 1 | 7–19 aa | 0, 1, 2 | exploratory candidates exist; **no supported coding frame** |
-| **C19orf47–ZNF227** | 6 | **6** | 0 | 10–25 aa | 0, 1, 2 | exploratory candidates exist; **no annotated coding sequence to decide a frame** |
-| FGFR3–TACC3 (control) | 1 | **1** | 0 | 17 aa | 2 (documented) | control passes: the 17-mer is recovered by trypsin with ≤2 missed cleavages and is absent from the reference |
-
-Three observations worth handing to a proteomics reader:
-
-1. **The candidates are short and mostly carry missed cleavages.** That is expected when the open stretch either side is tens of codons: the junction often sits inside a tryptic peptide rather than at a clean cleavage boundary. Short + missed-cleavage peptides are harder to target than a clean 15–20-mer, so a search should treat them as a prioritised list rather than a set of assays.
-2. **The distinguishability filter is doing real work**: 12 of the 13 candidates have no match in the reference proteome under leucine/isoleucine equivalence, and the one that does — an 11-mer at PHF8→EXOC4 — is exactly the kind of ordinary peptide the filter should keep out.
-   Start-codon position is counted only inside the junction-containing open stretch, after the last upstream stop, so an ATG past a stop, or in another frame, is not reported as support.
-3. **Frame choice is unresolved for both junctions, and it changes the answer.** The peptide list differs by frame; without an annotated coding frame or protein evidence there is no principled way to prefer one. Any search should cover all three frames and report which frame a hit would imply.
+Because a reader may want to know what the non-coding frames would give: across all three frames there are 7 distinct junction-spanning peptides for PHF8→EXOC4 (6 distinguishable; the one that matches the reference proteome, an 11-mer, is an ordinary sequence and comes from a non-coding frame) and 6 for C19orf47–ZNF227 (all distinguishable). Those lists are exploratory and **not** what should be searched first — the in-frame peptides above take precedence.
 
 ## What this is not
 

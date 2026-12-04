@@ -32,12 +32,15 @@ For the 28 linked models in the supported DNA tiers, we took the representative 
 | Ordered transcript pairs tested | 28 |
 | **Frame-compatible transcript pairs** | **0** |
 
-Both testable models fail: **PHF8 → EXOC4** tests 24 ordered transcript pairs across its 2 EXOC4-side and 12 PHF8-side coding transcripts and none is in frame, and the other model tests 4. So for the candidate the [candidate report](candidates.md) highlights, the junction is at annotated exon edges of both genes but is **not** a coding join under this annotation.
+Both testable models fail this test: **PHF8 → EXOC4** tests 24 ordered transcript pairs across its 2 EXOC4-side and 12 PHF8-side coding transcripts and none is in frame, and the other model tests 4.
+
+**Correction, added after the strand and molecule work: this CDS-offset result is superseded for PHF8 → EXOC4.** Translating the complete cDNA molecules themselves and matching the products to the parental proteins gives an unambiguous in-frame call that this test missed — PHF8 residues 1–123 (20 exact residues upstream) joined to EXOC4 from residue 587 (12 exact residues downstream), with 396 codons open to the first stop. The likely cause of the earlier miss is orientation: this test was written before the stored junction word was shown to be antisense to both genes while the molecules are already in transcript sense, so the CDS offsets were compared in the wrong reading. The C19orf47–ZNF227 verdict stands, but for a different reason — it is in frame with C19orf47 and then hits a stop seven residues into ZNF227, so the reading ends rather than continuing out of frame.
 
 ## What this does and does not change
 
 - It does **not** retract any RNA observation. The split molecules, the exact bridges, the short-read hits and the DNA compatibility stand as reported.
-- It **does** remove "fusion protein" from the working interpretation of every candidate here, including PHF8 → EXOC4 and C19orf47 → ZNF227. The strongest defensible statements remain "a reproducible RNA junction" and, where applicable, "a compatible local DNA rearrangement".
+- It does **not** support a fusion protein for C19orf47 → ZNF227: in-frame translation terminates seven residues past the junction.
+- It **no longer excludes** one for PHF8 → EXOC4. The corrected reading gives PHF8(1–123)::EXOC4(587–end), ~519 aa. What remains unmeasured is the protein itself: no peptide, no ribosome, no localisation, no activity.
 - Most of the 28 models are not testable this way: only 7 have a CDS on either arm, because the retained bases are intergenic, UTR, or antisense in RefSeq CHM13 at the representative cut. That is a property of the annotated cut, not proof that no coding transcript exists.
 - Alternative equivalent cuts, GENCODE instead of RefSeq, unannotated isoforms, and 5′ truncation could all change an individual verdict. A peptide or ribosome-profiling experiment would answer the protein question directly; this analysis cannot.
 
