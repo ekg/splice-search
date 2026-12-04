@@ -2,13 +2,21 @@
 
 [Report overview](README.md) · [Coding test](coding.md) · [Existing material](existing-material.md)
 
-**Short answer: yes, exploratory candidates exist for both — 6 distinct junction-spanning tryptic peptides for PHF8→EXOC4 and 6 for C19orf47–ZNF227, all 12 distinguishable from the reference proteome. Neither junction has a supported coding frame, so every one of these is exploratory.** Sequences and per-molecule evidence stay in the authorised workspace; this page carries the method, the counts and the verdicts.
+**Short answer: yes, exploratory candidates exist for both — 7 distinct junction-spanning tryptic peptides for PHF8→EXOC4 (6 of them distinguishable from the reference proteome) and 6 for C19orf47–ZNF227 (all distinguishable). Neither junction has a supported coding frame, so every one of these is exploratory.** Sequences and per-molecule evidence stay in the authorised workspace; this page carries the method, the counts and the verdicts.
 
 ## What was used, and what was deliberately not used
 
 - The **exact strand-oriented junction sequence as read from the cDNA molecules** — 31 read bases each side of the junction, taken in the transcript's own 5′→3′ orientation.
 
-**Orientation is now handled explicitly, and it mattered.** The stored junction word is canonicalised, so a molecule can hold it only in reverse complement. In that case the *whole molecule* is reverse-complemented to transcript direction and the junction offset is recomputed on the oriented sequence; the offset is therefore the same physical boundary in both input orientations. A synthetic cDNA run through the analyser in both orientations returns identical peptides and identical offsets, and the test includes a deliberately wrong offset that fails. **All four PHF8→EXOC4 molecules take the reverse-complement path; all four C19orf47–ZNF227 molecules match as read.** An earlier version of this analysis used the unflipped index and produced seven PHF8→EXOC4 peptides, none of which survive: the corrected list shares zero peptides with it, and the one peptide that had matched the reference proteome was an artefact of that offset.
+**Direction is established from the molecules and their anchors, not from the word.** The stored junction word is canonicalised, so its spelling says nothing about which way the RNA ran; an analysis that flips whenever the reverse complement matches is invariant to input orientation but can be confidently wrong about transcription. Direction here is fixed by two independent anchors per junction: each 31-base arm is placed exactly and uniquely on GRCh38, and the coding strand of the gene at each placement gives the transcriptional sense.
+
+| junction | arm A placement | arm B placement | gene strands | stored junction word |
+|---|---|---|---|---|
+| PHF8→EXOC4 | chr7:133,895,599 **−** | chrX:53,999,870 **+** | EXOC4 **+**, PHF8 **−** | **antisense** to both genes |
+| C19orf47–ZNF227 | chr19:40,324,006 **−** | chr19:44,217,791 **+** | C19orf47 **−**, ZNF227 **+** | **sense** to both genes |
+
+All four PHF8→EXOC4 molecules contain the reverse complement of the stored word, i.e. they read chrX(−) then chr7(+) — already in transcriptional sense — and all four C19orf47–ZNF227 molecules read sense directly. **No molecule required flipping**; the earlier version of this analysis flipped the PHF8 molecules into antisense and produced six peptides that shared nothing with the corrected list. The self-test now asserts two things: the same molecule entered either way gives identical peptides *for a given direction call*, and the sense and antisense calls give **different** peptides — so a spelling-driven flip cannot pass.
+
 - The **complete FLNC molecules** that carry each junction (4 each; median 2,761 nt for PHF8→EXOC4, 1,186 nt for C19orf47–ZNF227).
 - **Not** stitched reference exon pairs, and **not** the DNA breakpoint. For PHF8→EXOC4 that distinction matters: the supported DNA join is elsewhere and the RNA is spliced across it, so a peptide built from the DNA cuts would be the wrong molecule.
 
@@ -37,15 +45,15 @@ So these are two different situations, and they should not be reported as one:
 
 | junction | distinct junction-spanning peptides (7–30 aa) | distinguishable from reference (L≡I) | also found in reference | length range | frames contributing | verdict |
 |---|---:|---:|---:|---|---|---|
-| **PHF8→EXOC4** | 6 | **6** | 0 | 8–30 aa | 0, 1, 2 | exploratory candidates exist; **no supported coding frame** |
+| **PHF8→EXOC4** | 7 | **6** | 1 | 7–19 aa | 0, 1, 2 | exploratory candidates exist; **no supported coding frame** |
 | **C19orf47–ZNF227** | 6 | **6** | 0 | 10–25 aa | 0, 1, 2 | exploratory candidates exist; **no annotated coding sequence to decide a frame** |
 | FGFR3–TACC3 (control) | 1 | **1** | 0 | 17 aa | 2 (documented) | control passes: the 17-mer is recovered by trypsin with ≤2 missed cleavages and is absent from the reference |
 
 Three observations worth handing to a proteomics reader:
 
 1. **The candidates are short and mostly carry missed cleavages.** That is expected when the open stretch either side is tens of codons: the junction often sits inside a tryptic peptide rather than at a clean cleavage boundary. Short + missed-cleavage peptides are harder to target than a clean 15–20-mer, so a search should treat them as a prioritised list rather than a set of assays.
-2. **The distinguishability filter is doing real work**: across 12 candidates none matches the reference proteome under leucine/isoleucine equivalence, and the one that did before the orientation fix is precisely the peptide that fix removed.
-   Start-codon position is counted only inside the junction-containing open stretch, after the last upstream stop, so an upstream ATG in a different reading frame or past a stop is not reported as support.
+2. **The distinguishability filter is doing real work**: 12 of the 13 candidates have no match in the reference proteome under leucine/isoleucine equivalence, and the one that does — an 11-mer at PHF8→EXOC4 — is exactly the kind of ordinary peptide the filter should keep out.
+   Start-codon position is counted only inside the junction-containing open stretch, after the last upstream stop, so an ATG past a stop, or in another frame, is not reported as support.
 3. **Frame choice is unresolved for both junctions, and it changes the answer.** The peptide list differs by frame; without an annotated coding frame or protein evidence there is no principled way to prefer one. Any search should cover all three frames and report which frame a hit would imply.
 
 ## What this is not
