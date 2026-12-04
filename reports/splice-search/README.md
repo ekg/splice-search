@@ -12,6 +12,7 @@
 | How is the tumour genome rearranged? | [Genome overview and chromosome map](genome.md): junction geometry, where ends concentrate and what remains after setting aside narrow depth peaks. |
 | Could any junction encode a protein? | [Coding-frame and open-reading-frame test](coding.md): no support for a fusion protein, and why the test cannot exclude one. |
 | Is FGFR3::TACC3 on the cell surface, and is the TACC3 coiled coil outside? | [Protein topology and trafficking](fusion-protein-topology.md): type I surface receptor; the coiled coil is cytoplasmic. |
+| Could these junctions give peptides for a targeted mass-spec search? | [Junction tryptic peptides](junction-peptides.md): method, counts and verdicts; sequences stay in the authorised workspace. |
 | What else is in the material we already have? | [Targeted DNA re-look and a 10x platform scan](existing-material.md): a tumour-specific chr19 join our census missed, and why a 3′ library's negatives are weak. |
 | What entered the search; what did a vote mean? | [Methods, thresholds, controls and source code](methods.md). |
 | Where is the row for **any** candidate, including a singleton or failed screen? | [Atlas file dictionary and example queries](../../scripts/splice_atlas/GUIDE.md). The row-level atlas itself is host-only — it carries per-molecule evidence and coordinates — but every model is listed in the aggregate tables, and the guide shows how to query the host copy. |
